@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-18T14:06:14.986355+00:00",
+  "generated_at": "2026-12-18T14:34:04.213076+00:00",
   "count": 600,
   "sources_polled": 58,
   "items": [
@@ -9,7 +9,7 @@
       "source": "Investing.com Indices",
       "category": "indices",
       "region": "Global",
-      "published": "2026-12-18T14:05:57.279704+00:00"
+      "published": "2026-12-18T14:33:46.678736+00:00"
     },
     {
       "title": "UK Political Shockwave: London Session Forex Research Briefing",
@@ -17,7 +17,7 @@
       "source": "Investing.com Indices",
       "category": "indices",
       "region": "Global",
-      "published": "2026-12-18T14:05:57.279694+00:00"
+      "published": "2026-12-18T14:33:46.678728+00:00"
     },
     {
       "title": "Nasdaq 100: The Record Rally Has to Prove Itself at 29,960",
@@ -25,7 +25,7 @@
       "source": "Investing.com Indices",
       "category": "indices",
       "region": "Global",
-      "published": "2026-12-18T14:05:57.279683+00:00"
+      "published": "2026-12-18T14:33:46.678720+00:00"
     },
     {
       "title": "Semiconductor Sell-Off Weighs on Global Markets, Is the Correction Nearing an End?",
@@ -33,7 +33,7 @@
       "source": "Investing.com Indices",
       "category": "indices",
       "region": "Global",
-      "published": "2026-12-18T14:05:57.279671+00:00"
+      "published": "2026-12-18T14:33:46.678710+00:00"
     },
     {
       "title": "The AI-Capex Trade Cracked While Everyone Blamed the Strait of Hormuz",
@@ -41,7 +41,7 @@
       "source": "Investing.com Indices",
       "category": "indices",
       "region": "Global",
-      "published": "2026-12-18T14:05:57.279659+00:00"
+      "published": "2026-12-18T14:33:46.678701+00:00"
     },
     {
       "title": "Nasdaq 100: The Rally Into 29,027 Is the Trade, Not the Bottom",
@@ -49,7 +49,7 @@
       "source": "Investing.com Indices",
       "category": "indices",
       "region": "Global",
-      "published": "2026-12-18T14:05:57.279647+00:00"
+      "published": "2026-12-18T14:33:46.678692+00:00"
     },
     {
       "title": "Spread, Slippage and Swap: The 3 Costs That Quietly Erode Trading Returns",
@@ -57,7 +57,7 @@
       "source": "Investing.com Indices",
       "category": "indices",
       "region": "Global",
-      "published": "2026-12-18T14:05:57.279634+00:00"
+      "published": "2026-12-18T14:33:46.678682+00:00"
     },
     {
       "title": "India’s Stocks Are at a 14-Week High, but Its Own Data Disagrees",
@@ -65,7 +65,7 @@
       "source": "Investing.com Indices",
       "category": "indices",
       "region": "Global",
-      "published": "2026-12-18T14:05:57.279621+00:00"
+      "published": "2026-12-18T14:33:46.678672+00:00"
     },
     {
       "title": "DAX Just Hit a Record -  Who’s Actually Buying?",
@@ -73,7 +73,7 @@
       "source": "Investing.com Indices",
       "category": "indices",
       "region": "Global",
-      "published": "2026-12-18T14:05:57.279607+00:00"
+      "published": "2026-12-18T14:33:46.678662+00:00"
     },
     {
       "title": "Nasdaq 100: The Bounce Has to Prove Itself at 28,763",
@@ -81,15 +81,7 @@
       "source": "Investing.com Indices",
       "category": "indices",
       "region": "Global",
-      "published": "2026-12-18T14:05:57.279582+00:00"
-    },
-    {
-      "title": "EUR/USD Outlook Hinges on the 150-Basis-Point Fed-ECB Rate Gap",
-      "link": "https://www.investing.com/analysis/eurusd-outlook-hinges-on-the-150basispoint-fedecb-rate-gap-200693798",
-      "source": "Investing.com Forex",
-      "category": "fx",
-      "region": "Global",
-      "published": "2026-12-18T14:05:56.676783+00:00"
+      "published": "2026-12-18T14:33:46.678639+00:00"
     },
     {
       "title": "GBP/USD Weakness Deepens as Sterling Loses Its Rate-Hike Premium",
@@ -97,7 +89,7 @@
       "source": "Investing.com Forex",
       "category": "fx",
       "region": "Global",
-      "published": "2026-12-18T14:05:56.676772+00:00"
+      "published": "2026-12-18T14:33:46.111695+00:00"
     },
     {
       "title": "Nikkei 225 and Japanese Yen: Why Yen Weakness Is Losing Its Market Advantage",
@@ -105,7 +97,7 @@
       "source": "Investing.com Forex",
       "category": "fx",
       "region": "Global",
-      "published": "2026-12-18T14:05:56.676760+00:00"
+      "published": "2026-12-18T14:33:46.111686+00:00"
     },
     {
       "title": "USD/JPY: Hawkish BoJ Hike Gives Yen a Chance",
@@ -113,7 +105,7 @@
       "source": "Investing.com Forex",
       "category": "fx",
       "region": "Global",
-      "published": "2026-12-18T14:05:56.676750+00:00"
+      "published": "2026-12-18T14:33:46.111678+00:00"
     },
     {
       "title": "The US Dollar’s Strength Is About More Than the Federal Reserve",
@@ -121,7 +113,7 @@
       "source": "Investing.com Forex",
       "category": "fx",
       "region": "Global",
-      "published": "2026-12-18T14:05:56.676739+00:00"
+      "published": "2026-12-18T14:33:46.111669+00:00"
     },
     {
       "title": "FX Daily: BoJ Day 7 Hikes, a Halved Rate Gap and a Weaker Yen",
@@ -129,7 +121,7 @@
       "source": "Investing.com Forex",
       "category": "fx",
       "region": "Global",
-      "published": "2026-12-18T14:05:56.676726+00:00"
+      "published": "2026-12-18T14:33:46.111659+00:00"
     },
     {
       "title": "US Dollar’s Weekly RSI Topped 77 - Here’s What Followed",
@@ -137,7 +129,7 @@
       "source": "Investing.com Forex",
       "category": "fx",
       "region": "Global",
-      "published": "2026-12-18T14:05:56.676714+00:00"
+      "published": "2026-12-18T14:33:46.111649+00:00"
     },
     {
       "title": "How US Dollar Strength Impacts Emerging Markets and Global Investments",
@@ -145,7 +137,7 @@
       "source": "Investing.com Forex",
       "category": "fx",
       "region": "Global",
-      "published": "2026-12-18T14:05:56.676702+00:00"
+      "published": "2026-12-18T14:33:46.111641+00:00"
     },
     {
       "title": "USD/JPY Movements Are Being Driven by Future Monetary Policy Expectations",
@@ -153,7 +145,7 @@
       "source": "Investing.com Forex",
       "category": "fx",
       "region": "Global",
-      "published": "2026-12-18T14:05:56.676688+00:00"
+      "published": "2026-12-18T14:33:46.111632+00:00"
     },
     {
       "title": "BOJ Hikes and USD/JPY Yawns",
@@ -161,7 +153,15 @@
       "source": "Investing.com Forex",
       "category": "fx",
       "region": "Global",
-      "published": "2026-12-18T14:05:56.676666+00:00"
+      "published": "2026-12-18T14:33:46.111623+00:00"
+    },
+    {
+      "title": "USD/JPY Bulls Regain Momentum as BOJ Tightening Falls Short",
+      "link": "https://www.investing.com/analysis/usdjpy-bulls-regain-momentum-as-boj-tightening-falls-short-200693871",
+      "source": "Investing.com Forex",
+      "category": "fx",
+      "region": "Global",
+      "published": "2026-12-18T14:33:46.111600+00:00"
     },
     {
       "title": "Oil Shrugs Off Latest EU Sanctions on Russian Energy",
@@ -169,7 +169,7 @@
       "source": "Investing.com Agriculture",
       "category": "commodities",
       "region": "Global",
-      "published": "2026-12-18T14:05:56.364407+00:00"
+      "published": "2026-12-18T14:33:45.834276+00:00"
     },
     {
       "title": "Oil: Risk of Additional Russia Tariffs Unnerves Market",
@@ -177,7 +177,7 @@
       "source": "Investing.com Agriculture",
       "category": "commodities",
       "region": "Global",
-      "published": "2026-12-18T14:05:56.364398+00:00"
+      "published": "2026-12-18T14:33:45.834268+00:00"
     },
     {
       "title": "Crude Oil: Tariff Developments Roil Commodity Markets",
@@ -185,7 +185,7 @@
       "source": "Investing.com Agriculture",
       "category": "commodities",
       "region": "Global",
-      "published": "2026-12-18T14:05:56.364389+00:00"
+      "published": "2026-12-18T14:33:45.834261+00:00"
     },
     {
       "title": "Oil Falls After Latest OPEC+ Supply Hike",
@@ -193,7 +193,7 @@
       "source": "Investing.com Agriculture",
       "category": "commodities",
       "region": "Global",
-      "published": "2026-12-18T14:05:56.364380+00:00"
+      "published": "2026-12-18T14:33:45.834254+00:00"
     },
     {
       "title": "Commodity Market Outlook: Gold and Silver Weaken as Crude Oil Extends Rally",
@@ -201,7 +201,7 @@
       "source": "Investing.com Agriculture",
       "category": "commodities",
       "region": "Global",
-      "published": "2026-12-18T14:05:56.364369+00:00"
+      "published": "2026-12-18T14:33:45.834245+00:00"
     },
     {
       "title": "Gold Price Forecast: Key Levels to Watch as Volatility Remains Elevated",
@@ -209,7 +209,7 @@
       "source": "Investing.com Agriculture",
       "category": "commodities",
       "region": "Global",
-      "published": "2026-12-18T14:05:56.364358+00:00"
+      "published": "2026-12-18T14:33:45.834237+00:00"
     },
     {
       "title": "Gold, Silver and Crude Oil Outlook: Key Levels and Market Movers",
@@ -217,7 +217,7 @@
       "source": "Investing.com Agriculture",
       "category": "commodities",
       "region": "Global",
-      "published": "2026-12-18T14:05:56.364347+00:00"
+      "published": "2026-12-18T14:33:45.834229+00:00"
     },
     {
       "title": "Gold Bearish Structure Keeps Sell-on-Rise Strategy in Focus",
@@ -225,7 +225,7 @@
       "source": "Investing.com Agriculture",
       "category": "commodities",
       "region": "Global",
-      "published": "2026-12-18T14:05:56.364335+00:00"
+      "published": "2026-12-18T14:33:45.834220+00:00"
     },
     {
       "title": "Gold, Silver, Crude Oil Outlook: Sellers Dominate Amid Easing Geopolitical Risks",
@@ -233,7 +233,7 @@
       "source": "Investing.com Agriculture",
       "category": "commodities",
       "region": "Global",
-      "published": "2026-12-18T14:05:56.364321+00:00"
+      "published": "2026-12-18T14:33:45.834209+00:00"
     },
     {
       "title": "Gold: Bears Hold the Edge as Key Support Comes Into Focus",
@@ -241,7 +241,7 @@
       "source": "Investing.com Agriculture",
       "category": "commodities",
       "region": "Global",
-      "published": "2026-12-18T14:05:56.364296+00:00"
+      "published": "2026-12-18T14:33:45.834186+00:00"
     },
     {
       "title": "Oil Has Stopped Trading the War - It’s Trading the Barrels Now",
@@ -249,7 +249,7 @@
       "source": "Investing.com Energy",
       "category": "commodities",
       "region": "Global",
-      "published": "2026-12-18T14:05:56.047819+00:00"
+      "published": "2026-12-18T14:33:45.553338+00:00"
     },
     {
       "title": "Gold Faces Directional Risk as Trump’s Iran Stance Keeps Shifting",
@@ -257,7 +257,7 @@
       "source": "Investing.com Energy",
       "category": "commodities",
       "region": "Global",
-      "published": "2026-12-18T14:05:56.047808+00:00"
+      "published": "2026-12-18T14:33:45.553330+00:00"
     },
     {
       "title": "Gold’s Monthly Close Could Define Its Next Directional Move",
@@ -265,7 +265,7 @@
       "source": "Investing.com Energy",
       "category": "commodities",
       "region": "Global",
-      "published": "2026-12-18T14:05:56.047798+00:00"
+      "published": "2026-12-18T14:33:45.553322+00:00"
     },
     {
       "title": "Natural Gas: Starting Some Buying Operations",
@@ -273,7 +273,7 @@
       "source": "Investing.com Energy",
       "category": "commodities",
       "region": "Global",
-      "published": "2026-12-18T14:05:56.047790+00:00"
+      "published": "2026-12-18T14:33:45.553315+00:00"
     },
     {
       "title": "Gold, Oil Outlook: US-Iran Tensions Leave Markets at a Crossroads",
@@ -281,7 +281,7 @@
       "source": "Investing.com Energy",
       "category": "commodities",
       "region": "Global",
-      "published": "2026-12-18T14:05:56.047779+00:00"
+      "published": "2026-12-18T14:33:45.553306+00:00"
     },
     {
       "title": "Iran Just Offered Oil a Way Out of the Strait - Watch the Lanes",
@@ -289,7 +289,7 @@
       "source": "Investing.com Energy",
       "category": "commodities",
       "region": "Global",
-      "published": "2026-12-18T14:05:56.047766+00:00"
+      "published": "2026-12-18T14:33:45.553297+00:00"
     },
     {
       "title": "Europe’s Gas Market Is Trading Iran Headlines Faster Than Oil Is",
@@ -297,7 +297,7 @@
       "source": "Investing.com Energy",
       "category": "commodities",
       "region": "Global",
-      "published": "2026-12-18T14:05:56.047756+00:00"
+      "published": "2026-12-18T14:33:45.553288+00:00"
     },
     {
       "title": "Will the Decline in Oil Prices Last Long Amid the Ongoing Avoidance of Escalation?",
@@ -305,7 +305,7 @@
       "source": "Investing.com Energy",
       "category": "commodities",
       "region": "Global",
-      "published": "2026-12-18T14:05:56.047742+00:00"
+      "published": "2026-12-18T14:33:45.553277+00:00"
     },
     {
       "title": "Gold Caught in Trump’s Negotiation Impasse: Signs of an Impending Breakdown",
@@ -313,7 +313,7 @@
       "source": "Investing.com Energy",
       "category": "commodities",
       "region": "Global",
-      "published": "2026-12-18T14:05:56.047729+00:00"
+      "published": "2026-12-18T14:33:45.553265+00:00"
     },
     {
       "title": "Trump Attacked Exxon and Chevron’s Profits - Here’s the Number He’s Angry About",
@@ -321,7 +321,7 @@
       "source": "Investing.com Energy",
       "category": "commodities",
       "region": "Global",
-      "published": "2026-12-18T14:05:56.047702+00:00"
+      "published": "2026-12-18T14:33:45.553241+00:00"
     },
     {
       "title": "Gold Outlook Weakens as Treasury Yields and Inflation Risks Persist",
@@ -329,7 +329,7 @@
       "source": "Investing.com Metals",
       "category": "commodities",
       "region": "Global",
-      "published": "2026-12-18T14:05:55.702716+00:00"
+      "published": "2026-12-18T14:33:45.259887+00:00"
     },
     {
       "title": "Gold: Iran Conflict Leaves Bullion Caught Between Risk and Resistance",
@@ -337,7 +337,7 @@
       "source": "Investing.com Metals",
       "category": "commodities",
       "region": "Global",
-      "published": "2026-12-18T14:05:55.702694+00:00"
+      "published": "2026-12-18T14:33:45.259869+00:00"
     },
     {
       "title": "Can Gold Really Reach $20,000? The Market Conditions Behind the Forecast",
@@ -345,7 +345,7 @@
       "source": "Investing.com Metals",
       "category": "commodities",
       "region": "Global",
-      "published": "2026-12-18T14:05:55.702672+00:00"
+      "published": "2026-12-18T14:33:45.259847+00:00"
     },
     {
       "title": "Chile’s Copper Rebound Is the Supply Story Nobody’s Pricing",
@@ -353,7 +353,7 @@
       "source": "Investing.com Metals",
       "category": "commodities",
       "region": "Global",
-      "published": "2026-12-18T14:05:55.702649+00:00"
+      "published": "2026-12-18T14:33:45.259829+00:00"
     },
     {
       "title": "Gold and Silver Under Pressure, But a Technical Rebound May Be Near",
@@ -361,7 +361,7 @@
       "source": "Investing.com Metals",
       "category": "commodities",
       "region": "Global",
-      "published": "2026-12-18T14:05:55.702620+00:00"
+      "published": "2026-12-18T14:33:45.259806+00:00"
     },
     {
       "title": "Gold: The Calm Before the Storm",
@@ -369,7 +369,7 @@
       "source": "Investing.com Metals",
       "category": "commodities",
       "region": "Global",
-      "published": "2026-12-18T14:05:55.702597+00:00"
+      "published": "2026-12-18T14:33:45.259784+00:00"
     },
     {
       "title": "China widens fight against auto price wars as margins erode",
@@ -377,7 +377,7 @@
       "source": "Nikkei Asia",
       "category": "stocks",
       "region": "Asia",
-      "published": "2026-12-18T14:05:47.925277+00:00"
+      "published": "2026-12-18T14:33:38.269227+00:00"
     },
     {
       "title": "Japan startup uses laser to keep drone flying for 12 hours",
@@ -385,7 +385,7 @@
       "source": "Nikkei Asia",
       "category": "stocks",
       "region": "Asia",
-      "published": "2026-12-18T14:05:47.925250+00:00"
+      "published": "2026-12-18T14:33:38.269204+00:00"
     },
     {
       "title": "Japan civilian control faces scrutiny after SDF officer's death",
@@ -393,7 +393,7 @@
       "source": "Nikkei Asia",
       "category": "stocks",
       "region": "Asia",
-      "published": "2026-12-18T14:05:47.925224+00:00"
+      "published": "2026-12-18T14:33:38.269182+00:00"
     },
     {
       "title": "Thailand's CP faces additional conditions for virtual bank license",
@@ -401,7 +401,7 @@
       "source": "Nikkei Asia",
       "category": "stocks",
       "region": "Asia",
-      "published": "2026-12-18T14:05:47.925198+00:00"
+      "published": "2026-12-18T14:33:38.269160+00:00"
     },
     {
       "title": "Seoul's Czech nuclear power plans advance but US royalties limit EU scope",
@@ -409,7 +409,7 @@
       "source": "Nikkei Asia",
       "category": "stocks",
       "region": "Asia",
-      "published": "2026-12-18T14:05:47.925167+00:00"
+      "published": "2026-12-18T14:33:38.269133+00:00"
     },
     {
       "title": "Myanmar military's fight for border trade puts Thailand in a bind",
@@ -417,7 +417,7 @@
       "source": "Nikkei Asia",
       "category": "stocks",
       "region": "Asia",
-      "published": "2026-12-18T14:05:47.925137+00:00"
+      "published": "2026-12-18T14:33:38.269108+00:00"
     },
     {
       "title": "Vietnam fast-tracks airport near Hanoi for APEC leaders",
@@ -425,7 +425,7 @@
       "source": "Nikkei Asia",
       "category": "stocks",
       "region": "Asia",
-      "published": "2026-12-18T14:05:47.925114+00:00"
+      "published": "2026-12-18T14:33:38.269088+00:00"
     },
     {
       "title": "Through the Lens: The Year in Asia, January to June",
@@ -433,7 +433,7 @@
       "source": "Nikkei Asia",
       "category": "stocks",
       "region": "Asia",
-      "published": "2026-12-18T14:05:47.925089+00:00"
+      "published": "2026-12-18T14:33:38.269067+00:00"
     },
     {
       "title": "South Korea approves $7.6bn for Texas power plant ahead of Lee-Trump talks",
@@ -441,7 +441,7 @@
       "source": "Nikkei Asia",
       "category": "stocks",
       "region": "Asia",
-      "published": "2026-12-18T14:05:47.925056+00:00"
+      "published": "2026-12-18T14:33:38.269038+00:00"
     },
     {
       "title": "'Time running out' as China bends Taiwan Strait status quo: think tank",
@@ -449,7 +449,7 @@
       "source": "Nikkei Asia",
       "category": "stocks",
       "region": "Asia",
-      "published": "2026-12-18T14:05:47.925026+00:00"
+      "published": "2026-12-18T14:33:38.269012+00:00"
     },
     {
       "title": "US set to wall off market from Chinese cars as analysts warn of pitfalls",
@@ -457,7 +457,7 @@
       "source": "Nikkei Asia",
       "category": "stocks",
       "region": "Asia",
-      "published": "2026-12-18T14:05:47.924993+00:00"
+      "published": "2026-12-18T14:33:38.268984+00:00"
     },
     {
       "title": "Pakistan signals J-35 buy from China to gain stealth capability",
@@ -465,7 +465,7 @@
       "source": "Nikkei Asia",
       "category": "stocks",
       "region": "Asia",
-      "published": "2026-12-18T14:05:47.924963+00:00"
+      "published": "2026-12-18T14:33:38.268960+00:00"
     },
     {
       "title": "Kioxia to buy Toshiba's Philippine SSD assembly plant amid AI boom",
@@ -473,7 +473,7 @@
       "source": "Nikkei Asia",
       "category": "stocks",
       "region": "Asia",
-      "published": "2026-12-18T14:05:47.924918+00:00"
+      "published": "2026-12-18T14:33:38.268935+00:00"
     },
     {
       "title": "Editor's Choice: Singapore's tech hub status tested by U.S.-China rivalry",
@@ -481,7 +481,7 @@
       "source": "Nikkei Asia",
       "category": "stocks",
       "region": "Asia",
-      "published": "2026-12-18T14:05:47.924885+00:00"
+      "published": "2026-12-18T14:33:38.268906+00:00"
     },
     {
       "title": "Sara Duterte's ouster raises questions over Philippines' next leader",
@@ -489,7 +489,7 @@
       "source": "Nikkei Asia",
       "category": "stocks",
       "region": "Asia",
-      "published": "2026-12-18T14:05:47.924859+00:00"
+      "published": "2026-12-18T14:33:38.268883+00:00"
     },
     {
       "title": "Eurasia moves to center of US strategic competition with China",
@@ -497,7 +497,7 @@
       "source": "Nikkei Asia",
       "category": "stocks",
       "region": "Asia",
-      "published": "2026-12-18T14:05:47.924833+00:00"
+      "published": "2026-12-18T14:33:38.268861+00:00"
     },
     {
       "title": "Asian shares gain after Nvidia powers rise in US tech stocks",
@@ -505,7 +505,7 @@
       "source": "Nikkei Asia",
       "category": "stocks",
       "region": "Asia",
-      "published": "2026-12-18T14:05:47.924804+00:00"
+      "published": "2026-12-18T14:33:38.268836+00:00"
     },
     {
       "title": "BOJ chief Ueda puts wage talks, consumption tax cut in focus for 2027",
@@ -513,7 +513,7 @@
       "source": "Nikkei Asia",
       "category": "stocks",
       "region": "Asia",
-      "published": "2026-12-18T14:05:47.924771+00:00"
+      "published": "2026-12-18T14:33:38.268808+00:00"
     },
     {
       "title": "Japan overhauls its defense strategy: 5 things to know",
@@ -521,7 +521,7 @@
       "source": "Nikkei Asia",
       "category": "stocks",
       "region": "Asia",
-      "published": "2026-12-18T14:05:47.924744+00:00"
+      "published": "2026-12-18T14:33:38.268777+00:00"
     },
     {
       "title": "Japan overhauls its defense strategy: 5 things to know",
@@ -529,7 +529,295 @@
       "source": "Nikkei Asia",
       "category": "stocks",
       "region": "Asia",
-      "published": "2026-12-18T14:05:47.924691+00:00"
+      "published": "2026-12-18T14:33:38.268719+00:00"
+    },
+    {
+      "title": "Copper price forecast for 2027: Can the metals market's fading AI trade rally?",
+      "link": "https://www.cnbc.com/2026/12/18/copper-price-forecast.html",
+      "source": "CNBC",
+      "category": "commodities",
+      "region": "US",
+      "published": "2026-12-18T14:32:46+00:00"
+    },
+    {
+      "title": "Micron’s days of blowout earnings forecasts may be in the past",
+      "link": "https://www.marketwatch.com/story/microns-days-of-blowout-earnings-forecasts-may-be-in-the-past-and-its-stock-is-feeling-the-pressure-b0bd523f?mod=mw_rss_topstories",
+      "source": "MarketWatch",
+      "category": "stocks",
+      "region": "US",
+      "published": "2026-12-18T14:32:00+00:00"
+    },
+    {
+      "title": "The New Generation of Stock Market Giants Threatens to Change the Rules of Passive Investing - Funds Society",
+      "link": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxQb0w1Nkh1cTJKNWk1cDlxQ1B5YW5TNExLZURmbnVvOXdJM0pFSzg5TlVZWnIySkN1X2NKYkJNd0NrQjhBZmF4VXlGLVhzQzRtcG9hTEFWQlE2R0Q3MjZNZGdkOWw3S29LbUdIOVNBdG1UY1BGc09PY1JPUmhDVzA1TEtVdm42aFB6RFdBSmZ2ZjV6aHZLOHpyNTdxTDhaWWVjMDYtZE53NVNzYS1HdU8xeHUwSkdZWkl4WklEQURfTUlpN3VqREg2cjdKalhjR1pHbUtMTlln?oc=5",
+      "source": "Funds Society",
+      "category": "stocks",
+      "region": "UK",
+      "published": "2026-12-18T14:30:31+00:00"
+    },
+    {
+      "title": "Cyber Attack Hits Orlen's Operations in Three European Countries - Crude Oil Prices Today | OilPrice.com",
+      "link": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxOZXdwdVFKM3pBM1Z2eGd0WU81ZlJTSXF2cGN4bFVwV180UW44VjE5V0xpaGxBcWd2OHBNN1kwald1TTdBSGV2dzJFWkFkZW5zQzJtQXU1MkdEX2N4THcxUk5UVGV2VXdPcmtXbE96RWlwZW93UVNmMzFQSnp6NEJGYkJsanRGanVmaXlNX2lnbHE0TG8zc3pVaURoVFFHWXFuNXhuVkVxOV9OX2lkUGFyNkE3dWhIa2NqelFV0gHAAUFVX3lxTE1OVUdWcE8wQUtBSS0yeUxFc0FVN2E1UUs0LWNHZktqdmhqRHFSTWkyenZ0M0VrT2dWakhXRkRxcGVsYmg3R2ZSZG5kMDFaNDlwM3JoMnAxc1dWRUlGNXhvclJqSDE0dGZMUi04aGx6ci1kdDRJdktveU9HZUw1WEowRmtFdjRpSzYyZVlGT0dyNGRlQm0yeDVkN2tLNGdwZVVseFZlSDQyNHRtNjhZdlh2QkcxZERkOS1xMG9PejRFaw?oc=5",
+      "source": "Crude Oil Prices Today | OilPrice.com",
+      "category": "commodities",
+      "region": "Global",
+      "published": "2026-12-18T14:30:00+00:00"
+    },
+    {
+      "title": "Carnival in charts: Passengers carried reach 3.2M in FQ4; occupancy at 102%",
+      "link": "https://seekingalpha.com/news/4684423-carnival-in-charts-passengers-carried-reaches-32m-in-fq4-occupancy-at-102?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news",
+      "source": "Seeking Alpha",
+      "category": "stocks",
+      "region": "US",
+      "published": "2026-12-18T14:25:14+00:00"
+    },
+    {
+      "title": "Fiserv launches post-quantum security practice for banks, credit unions to confront cyber threats",
+      "link": "https://seekingalpha.com/news/4684422-fiserv-launches-post-quantum-security-practice-for-banks-credit-unions-to-confront-cyber-threats?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news",
+      "source": "Seeking Alpha",
+      "category": "stocks",
+      "region": "US",
+      "published": "2026-12-18T14:24:24+00:00"
+    },
+    {
+      "title": "Moderna on pace for third highest best-performing stock in a year since '96",
+      "link": "https://seekingalpha.com/news/4684427-moderna-on-pace-for-third-highest-best-performing-stock-in-a-year-since-96?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news",
+      "source": "Seeking Alpha",
+      "category": "stocks",
+      "region": "US",
+      "published": "2026-12-18T14:24:01+00:00"
+    },
+    {
+      "title": "Inside Wealth: Family offices butt heads as they try to boost headcount",
+      "link": "https://www.cnbc.com/2026/12/18/family-offices-to-boost-salaries-and-hiring-in-2027-amid-talent-war.html",
+      "source": "CNBC",
+      "category": "stocks",
+      "region": "US",
+      "published": "2026-12-18T14:21:08+00:00"
+    },
+    {
+      "title": "Darden Set To Extend Breakout On Q2 Results, Outlook, Uber Partnership - Investor's Business Daily",
+      "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxQaUdNODBjRTF1YmZGQnRLS2MyUTlKVlJPLXNNOVNNN2tFUnJzYmVacVpwdHNxaXBORllGSWdVMkJIbTdUN1NkLUx2S2U2MlRKTnZ5eGpIX0NiTUR2anhFMURIMk1IdHQyTzZ1RG5oanEyaFo2a3J2YWZJUXFuZ2hSWkoyREVyWGNFNmdqek9Pem8yXzhyNElfVzdwVkJKV2p2Y0duZHVxT041RVNmaDFMSThsaTRqUQ?oc=5",
+      "source": "Investor's Business Daily",
+      "category": "stocks",
+      "region": "US",
+      "published": "2026-12-18T14:21:00+00:00"
+    },
+    {
+      "title": "Carnival raises dividend by 33.3% to $0.20",
+      "link": "https://seekingalpha.com/news/4684426-carnival-raises-dividend-by-333-to-020?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news",
+      "source": "Seeking Alpha",
+      "category": "stocks",
+      "region": "US",
+      "published": "2026-12-18T14:20:11+00:00"
+    },
+    {
+      "title": "Wells Fargo names CrowdStrike, Oracle among top software picks for 2027",
+      "link": "https://seekingalpha.com/news/4684421-wells-fargo-names-crowdstrike-oracle-among-top-software-picks-for-2027?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news",
+      "source": "Seeking Alpha",
+      "category": "stocks",
+      "region": "US",
+      "published": "2026-12-18T14:17:23+00:00"
+    },
+    {
+      "title": "Micron offers year-end reassurance on AI buildout. But skepticism remains",
+      "link": "https://www.cnbc.com/2026/12/18/micron-closes-2026-on-reassuring-note-for-ai-buildout-skeptics-remain.html",
+      "source": "CNBC",
+      "category": "stocks",
+      "region": "US",
+      "published": "2026-12-18T14:16:33+00:00"
+    },
+    {
+      "title": "Beyond regular dividends: Nestle, ABB, TCS among 5 firms that announced special payouts in 2026 - Who paid the highest?",
+      "link": "https://www.livemint.com/market/stock-market-news/beyond-regular-dividends-nestle-abb-tcs-among-5-firms-that-announced-special-payouts-in-2026-who-paid-the-highest-11797600831760.html",
+      "source": "Livemint Markets",
+      "category": "stocks",
+      "region": "India",
+      "published": "2026-12-18T14:16:27+00:00"
+    },
+    {
+      "title": "Copper price forecast for 2027: Can the metals market's fading AI trade rally? - CNBC",
+      "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTE54amNMa0poY1ZabTBKcnkxQVlFOUJkdzhPdFdRMHNZVlp5bUE1SjhpSGZONzYyUjN1QkxGcWJzYWdSWXh5X2dwS2owYWVyV2ZlNmFRQUpud1JZQjN5MURxS241aVRrbXY3X1HSAW9BVV95cUxPc21vOGVDMXdDSDNoVnlhSGpIZk1jRWZOajAwV0tiZUlsS05yZVpCZHNoREVQSnc5bDZOclJOTWJqU1VqZXZyeG40dEhrcjUzdThUVFhuM3dIaDJBY1hhZGp2d253Zk5EVlJtQ0t1Yk0?oc=5",
+      "source": "CNBC",
+      "category": "commodities",
+      "region": "Global",
+      "published": "2026-12-18T14:16:19+00:00"
+    },
+    {
+      "title": "Carnival Non-GAAP EPS of $0.24 beats by $0.02, revenue of $6.46B misses by $10M",
+      "link": "https://seekingalpha.com/news/4684424-carnival-non-gaap-eps-of-0_24-beats-by-0_02-revenue-of-6_46b-misses-by-10m?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news",
+      "source": "Seeking Alpha",
+      "category": "stocks",
+      "region": "US",
+      "published": "2026-12-18T14:16:18+00:00"
+    },
+    {
+      "title": "Goldman banker's ties to Pentagon attract Democrats' attention - report",
+      "link": "https://seekingalpha.com/news/4684364-goldman-bankers-ties-to-pentagon-attract-democrats-attention---report?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news",
+      "source": "Seeking Alpha",
+      "category": "stocks",
+      "region": "US",
+      "published": "2026-12-18T14:15:40+00:00"
+    },
+    {
+      "title": "Dow pops 1,000 points, Nasdaq gains 4% as tech sector leads market rebound - CNBC",
+      "link": "https://news.google.com/rss/articles/CBMid0FVX3lxTE13SVRXMUs1NExncFRkUHgzTXo2NzdpcDRyWl9ITFo1ZkNDZHA4bERabFpFbzFvMXlLb2UwRXNEOGNFb1pGUDVhNXEzTFkxdGRxcnhYNEFmel9BeWg5dENWRVNTQ19zb3Bvam1VVENRTXlFT2wzSU9z?oc=5",
+      "source": "CNBC",
+      "category": "stocks",
+      "region": "UK",
+      "published": "2026-12-18T14:15:30+00:00"
+    },
+    {
+      "title": "Owning Thousands of Stocks Doesn't Necessarily Make You Diversified. Here's the Problem (and 3 ETF Ideas That Fix It). - The Motley Fool",
+      "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxPZ2VnZmtwRG95T2xFQ2ZZZ3BtOFRYd096WHlJZ1RKT3ptSG92RXRPdk41UGdLY1FQZFR1ZWJJaTUwSG9hRHg3TVhjR0lJRWhWR0d2NjA4dzJDeWR1bkE1RDNuUlFHN0Y2MUNOZTdJV1VIaTFQd0swU3A1Slo3T0RxRlZ4cFNSY1Q5MUU0elUzb0R6M1VIN05rODFfVi1Gb0l6c3FVb2I1dkMzLUdq?oc=5",
+      "source": "The Motley Fool",
+      "category": "stocks",
+      "region": "US",
+      "published": "2026-12-18T14:15:02+00:00"
+    },
+    {
+      "title": "‘My wife thinks I’d be foolish to give him money’: My brother needs $2,000 to buy his kids Christmas gifts. Do I say yes?",
+      "link": "https://www.marketwatch.com/story/i-can-afford-it-my-brother-asked-me-for-2-000-to-buy-his-children-christmas-gifts-do-i-say-yes-1b8d78e5?mod=mw_rss_topstories",
+      "source": "MarketWatch",
+      "category": "stocks",
+      "region": "US",
+      "published": "2026-12-18T14:15:00+00:00"
+    },
+    {
+      "title": "Live updates: Bitcoin struggles to sustain recovery as Micron falls despite record earnings - CoinDesk",
+      "link": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxQX19XLTF1RDFjcGNYdzAxTG5MOFE0TEZPMmctOEhud2VycFpXU1Bvc2YxekhuenNMQmlVVXI3UnA2SEZUN0h5bVdXZXhTa0RKS2hiV0JPeTZDeUVLXzhMVEV3T3MyRHZwNUhCcGlZVlhieGN2dG9kMWlrazBDZC1obFdvRjE4RTVFdF9DRU5aUGVWOEZSZ3BEd1VKYTE5aUlQQlJMcTZqNFY1YnFsbkdKRGU1aHR4b0lsbmxNNU5TZm1uNnc?oc=5",
+      "source": "CoinDesk",
+      "category": "crypto",
+      "region": "Global",
+      "published": "2026-12-18T14:14:54+00:00"
+    },
+    {
+      "title": "Stock market today: Dow, S&P 500, Nasdaq futures mixed after Micron earnings - Yahoo Finance",
+      "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxQemlnRFB4TE5XcGo1S1ZZa0tYc3Z2RWFCZk4xOWlYZUxuOE9HYVE5ZGtHX1RkWk9qc0FXNHRYN3pObzdzZVhRSzB5TVBOUFp5aG52WkVqQXdpZllkYUFqbkFkMS0zTHg3MzFlT052bU02aGhFenFwTFdWU0JWMUhKdzE3Rmt5dEJUdDdOOE90LUNodG5lbElZR2sxaXdtNlUwdW11ckJjR05uLTNqbFhOU2FkU0RfUEk?oc=5",
+      "source": "Yahoo Finance",
+      "category": "indices",
+      "region": "US",
+      "published": "2026-12-18T14:13:21+00:00"
+    },
+    {
+      "title": "Russian central bank warns of rate hikes as drone attacks drive up prices",
+      "link": "https://www.investing.com/news/economy-news/russian-central-bank-warns-of-rate-hikes-as-drone-attacks-drive-up-prices-5095167",
+      "source": "Investing.com",
+      "category": "stocks",
+      "region": "Global",
+      "published": "2026-12-18T14:12:59+00:00"
+    },
+    {
+      "title": "Trump to review White House report on Fed’s Cook \"soon,\" Hassett says",
+      "link": "https://www.investing.com/news/economy-news/trump-to-review-white-house-report-on-feds-cook-soon-hassett-says-5095147",
+      "source": "Investing.com",
+      "category": "stocks",
+      "region": "Global",
+      "published": "2026-12-18T14:12:45+00:00"
+    },
+    {
+      "title": "Greenlane Holdings elects directors and approves proposals at annual meeting",
+      "link": "https://www.investing.com/news/sec-filings/greenlane-holdings-elects-directors-and-approves-proposals-at-annual-meeting-93CH-5095166",
+      "source": "Investing.com",
+      "category": "stocks",
+      "region": "Global",
+      "published": "2026-12-18T14:12:45+00:00"
+    },
+    {
+      "title": "Mangione due for sentencing in health insurance CEO killing case",
+      "link": "https://www.investing.com/news/stock-market-news/mangione-due-for-sentencing-in-health-insurance-ceo-killing-case-5094741",
+      "source": "Investing.com",
+      "category": "stocks",
+      "region": "Global",
+      "published": "2026-12-18T14:12:27+00:00"
+    },
+    {
+      "title": "Don’t Hold Your Breath for a Bitcoin Rally, This Analyst Says - WSJ",
+      "link": "https://news.google.com/rss/articles/CBMi-wFBVV95cUxORnA0UmhmcmRZbllCVlF5amhJRmQ4dWNoQ05jVzFZQmNHelJXN2F2cFI4N3cxRllsTnU1VmNSb2JHb0puUjBRY1ZxdTdfMFNOVlRKV21QT3ZZVVprdnZweWdEVVVxY1pZVVZ6Y2NVTTBwcHEzUUdIWnBXaXI0cDJLak5YTWEwdWNKY2FJMmpsV1MtSXpydUdHcG4wRmJqMDdBUE9QbG5nbkZuYUxjd3V1Qzg3c0ZYbm0tNDdhWTAwTWVuQThRMVVMYzdMZ3RKbUFIY1JnYW12UDZfR1RiRnk5aVRKejFMOFVycDFBUGZTUzc2SEhhTnFMY3l2cw?oc=5",
+      "source": "WSJ",
+      "category": "crypto",
+      "region": "US",
+      "published": "2026-12-18T14:12:21+00:00"
+    },
+    {
+      "title": "Wall Street faces record $7.6T options expiration on ’triple witching’ Friday",
+      "link": "https://www.investing.com/news/stock-market-news/wall-street-faces-record-76t-options-expiration-on-triple-witching-friday-5095165",
+      "source": "Investing.com",
+      "category": "stocks",
+      "region": "Global",
+      "published": "2026-12-18T14:12:00+00:00"
+    },
+    {
+      "title": "Earnings call transcript: Tokyo Lifestyle posts H1 2027 profit, shares jump 74%",
+      "link": "https://www.investing.com/news/transcripts/earnings-call-transcript-tokyo-lifestyle-posts-h1-2027-profit-shares-jump-74-93CH-5095163",
+      "source": "Investing.com",
+      "category": "stocks",
+      "region": "Global",
+      "published": "2026-12-18T14:10:36+00:00"
+    },
+    {
+      "title": "Stock Market Today: Micron Guidance Disappoints, Denting Momentum Behind Stocks - WSJ",
+      "link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxOQ3hnXzFNaDJCQ0d0bmRBQmF5LUNBdGY0MEIzVGZpNHg5SWlBcFVuSl9Fa3VzNkpwTHN2alpsUnFLMnY2TVRRbGh3TVdLbW1nUXM5aVZHeGljWFd3cWhLS3RONDNKUnlUZFJpZldJYW9IMUZFTTdnSDV2T2E5OFVjR1pwRC0tcGM?oc=5",
+      "source": "WSJ",
+      "category": "stocks",
+      "region": "UK",
+      "published": "2026-12-18T14:10:00+00:00"
+    },
+    {
+      "title": "Fr8Tech launches AI assistant in Fleet Rocket TMS with MCP server",
+      "link": "https://www.investing.com/news/company-news/fr8tech-launches-ai-assistant-in-fleet-rocket-tms-with-mcp-server-93CH-5095154",
+      "source": "Investing.com",
+      "category": "stocks",
+      "region": "Global",
+      "published": "2026-12-18T14:08:30+00:00"
+    },
+    {
+      "title": "Black Rock Coffee Bar opens 25th Colorado location in Peyton",
+      "link": "https://www.investing.com/news/company-news/black-rock-coffee-bar-opens-25th-colorado-location-in-peyton-93CH-5095153",
+      "source": "Investing.com",
+      "category": "stocks",
+      "region": "Global",
+      "published": "2026-12-18T14:08:28+00:00"
+    },
+    {
+      "title": "Legacy Education to move listing from NYSE American to Nasdaq",
+      "link": "https://www.investing.com/news/company-news/legacy-education-to-move-listing-from-nyse-american-to-nasdaq-93CH-5095152",
+      "source": "Investing.com",
+      "category": "stocks",
+      "region": "Global",
+      "published": "2026-12-18T14:08:27+00:00"
+    },
+    {
+      "title": "Fiserv launches post-quantum security practice for banks",
+      "link": "https://www.investing.com/news/company-news/fiserv-launches-postquantum-security-practice-for-banks-93CH-5095150",
+      "source": "Investing.com",
+      "category": "stocks",
+      "region": "Global",
+      "published": "2026-12-18T14:08:25+00:00"
+    },
+    {
+      "title": "Brent oil holds near $90 as Iranian tanker attacks spread beyond Strait of Hormuz",
+      "link": "https://www.cnbc.com/2026/12/18/oil-prices-brent-wti-crude-iran-war.html",
+      "source": "CNBC",
+      "category": "commodities",
+      "region": "US",
+      "published": "2026-12-18T14:05:45+00:00"
+    },
+    {
+      "title": "‘This keeps me awake at night’: Could rogue AI agents empty my bank account and life savings?",
+      "link": "https://www.marketwatch.com/story/this-keeps-me-awake-at-night-could-rogue-ai-agents-empty-my-bank-account-and-life-savings-814bf053?mod=mw_rss_topstories",
+      "source": "MarketWatch",
+      "category": "stocks",
+      "region": "US",
+      "published": "2026-12-18T14:04:00+00:00"
+    },
+    {
+      "title": "2026 was the most dangerous year for global shipping in decades",
+      "link": "https://www.ft.com/content/35a65714-950c-422a-9a33-9f1aad8889c9?syn-25a6b1a6=1",
+      "source": "Financial Times",
+      "category": "stocks",
+      "region": "UK",
+      "published": "2026-12-18T14:03:57+00:00"
     },
     {
       "title": "Bitcoin Price Falls Below $44,000 as Micron Slides and Bank of Japan Hikes Rates",
@@ -538,6 +826,22 @@
       "category": "crypto",
       "region": "Global",
       "published": "2026-12-18T14:03:57+00:00"
+    },
+    {
+      "title": "Silver Price Forecast: Rising Yields Keep $40 Support in Focus - FXEmpire",
+      "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxQNzVSYmtPTmFKU185M2ZRNlpxTExCWW8tLUNhX1UxWXdSWFBQckQtS3NsM0xuM3lxeENlOXpzN2MtN2JWb0JNSzh6WXc4UVZFZjVScGJpUlh3T2xJNDlOUnBxeng4NlE2WV9QN1dOQW9QTmVRa3lhM1pIM05icHVaWkRPaEUwLTFxZFM1YnRTZHlKRHVmSkExbWpLUlFiNXdwenNmZllTdWZYNThMeVE0ZQ?oc=5",
+      "source": "FXEmpire",
+      "category": "commodities",
+      "region": "Global",
+      "published": "2026-12-18T14:03:24+00:00"
+    },
+    {
+      "title": "Nike tests Wall Street’s patience with a turnaround that’s taking years to manifest",
+      "link": "https://www.marketwatch.com/story/nikes-earnings-test-wall-streets-patience-with-a-turnaround-thats-taking-years-to-manifest-3f13347a?mod=mw_rss_topstories",
+      "source": "MarketWatch",
+      "category": "stocks",
+      "region": "US",
+      "published": "2026-12-18T14:03:00+00:00"
     },
     {
       "title": "Our top 10 things to watch in the stock market Friday",
@@ -552,16 +856,8 @@
       "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxQQm9qUHNNQ1hLdU4yejNBNERSYmpIQy0yaVVVWTJJMDl2MkJySW1mMDRfNVUyTTQ1ODlUQkx5ZldHNlQ5OG94TGNUNnppeDVYQXZPa1pJVldyNlZaQVN1ZmNhWnRhNnBXYkVmM0RfN3ItZExiMDdyYVl1dEJTVTVLdGl1R291dm9ZblZvdGU5cUdlaUF4NTZ5d3FYa3RyWWFFZjh1OGZ0VQ?oc=5",
       "source": "CNBC",
       "category": "stocks",
-      "region": "UK",
+      "region": "Asia",
       "published": "2026-12-18T14:02:18+00:00"
-    },
-    {
-      "title": "Intel in spotlight as GF Securities lowers price target on PC weakness, margin concerns",
-      "link": "https://seekingalpha.com/news/4684408-intel-in-spotlight-as-gf-securities-lowers-price-target-on-pc-weakness-margin-concerns?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news",
-      "source": "Seeking Alpha",
-      "category": "stocks",
-      "region": "US",
-      "published": "2026-12-18T14:02:07+00:00"
     },
     {
       "title": "Nasdaq-100 futures slide, dragged lower by Micron’s post-earnings slump: Live updates - CNBC",
@@ -596,12 +892,28 @@
       "published": "2026-12-18T14:00:00+00:00"
     },
     {
-      "title": "Franklin Genomic Advancements ETF declares $0.0093 dividend",
-      "link": "https://seekingalpha.com/news/4684417-franklin-genomic-advancements-etf-declares-00093-dividend?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news",
-      "source": "Seeking Alpha",
+      "title": "Standard Chartered sticks with bullish Arbitrum outlook despite crypto selloff - The Block",
+      "link": "https://news.google.com/rss/articles/CBMizgFBVV95cUxNdHI2cXFIbE5SeTJOcDRxLUVybmpsTFRaa25WcDVkMXBTSmdCM0ptMUU4czdXQnJ6ZGo1N3RfbmRCTU02V0V3R0dEX2JlNjMtMjZUdHBxZXhGcHFsNUplNnNLUzZUUC00OHpoYkF4V09uMTZra1FmZHlKNTRLTE92UE5vN01PamhVeUh0SDRuMlZhNUxGMGxmNEdEbURlVHpPMXNJN19QcllmTWRpbG83M1FQRGhhTzBqR3hidHRSTy1hbU1HTkkzSmUxa1Exdw?oc=5",
+      "source": "The Block",
+      "category": "crypto",
+      "region": "Asia",
+      "published": "2026-12-18T14:00:00+00:00"
+    },
+    {
+      "title": "Freshfields partners quit after leaked comments about Middle East",
+      "link": "https://www.ft.com/content/41436b6b-afee-41b8-9949-d3649164e2f7?syn-25a6b1a6=1",
+      "source": "Financial Times",
       "category": "stocks",
-      "region": "US",
-      "published": "2026-12-18T13:57:18+00:00"
+      "region": "UK",
+      "published": "2026-12-18T13:59:18+00:00"
+    },
+    {
+      "title": "Gold falls below $3,650, silver sheds 2.5% as Bank of Japan hikes rates, U.S. dollar firms – Kitco AM Report - Kitco",
+      "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxPT1pEYkVCNzhOTVNIUEJMQmw1ZktSOHBkN2h6WF9aYUt2al9PTDdWX2c1a1JfMHBpVWkwdTdONlVWSGFEajFBU2xBZFZkb1JMRnBvYlowVmhNX0huYnhwS01YQUgxTnZYNWtmMTBkcnY5U0ZNU0Y2ZkRPNjJUTUJsSzRHQTJpeC1odkVHZGpGZUk0VWJNa2Jtb3d0X1plSFl3Y0k5eXY5TkVvdnlWcmloaF8tcDZ3cDQ?oc=5",
+      "source": "Kitco",
+      "category": "commodities",
+      "region": "Global",
+      "published": "2026-12-18T13:57:35+00:00"
     },
     {
       "title": "Missed RMDs cost Americans over $1 billion a year. Here’s an easy fix.",
@@ -620,12 +932,12 @@
       "published": "2026-12-18T13:56:51+00:00"
     },
     {
-      "title": "Darden gains as Olive Garden sales growth supports higher FY27 outlook",
-      "link": "https://seekingalpha.com/news/4684365-darden-gains-as-olive-garden-sales-growth-supports-higher-fy27-outlook?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news",
-      "source": "Seeking Alpha",
-      "category": "stocks",
-      "region": "US",
-      "published": "2026-12-18T13:55:54+00:00"
+      "title": "Bitcoin Stuck in a Range? Bitrue AI Has Something Special for Traders",
+      "link": "https://beincrypto.com/bitcoin-stuck-in-range-bitrue-ai/",
+      "source": "BeInCrypto",
+      "category": "crypto",
+      "region": "Global",
+      "published": "2026-12-18T13:56:49+00:00"
     },
     {
       "title": "JPMorgan Says Bitcoin Positioning Turns Bearish on Quantum Fears as Dimon Sets July Target",
@@ -636,44 +948,12 @@
       "published": "2026-12-18T13:54:50+00:00"
     },
     {
-      "title": "Franklin U.S. Small Cap Multifactor Index ETF declares $0.297 dividend",
-      "link": "https://seekingalpha.com/news/4684416-franklin-u-s-small-cap-multifactor-index-etf-declares-0_297-dividend?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news",
-      "source": "Seeking Alpha",
-      "category": "stocks",
-      "region": "US",
-      "published": "2026-12-18T13:54:24+00:00"
-    },
-    {
-      "title": "SharkNinja stock Buy rating reiterated by Stifel ahead of 2027 outlook",
-      "link": "https://www.investing.com/news/analyst-ratings/sharkninja-stock-buy-rating-reiterated-by-stifel-ahead-of-2027-outlook-93CH-5095112",
-      "source": "Investing.com",
-      "category": "stocks",
+      "title": "Oil Prices Surge Above $80 as Iran Strikes Eight Tankers",
+      "link": "https://beincrypto.com/oil-prices-above-80-iran-tankers/",
+      "source": "BeInCrypto",
+      "category": "crypto",
       "region": "Global",
-      "published": "2026-12-18T13:52:51+00:00"
-    },
-    {
-      "title": "Jefferies reiterates Buy on Signet Jewelers stock, keeps $200 target",
-      "link": "https://www.investing.com/news/analyst-ratings/jefferies-reiterates-buy-on-signet-jewelers-stock-keeps-200-target-93CH-5095111",
-      "source": "Investing.com",
-      "category": "stocks",
-      "region": "Global",
-      "published": "2026-12-18T13:52:50+00:00"
-    },
-    {
-      "title": "Franklin U.S. Mid Cap Multifactor Index ETF declares $0.4671 dividend",
-      "link": "https://seekingalpha.com/news/4684415-franklin-u-s-mid-cap-multifactor-index-etf-declares-0_4671-dividend?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news",
-      "source": "Seeking Alpha",
-      "category": "stocks",
-      "region": "US",
-      "published": "2026-12-18T13:52:35+00:00"
-    },
-    {
-      "title": "ConnectM plans NYSE American uplisting and public offering",
-      "link": "https://www.investing.com/news/company-news/connectm-plans-nyse-american-uplisting-and-public-offering-93CH-5095110",
-      "source": "Investing.com",
-      "category": "stocks",
-      "region": "Global",
-      "published": "2026-12-18T13:52:34+00:00"
+      "published": "2026-12-18T13:54:09+00:00"
     },
     {
       "title": "World Liberty Financial agrees to pay $36.5K in Justin Sun legal costs",
@@ -684,20 +964,20 @@
       "published": "2026-12-18T13:51:47+00:00"
     },
     {
+      "title": "Strategy Stock’s 56% Price Target Cut Could Spell Trouble for Bitcoin in 2027 - Barron's",
+      "link": "https://news.google.com/rss/articles/CBMiekFVX3lxTE1IZDRCSTUyelFId3ppUFB6dXNmc1h4bmcyN29IeGtQU09qc2pGV0VqbFBTRVNtMUZNMzR3ZjRVNFhOQy1wMWNmRGlwbUptSTU4S04xc3Jhdlh3YTREbDlHOEN0MU5PMFdYWmUwWHVVcHh1cEVxNHFRejNn?oc=5",
+      "source": "Barron's",
+      "category": "crypto",
+      "region": "Global",
+      "published": "2026-12-18T13:51:00+00:00"
+    },
+    {
       "title": "Lake Charles LNG Revived as Souki’s Phoenix Partners With Energy Transfer - Natural Gas Intelligence",
       "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxOU041YncwRmRmYU9GSmtjX05MMlVxWG9Cc2JJS1RucENSaGw3OUJUR3p6VmR6RFdBczVBWHpla1UzeGtkWVNQVFp6bWt1TzdqaFAtMm5ZOWF1YlhVUl9ZN2NMRTg4blN0TnB5WmtVWU9pLXNVYW5qSy1tcTlIR3dhanNaMnZqUGZQOVlMSjlzQU5ZZ0ZsVFN2VmZUMmY5QS1CbWZlcDcybkhwSXJUSHlF?oc=5",
       "source": "Natural Gas Intelligence",
       "category": "commodities",
       "region": "Global",
       "published": "2026-12-18T13:50:41+00:00"
-    },
-    {
-      "title": "Franklin Core U.S. Enhanced Equity ETF declares $0.3172 dividend",
-      "link": "https://seekingalpha.com/news/4684414-franklin-core-us-enhanced-equity-etf-declares-03172-dividend?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news",
-      "source": "Seeking Alpha",
-      "category": "stocks",
-      "region": "US",
-      "published": "2026-12-18T13:50:35+00:00"
     },
     {
       "title": "Bitcoin ETFs bleed $1.15 billion in six days as Ethereum attracts fresh capital",
@@ -708,52 +988,20 @@
       "published": "2026-12-18T13:50:26+00:00"
     },
     {
-      "title": "Tuttle Capital Memory Stack Income Blast ETF declares $0.06 dividend",
-      "link": "https://seekingalpha.com/news/4684413-tuttle-capital-memory-stack-income-blast-etf-declares-0_06-dividend?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news",
-      "source": "Seeking Alpha",
+      "title": "Stock Market Today: Dow Dips Ahead Of Inflation Survey; Micron Dives On Earnings (Live Coverage) - Investor's Business Daily",
+      "link": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxOdURuRVp1Q0pNaXZKaDdLTjRpUk5IZFhwTTFuYlZRREEtWWcwVHh6TzI4SVY2STQ0eE56MG5iQkROT0FSRmVfTmJWVFgwYS1uTDlwVVRMRy12MTdxSTh5bmdUZ1lTS1U4Ync2VTVKTEtNNTh3T2xVTlJ0Ml85aHRnNkdXcWh4Nm5LWmZ4RmVBYk80SEdXRHAtWmVTX2xXZ2ptQ242NlBiVVRXeXJoOEhqZnJYZVFDbmVRMWUwZTExeXk?oc=5",
+      "source": "Investor's Business Daily",
       "category": "stocks",
-      "region": "US",
-      "published": "2026-12-18T13:50:22+00:00"
+      "region": "India",
+      "published": "2026-12-18T13:50:00+00:00"
     },
     {
-      "title": "Why is CSG stock sliding today?",
-      "link": "https://www.investing.com/news/stock-market-news/why-is-csg-stock-sliding-today-93CH-5095104",
-      "source": "Investing.com",
+      "title": "US Stock Rally Fades as Micron Tempers AI Optimism: Markets Wrap - Bloomberg.com",
+      "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxOTlByQXJJMFA5akZNRFMtdTQ4WGhFRW84anJuYmE4UmowbjZrb0R1bi1xN0RuVG1Na0tYcU5SUHhjRjdVaXRxSUxkZEVjVllnWVRmQnVuczhwM1dXNWtmZUduWTFpVXNWNGpndDB2UlZydGRCWTFPLS11Q196c3RnQ1pJeG1aMVBJdTd1cHY1NFVlREI5?oc=5",
+      "source": "Bloomberg.com",
       "category": "stocks",
-      "region": "Global",
-      "published": "2026-12-18T13:50:02+00:00"
-    },
-    {
-      "title": "Nvidia is making AI cloud providers police their customers’ customers, documents show",
-      "link": "https://www.cnbc.com/2026/12/18/nvidia-ai-cloud-compliance.html",
-      "source": "CNBC",
-      "category": "stocks",
-      "region": "US",
-      "published": "2026-12-18T13:49:13+00:00"
-    },
-    {
-      "title": "DTST to acquire Nodeware cybersecurity assets from Infinite Group",
-      "link": "https://www.investing.com/news/company-news/dtst-to-acquire-nodeware-cybersecurity-assets-from-infinite-group-93CH-5095099",
-      "source": "Investing.com",
-      "category": "stocks",
-      "region": "Global",
-      "published": "2026-12-18T13:48:37+00:00"
-    },
-    {
-      "title": "ICE completes MarketAxess acquisition at $167 per share",
-      "link": "https://www.investing.com/news/company-news/ice-completes-marketaxess-acquisition-at-167-per-share-93CH-5095098",
-      "source": "Investing.com",
-      "category": "stocks",
-      "region": "Global",
-      "published": "2026-12-18T13:48:34+00:00"
-    },
-    {
-      "title": "Digi Power X stock rises on $171.6M AI compute contract",
-      "link": "https://www.investing.com/news/stock-market-news/digi-power-x-stock-rises-on-1716m-ai-compute-contract-5095097",
-      "source": "Investing.com",
-      "category": "stocks",
-      "region": "Global",
-      "published": "2026-12-18T13:48:29+00:00"
+      "region": "UK",
+      "published": "2026-12-18T13:48:58+00:00"
     },
     {
       "title": "Britain has ‘a household financial resilience problem’ as insolvencies rise – business live",
@@ -762,30 +1010,6 @@
       "category": "stocks",
       "region": "UK",
       "published": "2026-12-18T13:48:27+00:00"
-    },
-    {
-      "title": "Is Micron’s post-earnings selloff justified or a buying opportunity?",
-      "link": "https://www.investing.com/news/stock-market-news/is-microns-postearnings-selloff-justified-or-a-buying-opportunity-93CH-5095096",
-      "source": "Investing.com",
-      "category": "stocks",
-      "region": "Global",
-      "published": "2026-12-18T13:47:29+00:00"
-    },
-    {
-      "title": "Why is Darden Restaurants stock surging today?",
-      "link": "https://www.investing.com/news/stock-market-news/why-is-darden-restaurants-stock-surging-today-93CH-5095095",
-      "source": "Investing.com",
-      "category": "stocks",
-      "region": "Global",
-      "published": "2026-12-18T13:47:26+00:00"
-    },
-    {
-      "title": "Virtuix Holdings amends agreement with Streeterville Capital to extend cash payment period",
-      "link": "https://www.investing.com/news/sec-filings/virtuix-holdings-amends-agreement-with-streeterville-capital-to-extend-cash-payment-period-93CH-5095094",
-      "source": "Investing.com",
-      "category": "stocks",
-      "region": "Global",
-      "published": "2026-12-18T13:47:14+00:00"
     },
     {
       "title": "Citi’s $72,600 Bitcoin Price Target Has One Catch: Zero Net ETF Inflows",
@@ -807,14 +1031,6 @@
       "title": "Anthropic paid UK staff £1.2m on average last year",
       "link": "https://www.theguardian.com/technology/2026/dec/18/anthropic-paid-uk-staff-12m-on-average-last-year",
       "source": "The Guardian Business",
-      "category": "stocks",
-      "region": "UK",
-      "published": "2026-12-18T13:45:00+00:00"
-    },
-    {
-      "title": "Chip stocks struggle one day after confirming new bull market - MarketWatch",
-      "link": "https://news.google.com/rss/articles/CBMiwAJBVV95cUxNVzZ3alFsd2dabVJPQXMtQ2lKVUJDT2EzZ3JBclpKTlY4UThYaWJzUFRDaHVnX0lJcVdqdWI1YVZTTVg3OVZKcU5xT09wS3RNSnhISWtpWUxMWjlYSndxbkRRUHl3S1V0UDRHcFBzeUlrS1VEZENzT1dEeTRKV1Uzc0JuSEk0QzRhSXMzaDBNQks3VVJCLXRFQ09kdnl2VmpXY09SWm95UmZ5SUNlZHZBVnVRYUUtMzdTRHFwVnRwcFI5WlIzM2tpSVh6bnA3R2h2SzM1WjBwWjRXLWphaE9IdXlGZmJtSjhXQlNuU2IzU3R5ZkxFYjNieURMaGZZYzZNS3hYc1o4bXdXX3hIZHhVenRpSkJ1bG1FaDlzbVBKbFJhcnJlNWI5Y1g4czViMEZvX0U3LXBTNlUzYUJPMFk5eQ?oc=5",
-      "source": "MarketWatch",
       "category": "stocks",
       "region": "UK",
       "published": "2026-12-18T13:45:00+00:00"
@@ -842,14 +1058,6 @@
       "category": "stocks",
       "region": "US",
       "published": "2026-12-18T13:39:23+00:00"
-    },
-    {
-      "title": "I'm Preparing My Portfolio for a Potential Bear Market in 2027. Here Are 3 Stocks I Just Bought. - Nasdaq",
-      "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxNTndHRTYzc3RIbnhkcXd4bVYyTTFyV3M2M2M1eHlSYlVGV3VqTU55dXdMZlF5RnBmU2FMX3VIT25WMThTQ2czUmdCR3FiVFFHbFNqZGZqMS13dkVoXzRPczR1Rk4ySUM2ajAwbzZmbzFyTURvWFVkeS1Uck00VWhFUDR2OEwySTVXaG8tZm9jbF9kU0JJaFhRZERuSUR2MUp0U1prZEc1QjFrOUtRd2dwSktsYm41UEE?oc=5",
-      "source": "Nasdaq",
-      "category": "stocks",
-      "region": "US",
-      "published": "2026-12-18T13:37:00+00:00"
     },
     {
       "title": "Cornwall pub that inspired Daphne du Maurier novel at threat of closure after customer complaint",
@@ -884,28 +1092,12 @@
       "published": "2026-12-18T13:30:00+00:00"
     },
     {
-      "title": "Wall Street Discovers Haven Status of Once-Riskiest Stocks - Bloomberg.com",
-      "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxQN2FIbzZUaTVqdVBiV3N5VE9rbWd5cldFNnpqUGtUSFFoZWROQkVHVWtDSjY3Wi1fS3hmX1VLcER3UkpmOEZQZ2x4Z0FRZzRWOTJKb0pTbW5fbFN2YW1mNWxtVEQwLTY5dXJ3bXBjWWhhRDBpS2FsVEsxQXVhQzIwQmhVYjl5R0dzT2RNR1ZvUG9mY2dZem43cTFsTlZQY01WaTJCLU9BSXRVNTA2VlE?oc=5",
-      "source": "Bloomberg.com",
-      "category": "stocks",
-      "region": "Asia",
-      "published": "2026-12-18T13:29:45+00:00"
-    },
-    {
       "title": "UK Stock Market News: CleanTech Lithium, Synectics, Yellow Cake - The Armchair Trader",
       "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxQWEtTTnNIVDBIeFlobGtIYndDNXJMRlltVmdzUXJkdXlfRVhLNC04dmpxdWtNa3M4WmZpNzNLUEdIT1g3SUY5S3l6V1lsZUY3ZDM0SFBxaEFtaVNQY240M1dTc3l1dkd0ZHVBY29ZNTRwNHJPM3ZXSzZwM3IwaDFNVVZHQktMaXVqbjlqNkJrdmN6LUVZ?oc=5",
       "source": "The Armchair Trader",
       "category": "stocks",
       "region": "UK",
       "published": "2026-12-18T13:28:58+00:00"
-    },
-    {
-      "title": "Stock Market Today: Nasdaq, S&P 500 Futures Fall as Micron Shares Sink After Earnings; Major Indexes on Track for Weekly Gains - Investopedia",
-      "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxQQklvWGVoUUllS0tlSU1sWm51dXRGUW9PQVhrQUpabkViV2ZJNnM1MEJKU3RuOG9JaXBYbE13WnJZSFhUZ2p3dFNGUUNCUWRPQ3ZzNUJHRzEwMlZoR0N5MC1IdmVxemtMM243VEpQWmZhcXNLS05vLWVrTGNUM1E4ZFZtdGpaRmNueXR6MDJ5djFmaC1NN2dZQ1l3?oc=5",
-      "source": "Investopedia",
-      "category": "indices",
-      "region": "Asia",
-      "published": "2026-12-18T13:28:45+00:00"
     },
     {
       "title": "Contractors accused of ‘construction cartel’ involving Ibiza trips and playing golf",
@@ -932,12 +1124,12 @@
       "published": "2026-12-18T13:23:43+00:00"
     },
     {
-      "title": "Gold Price Today $3,656: Second Weekly Loss on Fed Hike Bets - FinanceFeeds",
-      "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxQZ0tpck5qUkktV1FhQnBjRFA5V1pRdEVnbUszSnlZZ19ZX0dDSExIdzNHZmpiRWpCQ0ROcTRfR0Q1LUdhallsV21oN000RGpfaHNLZ2JUaXRpckI1Q0pHaFhhaFdFLUVLVzlJb2VDNUZBdWdZV3I3TDJGUGE5MHd2ZEtFWGVDSWNTZFVYaHVqM2NtOERMV1JLeWV6Y0tqVlFza3RzQWJpaFBKTHc?oc=5",
-      "source": "FinanceFeeds",
-      "category": "commodities",
-      "region": "Global",
-      "published": "2026-12-18T13:20:21+00:00"
+      "title": "(GVAI) stock price, news, quote and history - Yahoo Finance Australia",
+      "link": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE9SaG9IZ2dFWUlNT3pSZndNX2dWdF91Wl9POGt3aEVTMUJTS0lwN1d6NDY5cnQzMjZyZlEtdTJLeDRNaDJwY2t4VDJFNS1EaGluTXc?oc=5",
+      "source": "Yahoo Finance Australia",
+      "category": "stocks",
+      "region": "Australia",
+      "published": "2026-12-18T13:20:15+00:00"
     },
     {
       "title": "Largest Solana Treasury Reports $548 Million Annual Loss as Rivals Sell or Restructure",
@@ -972,9 +1164,9 @@
       "published": "2026-12-18T13:15:02+00:00"
     },
     {
-      "title": "‘This keeps me awake at night’: Could rogue AI agents empty my bank account and life savings?",
-      "link": "https://www.marketwatch.com/story/this-keeps-me-awake-at-night-could-rogue-ai-agents-empty-my-bank-account-and-life-savings-814bf053?mod=mw_rss_topstories",
-      "source": "MarketWatch",
+      "title": "U.S. Stock Futures Mixed as Micron Earnings Pull Nasdaq Lower - WSJ",
+      "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxQY3B3anRZMkhxdXlESkF1LWxvLUFGZkZfQ0d4NnZZMzJQdWpXeVdUbE1aNW5XYnc1WVBpbGFvQ1JZcERFQWNDcVZZaHpOVWQtZGNZaDVWOU5YTzR6MV94UWs3WUFKZ1A1TWxsME8yOU1fZWU4ZHMtTm5hMUluMzc0UmpIV2x0UTRGVVNTallfNkxDX0dJWFFsTGRwUjRpZnM1SGhVdWlB?oc=5",
+      "source": "WSJ",
       "category": "stocks",
       "region": "US",
       "published": "2026-12-18T13:15:00+00:00"
@@ -988,12 +1180,12 @@
       "published": "2026-12-18T13:14:00+00:00"
     },
     {
-      "title": "Stock Market Today: Dow, S&P 500 and Nasdaq set to slip as Micron slumps, $9 trillion 'triple witching' looms - MarketWatch",
-      "link": "https://news.google.com/rss/articles/CBMivgFBVV95cUxNTGRMYkdVQnF4S1VfNTNFUy1jcWhONWdsNE83anJrY3Z0Q0hMTEMzcGhHbExuS0pjVkplWGlUdWlONUV5OEp3VTFFcDJ0Mk1kU0o4TW5Ha0lteTRkT0xpX0hyc1BuQmN4UG5heHkwODZiY0JkVjg1LU4tSnZIeVQ3XzUzeXZMOUVVYWZjdzRfeVd2dHl3OHZCT1BRb0U1TmRPX2wyMUU3dUE0YjRvTU1ZTm5uWF9aQ2NmbHhyZU1n?oc=5",
-      "source": "MarketWatch",
+      "title": "Nasdaq futures fall as Micron earnings disappoint investors (SPX) - Seeking Alpha",
+      "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxPUXN2b240MU4zbWdhZFdFWF9iMGdaUkEyNTlMVXRwVzNtbjVOMUlxYzBlYUx6dFdDMUpZbmtUU25jRmdzNTBFd0p5cjRTUGJMODRleFNITmNTV3Zrd2dsMHM0LXMwNU5oSTNOMVJrYlZWVkNCd1pwOGNaQTJJbFQ4STZDS3dEZ1Bu?oc=5",
+      "source": "Seeking Alpha",
       "category": "indices",
-      "region": "Asia",
-      "published": "2026-12-18T13:12:00+00:00"
+      "region": "US",
+      "published": "2026-12-18T13:12:07+00:00"
     },
     {
       "title": "US Stock Market Today: S&P 500 Futures Ease As Rising Yields Test Risk Appetite - Yahoo Finance",
@@ -1020,12 +1212,12 @@
       "published": "2026-12-18T13:07:43+00:00"
     },
     {
-      "title": "Stock Market Today: Dow Rises Ahead Of Inflation Survey; Micron Dives On Earnings (Live Coverage) - Investor's Business Daily",
-      "link": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxOdURuRVp1Q0pNaXZKaDdLTjRpUk5IZFhwTTFuYlZRREEtWWcwVHh6TzI4SVY2STQ0eE56MG5iQkROT0FSRmVfTmJWVFgwYS1uTDlwVVRMRy12MTdxSTh5bmdUZ1lTS1U4Ync2VTVKTEtNNTh3T2xVTlJ0Ml85aHRnNkdXcWh4Nm5LWmZ4RmVBYk80SEdXRHAtWmVTX2xXZ2ptQ242NlBiVVRXeXJoOEhqZnJYZVFDbmVRMWUwZTExeXk?oc=5",
+      "title": "Dow Jones Futures: Techs Fall On Micron Earnings After Nvidia-Led Rally; Palantir Among Five AI Buys - Investor's Business Daily",
+      "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxNcTl1ZTMtcFY4ak90aER5aXpoaWJnMVp3dnVqUV9KOFAzdnotMDZXeEx3R19DcjhtakRSazNETWdSaldiQzVNX1dyWXI5ejA2bjFEckE3OXJSV0lFb1JDWlJhcGdWdkxIcG51Tm5CRTFyNmFNUmdfbzFhdnlMUEszZ0FoSUZiazJ3dDYyT1FoWXZMdjQ2UHIyWEg4aUZKNmUwYlhWNW1ZLU5yejFJbE9UZUtLOXpNQQ?oc=5",
       "source": "Investor's Business Daily",
-      "category": "stocks",
-      "region": "India",
-      "published": "2026-12-18T13:05:00+00:00"
+      "category": "indices",
+      "region": "US",
+      "published": "2026-12-18T13:04:00+00:00"
     },
     {
       "title": "Crypto Hackers Took $9B Without Breaking a Single Blockchain",
@@ -1044,22 +1236,6 @@
       "published": "2026-12-18T13:00:10+00:00"
     },
     {
-      "title": "US Stock Rally Fades as Micron Tempers AI Optimism: Markets Wrap - Bloomberg.com",
-      "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxOTlByQXJJMFA5akZNRFMtdTQ4WGhFRW84anJuYmE4UmowbjZrb0R1bi1xN0RuVG1Na0tYcU5SUHhjRjdVaXRxSUxkZEVjVllnWVRmQnVuczhwM1dXNWtmZUduWTFpVXNWNGpndDB2UlZydGRCWTFPLS11Q196c3RnQ1pJeG1aMVBJdTd1cHY1NFVlREI5?oc=5",
-      "source": "Bloomberg.com",
-      "category": "stocks",
-      "region": "UK",
-      "published": "2026-12-18T12:59:47+00:00"
-    },
-    {
-      "title": "Brent oil holds near $90 as Iranian tanker attacks spread beyond Strait of Hormuz",
-      "link": "https://www.cnbc.com/2026/12/18/oil-prices-brent-wti-crude-iran-war.html",
-      "source": "CNBC",
-      "category": "commodities",
-      "region": "US",
-      "published": "2026-12-18T12:56:43+00:00"
-    },
-    {
       "title": "Why Bitcoin's $40K Zone Is 'A Level to Watch Rather Than a Line to Defend'",
       "link": "https://decrypt.co/385365/why-bitcoins-40k-zone-is-a-level-to-watch-rather-than-a-line-to-defend",
       "source": "Decrypt",
@@ -1068,20 +1244,12 @@
       "published": "2026-12-18T12:55:58+00:00"
     },
     {
-      "title": "Dow pops 1,000 points, Nasdaq gains 4% as tech sector leads market rebound - CNBC",
-      "link": "https://news.google.com/rss/articles/CBMid0FVX3lxTE13SVRXMUs1NExncFRkUHgzTXo2NzdpcDRyWl9ITFo1ZkNDZHA4bERabFpFbzFvMXlLb2UwRXNEOGNFb1pGUDVhNXEzTFkxdGRxcnhYNEFmel9BeWg5dENWRVNTQ19zb3Bvam1VVENRTXlFT2wzSU9z?oc=5",
-      "source": "CNBC",
-      "category": "stocks",
-      "region": "UK",
-      "published": "2026-12-18T12:53:14+00:00"
-    },
-    {
-      "title": "Micron dips on guidance: What Wall Street's saying (MU) - Seeking Alpha",
-      "link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxNdkVfdUs3U3NNWU1iRlJEMkI4TTd2RFBZczIwa2FVZmh2STA1c1JQQW1LbkpucDJvSXZtSFh5Z1pXZm51RGI5aVVuU29GTFFhV0VfUjhmSWR1UWRVM1RrcnFJX3lrWEpMUWxmNjdYYUpmLVlxMUFicWJ0VVpGaE0wY082Vmx6Q0F1X2xTRHhlOA?oc=5",
-      "source": "Seeking Alpha",
-      "category": "stocks",
-      "region": "US",
-      "published": "2026-12-18T12:52:18+00:00"
+      "title": "Why Bitcoin's $40K Zone Is 'A Level to Watch Rather Than a Line to Defend' - Decrypt",
+      "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxQV1RGSm1GWWpacHZVd1pJRWppb3dfeFRiX3hFSWgxcmdrQi1IRnN3aEJGMmhKQV9NM3BSTmctOTgzLUN0djg0SkFIZ3NPMURkT1JWQW9TLXItcWpDeFNlOHJBSTN4SVdHZVhiQmZUNUc4NTFielc2NnJLQ24wN0lpM0tKYnZOMFNRNGx2blJXUXBwZlZSb0FzZTVBNXY?oc=5",
+      "source": "Decrypt",
+      "category": "crypto",
+      "region": "Global",
+      "published": "2026-12-18T12:55:58+00:00"
     },
     {
       "title": "JP Morgan upgrades Southern Copper to Neutral from Underweight, sets price target at $151 - TradingView",
@@ -1092,6 +1260,14 @@
       "published": "2026-12-18T12:50:18+00:00"
     },
     {
+      "title": "Breakfast News: Time to Freeze Satoshi’s Bitcoin? - Nasdaq",
+      "link": "https://news.google.com/rss/articles/CBMigAFBVV95cUxOakhrMF8xdlJtVnlySl8xdlRpb3V0WEhkaVhQS2RaeDZzRjRReFpDWE4wOVJnUzQ2a2NnekZLT2pVS0t1dEx0M0JOdUVOSVMyaHg1YTVHNjhodExFamZ6RGlrZlZ3QV9RRjY2ZTVkVXYtMDg3REgyZHlfTXNiWGhfRg?oc=5",
+      "source": "Nasdaq",
+      "category": "crypto",
+      "region": "Global",
+      "published": "2026-12-18T12:50:00+00:00"
+    },
+    {
       "title": "Pound Sterling Price News and Forecast: GBP remains sideways against US Dollar - FXStreet",
       "link": "https://news.google.com/rss/articles/CBMivAFBVV95cUxQbXFPNVpyYW45WTdNRWxfY2tuaU1xakZiYUw0MHZVYS1mczJxS3ZZM2pfaVhBSTBMcHVGd1RDYkRJTXBjVFNTTGlnc2w2Q3R6RTBGWlRQdHZFelEyM2lEX0VLT01SYWp6Smo5V2NwM1VaWXNnSmUxb2p5SDJuVElJcEYxOHh0ZDMxQXdfbEd0Tm4xWnlsaFhzMVEweEUtSlIyWnN4Yk5WTVkyN2RYOWtBVnFfMF94dllMQjRMdQ?oc=5",
       "source": "FXStreet",
@@ -1100,20 +1276,20 @@
       "published": "2026-12-18T12:49:57+00:00"
     },
     {
+      "title": "Micron Spoils the Stock Market Fun—For Now - Barron's",
+      "link": "https://news.google.com/rss/articles/CBMigAFBVV95cUxPelM3T2QwUzZnZGR2Z0w4RXlaUXhJa1B2MTNncGw4TFU0b1J5M2FBcE8tSDZrUmw4bUhOeXdtVHNGT1dxbzJOUldjYUg0cWdMcFJQWGg3bDQtRDJldGFYZVBRajV6TmFESmRoQmlpYVdxM1FKMHJfOGZJSUltY2NqMw?oc=5",
+      "source": "Barron's",
+      "category": "stocks",
+      "region": "US",
+      "published": "2026-12-18T12:49:49+00:00"
+    },
+    {
       "title": "3 Stocks Ride on SpaceX's Sunday Launch, and TD Cowen Still Sees 47% Upside",
       "link": "https://beincrypto.com/td-cowen-spacex-target-starship-catch/",
       "source": "BeInCrypto",
       "category": "crypto",
       "region": "Global",
       "published": "2026-12-18T12:48:31+00:00"
-    },
-    {
-      "title": "Micron Spoils the Stock Market Fun—For Now - Barron's",
-      "link": "https://news.google.com/rss/articles/CBMigAFBVV95cUxPelM3T2QwUzZnZGR2Z0w4RXlaUXhJa1B2MTNncGw4TFU0b1J5M2FBcE8tSDZrUmw4bUhOeXdtVHNGT1dxbzJOUldjYUg0cWdMcFJQWGg3bDQtRDJldGFYZVBRajV6TmFESmRoQmlpYVdxM1FKMHJfOGZJSUltY2NqMw?oc=5",
-      "source": "Barron's",
-      "category": "stocks",
-      "region": "US",
-      "published": "2026-12-18T12:48:00+00:00"
     },
     {
       "title": "Forward Industries’ Solana Treasury Loses $518 Million in Just 72 Days",
@@ -1140,12 +1316,28 @@
       "published": "2026-12-18T12:45:25+00:00"
     },
     {
+      "title": "If a Stock Market Crash Hits in 2027, This Is the No. 1 Move Warren Buffett Urged Every Investor to Make - The Motley Fool",
+      "link": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxNNGo5am8wejZYZXlJNWQxOTRDMDBacWxqVGQySWVLRjJvLTF3VkxhS2Jkdm9YMXJpVVl6YlVWUEFMZGJfUWJGQWd3ZmNlNDMzUmtHcElwNXRUU2podWhnNTNCOGduR0g3S055bDZ1RlF1bXVPR2Z0RkRNNi01dktkZnpxTU9zZ3h2UVFjdzg4bTZTa3dfSGZEM2NEY0E4a2JGVTR1OGFUUlY1ZkkwQUJVc0VOSm1rYjFxT0w1RmlXQ3I?oc=5",
+      "source": "The Motley Fool",
+      "category": "stocks",
+      "region": "US",
+      "published": "2026-12-18T12:45:01+00:00"
+    },
+    {
       "title": "Oil prices pull back after gains on Middle East tanker attacks - Reuters",
       "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxQRGFOOHpaOFAybGlaRUMyUzNCbk93Si1pY0NGajZCbVFMaG9rWFI2dlNPRHNORmxWVTZFUC1KaDRZT19OeGx5Qm1ZcE44YnZ2NXpRQ0ZlV01YcmZEbHZTdS1UMHJncGNTTUphckxkN0E1ZWxHb1ltTkFSS3BwSURlbkU2SkdQQVM4ZVdVYWw5OWFBM2p2a1hlWjltMGJRVVZ1bDJFV0tfYlV0akxx?oc=5",
       "source": "Reuters",
       "category": "commodities",
       "region": "Global",
       "published": "2026-12-18T12:44:22+00:00"
+    },
+    {
+      "title": "The Dow soared 1,057 points, or 2.2%, on Thursday as chip stocks rebounded - Quartz",
+      "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTFBvYldjSFBWN0lsUGNuaERUckU2Y0FacWx4RmFZNkJPSzhoQWZiMURtRDdRUWhfY05xa0tXdmVLXzlrWGRiLW5CNXdoR3ExOWVWMWdLcHc5YVc3ZXVTUE0xRjN6VFpIcFJoQnhpajZZYXk?oc=5",
+      "source": "Quartz",
+      "category": "indices",
+      "region": "US",
+      "published": "2026-12-18T12:41:45+00:00"
     },
     {
       "title": "Kering boss de Meo turns on Gucci staff in blistering town hall",
@@ -1164,6 +1356,14 @@
       "published": "2026-12-18T12:36:22+00:00"
     },
     {
+      "title": "A Negative Gamma Unwind May Be Behind the Stock Market’s Surge - Investing.com India",
+      "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxNRkx3ZzNrNUFRU1BjM3FQYkVEbm1XRTBqQUtqcWpXVHhGZi1WeWVEWEdRNDJRVzN1QkxqM2l1OV9DYm5mM3JMV21rMkNxTGx0dlZiWTJxS3d3SVRNNFBlMzNhSEduekNsRmRPbzlRTHFzLUMzcXlDOE9ZYVdMVTJieXBuWVZYd010SFl0dVBtYlBzeExSOWxxS1RyVkowSlZzdUxoNk9CdGY?oc=5",
+      "source": "Investing.com India",
+      "category": "stocks",
+      "region": "India",
+      "published": "2026-12-18T12:30:54+00:00"
+    },
+    {
       "title": "Japan’s interest rates hit 1.5% but Bitcoin’s bigger risk could be a stronger yen",
       "link": "https://cryptoslate.com/japans-interest-rates-hit-1-5-but-bitcoins-bigger-risk-could-be-a-stronger-yen/",
       "source": "CryptoSlate",
@@ -1180,8 +1380,8 @@
       "published": "2026-12-18T12:30:26+00:00"
     },
     {
-      "title": "Publishing boss Joanna Prior: books are ‘ridiculously resilient’",
-      "link": "https://www.ft.com/content/05b34173-652d-46b3-ae29-91f6720a696d?syn-25a6b1a6=1",
+      "title": "Scott Bessent’s ‘stealth QE’ is going into overdrive",
+      "link": "https://www.ft.com/content/9662c4a1-b4af-405f-b1e5-65d3471a57a7",
       "source": "Financial Times",
       "category": "stocks",
       "region": "UK",
@@ -1200,12 +1400,12 @@
       "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxPT3hJejBuZXJNaTN3Q0luZ1V4N2w3M3FBb3RWcnowUVlPazZLMmVkQzdzUHl2NjVnUWJ4ZFZjeEF1dC0tUnhWYXFlQVBXNG9EeWFiY1o5cG5QSWhDMnpXOHA0NkFWeEFweUo3THNEWkN4Um4tT2tzRy1QdTlNRlBYNFJtS1ZIWXNRMUlwbWx3NGs4b2lnVzUxa3l0aTlkRzZjT1pCamZXZGNJU1Z2WVBYWUg3TQ?oc=5",
       "source": "Forbes",
       "category": "stocks",
-      "region": "India",
+      "region": "Australia",
       "published": "2026-12-18T12:30:00+00:00"
     },
     {
-      "title": "Oil Prices Surge Above $80 as Iran Strikes Eight Tankers - Crude Oil Prices Today | OilPrice.com",
-      "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxOUHlMVW1jbW5sN3A0TGtOSWJrYnlKajlLQVoydGtQc3dPT3p0bEpRTUtlQ3hyWHpPeHNHUEQ5YndjTkVPZGxrSHhJZ2lkbGJnN0luSk9ydTJwNUNMUjU5dmdPLUFVXzdTQWQ4U29KeGJzd2VaUk85NUlDRUdleldtNUNFMkEtR3pPa2tTeDJ3VDZNQ05PdDVibVZKV3hIRi1pQzRtS2530gGrAUFVX3lxTE5pNktpZFp1dkp4SlNFSXVmc2xUZkxoN1o4MzVFYzkta25TY2VtUmMxTnNzc1lBRFBXbUI4MDdmVmM0Ym9RZlpiczRpV2Y4SzNXYy1NYmVRRmx0bndXcUZhYzhOTks3Rk1sYlh5YTBrVVdWaXhySEdwTXE5T1d1eWwyTXpndjFXVXJaa2JhUGplLVA1M1Bpcy1mSGVUQUp3TDlsUmhQUnoxMGN2WQ?oc=5",
+      "title": "The Red Sea Could Become the Next Strait of Hormuz - Crude Oil Prices Today | OilPrice.com",
+      "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxQTUdPdzdMakF6RXJISWVIY3ZmQk9hUmo5eTVHYTB1QmExT3BlM1MxR1ZCV1V1U2d6UDJQOTBVS3hBZGdLSjU4NkRxYURlWnNfX0RLYi1EQ1k3R08yUEx0TmRTQlRhRHFtZ1BucTZUT0t6SXZSbWtBQ3RvLVJxYmNrMzBMTHZsZEFTNWVYT0ZYVG5ybERiSlFHNHVZVm1aaHPSAaQBQVVfeXFMTk5laXZ4a3A1RUZBRkEzUjBsMm5WWmt6bDlKWkd4RmF3OGxNOWZCNVNDNDFOa1lnWXVNUWRRMzdpOThtUTltSjRPX0UtNHJ6QkhOQXNiQ2RRaFpkSnd4Z0I1dkp2N2JMZ21OTHFCMXFlaVp6bE5oZExSR01XQ2d2d25vY2loRmItbHIzSTBpLUlUNTBaVnBHTEkxNTZaaUd2UVlrM3o?oc=5",
       "source": "Crude Oil Prices Today | OilPrice.com",
       "category": "commodities",
       "region": "Global",
@@ -1220,16 +1420,16 @@
       "published": "2026-12-18T12:30:00+00:00"
     },
     {
-      "title": "TotalEnergies Bets on U.S. LNG Exports with Rio Grande Expansion - Crude Oil Prices Today | OilPrice.com",
-      "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxNQTFMQ25RMURzeDE0SG00TUp4MmJYRml1MUdVTDUzWU1ReHhadmhDZ3k1bDRERVU1eXFiRm5jQ0pqZnRDbk9EUW5DQkJMdDE0S3REZFV4aFgzcUdKeTdJRTZ5emxSTFdBNEFjclNaYkFWNV9sYklNOG5xNVFXNmVVY0VVQm00Ri02dXJ1LWNoWTlDWVQxMDZjZFpxZWdNaHRKMDNfSmhpTURoVlBVNXFSOEJqWV94VDNmWnfSAb8BQVVfeXFMTTFaNkZuYmZsMmxjTjdRalFxR0JvZ0xGTHRieWJISmVDYlVFandnYll2alVxcG42ZHJlTWJGX281Tmhya0xYZG1STm5PNC00SnZpLV8tRnEyM1dDV01udE5qaDZGV1o5cEl6OFRLV1ZWRGo1LU5hX29xd1hBTklqdUVlYzQ0NmZ1N3lFQVVmSHhZMXhxMzBDbzRkVDBldFp2XzY2RGQ5aVg4OGI0S1pORi1aT0JxYWZBeXg4VG1DUlE?oc=5",
+      "title": "Oil Prices Surge Above $80 as Iran Strikes Eight Tankers - Crude Oil Prices Today | OilPrice.com",
+      "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxOUHlMVW1jbW5sN3A0TGtOSWJrYnlKajlLQVoydGtQc3dPT3p0bEpRTUtlQ3hyWHpPeHNHUEQ5YndjTkVPZGxrSHhJZ2lkbGJnN0luSk9ydTJwNUNMUjU5dmdPLUFVXzdTQWQ4U29KeGJzd2VaUk85NUlDRUdleldtNUNFMkEtR3pPa2tTeDJ3VDZNQ05PdDVibVZKV3hIRi1pQzRtS2530gGrAUFVX3lxTE5pNktpZFp1dkp4SlNFSXVmc2xUZkxoN1o4MzVFYzkta25TY2VtUmMxTnNzc1lBRFBXbUI4MDdmVmM0Ym9RZlpiczRpV2Y4SzNXYy1NYmVRRmx0bndXcUZhYzhOTks3Rk1sYlh5YTBrVVdWaXhySEdwTXE5T1d1eWwyTXpndjFXVXJaa2JhUGplLVA1M1Bpcy1mSGVUQUp3TDlsUmhQUnoxMGN2WQ?oc=5",
       "source": "Crude Oil Prices Today | OilPrice.com",
       "category": "commodities",
       "region": "Global",
       "published": "2026-12-18T12:30:00+00:00"
     },
     {
-      "title": "The Red Sea Could Become the Next Strait of Hormuz - Crude Oil Prices Today | OilPrice.com",
-      "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxQTUdPdzdMakF6RXJISWVIY3ZmQk9hUmo5eTVHYTB1QmExT3BlM1MxR1ZCV1V1U2d6UDJQOTBVS3hBZGdLSjU4NkRxYURlWnNfX0RLYi1EQ1k3R08yUEx0TmRTQlRhRHFtZ1BucTZUT0t6SXZSbWtBQ3RvLVJxYmNrMzBMTHZsZEFTNWVYT0ZYVG5ybERiSlFHNHVZVm1aaHPSAaQBQVVfeXFMTk5laXZ4a3A1RUZBRkEzUjBsMm5WWmt6bDlKWkd4RmF3OGxNOWZCNVNDNDFOa1lnWXVNUWRRMzdpOThtUTltSjRPX0UtNHJ6QkhOQXNiQ2RRaFpkSnd4Z0I1dkp2N2JMZ21OTHFCMXFlaVp6bE5oZExSR01XQ2d2d25vY2loRmItbHIzSTBpLUlUNTBaVnBHTEkxNTZaaUd2UVlrM3o?oc=5",
+      "title": "TotalEnergies Bets on U.S. LNG Exports with Rio Grande Expansion - Crude Oil Prices Today | OilPrice.com",
+      "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxNQTFMQ25RMURzeDE0SG00TUp4MmJYRml1MUdVTDUzWU1ReHhadmhDZ3k1bDRERVU1eXFiRm5jQ0pqZnRDbk9EUW5DQkJMdDE0S3REZFV4aFgzcUdKeTdJRTZ5emxSTFdBNEFjclNaYkFWNV9sYklNOG5xNVFXNmVVY0VVQm00Ri02dXJ1LWNoWTlDWVQxMDZjZFpxZWdNaHRKMDNfSmhpTURoVlBVNXFSOEJqWV94VDNmWnfSAb8BQVVfeXFMTTFaNkZuYmZsMmxjTjdRalFxR0JvZ0xGTHRieWJISmVDYlVFandnYll2alVxcG42ZHJlTWJGX281Tmhya0xYZG1STm5PNC00SnZpLV8tRnEyM1dDV01udE5qaDZGV1o5cEl6OFRLV1ZWRGo1LU5hX29xd1hBTklqdUVlYzQ0NmZ1N3lFQVVmSHhZMXhxMzBDbzRkVDBldFp2XzY2RGQ5aVg4OGI0S1pORi1aT0JxYWZBeXg4VG1DUlE?oc=5",
       "source": "Crude Oil Prices Today | OilPrice.com",
       "category": "commodities",
       "region": "Global",
@@ -1268,14 +1468,6 @@
       "published": "2026-12-18T12:15:00+00:00"
     },
     {
-      "title": "Historic aluminium squeeze on the LME drives up costs for manufacturers",
-      "link": "https://www.ft.com/content/e5a2c7d4-8a83-45f7-9dec-6a2154dd96cc?syn-25a6b1a6=1",
-      "source": "Financial Times",
-      "category": "stocks",
-      "region": "UK",
-      "published": "2026-12-18T12:13:35+00:00"
-    },
-    {
       "title": "How Friday’s record $9 trillion ‘triple witching’ could clear a path for a monster year-end rally",
       "link": "https://www.marketwatch.com/story/how-fridays-record-9-trillion-triple-witching-could-clear-a-path-for-a-monster-year-end-rally-f0c316ae?mod=mw_rss_topstories",
       "source": "MarketWatch",
@@ -1290,14 +1482,6 @@
       "category": "indices",
       "region": "US",
       "published": "2026-12-18T12:13:00+00:00"
-    },
-    {
-      "title": "Micron offers year-end reassurance on AI buildout. But skepticism remains",
-      "link": "https://www.cnbc.com/2026/12/18/micron-closes-2026-on-reassuring-note-for-ai-buildout-skeptics-remain.html",
-      "source": "CNBC",
-      "category": "stocks",
-      "region": "US",
-      "published": "2026-12-18T12:10:24+00:00"
     },
     {
       "title": "Pound’s 2027 Outlook Dims as Traders Rethink BOE Rate-Hike Bets - Bloomberg.com",
@@ -1388,14 +1572,6 @@
       "published": "2026-12-18T11:40:30+00:00"
     },
     {
-      "title": "AI profits are ‘on steroids,’ and bad news is around the corner if there’s a decline in spending, says famed short seller",
-      "link": "https://www.marketwatch.com/story/ai-profits-are-on-steroids-and-its-going-to-be-bad-news-if-theres-a-decline-in-spending-says-famed-short-seller-5629fcd6?mod=mw_rss_topstories",
-      "source": "MarketWatch",
-      "category": "stocks",
-      "region": "US",
-      "published": "2026-12-18T11:40:00+00:00"
-    },
-    {
       "title": "Why is Waaree Energies share price falling today? Solar stock crashes 8.36%, hits 52-week low after PM Surya Ghar update",
       "link": "https://www.livemint.com/market/stock-market-news/why-is-waaree-energies-share-price-falling-today-solar-stock-crashes-8-36-hits-52-week-low-after-pm-surya-ghar-update-11797593514504.html",
       "source": "Livemint Markets",
@@ -1452,12 +1628,28 @@
       "published": "2026-12-18T11:20:46+00:00"
     },
     {
+      "title": "Urban Company shares jump 8% to record high, remain above listing peak; what's behind rally? Stock up 54% in 2026 - Livemint",
+      "link": "https://news.google.com/rss/articles/CBMiigJBVV95cUxON3k4b0FrdnZxTjRHSVhWOW9UMUpRSFNKNlhsaDJiTXVyYWptRHlUUFI3LWZtYkNTODB5MEVBamk4WVAwU3BCSHMxZjlRVTh1X3FEQlM1cVJfd3ZxSkJCdWdqN19RMHR4UzA3eE1XbEFtRHJUbFI0Vk1WTnpwYnc5VXZrMUEyMzZMVDZKZlp6ZnRudmY1WXJZNHZOSWFKaHU3Z2RiNGRJN2R4Zngwd25iMFQ1TmlBUHdVWVc3bTdpYnBZNjNfQ01jbnE3RDZNb0k3SUhTcV9BWWFkMDAyTjlpM0ZzVGJpdXp4blU4UDVVTDZwWEtIWVVaRUxBZlRfYVpTVmhUdDRQWU1od9IBjwJBVV95cUxQdkF3UEE4UURKVXk5YVA4WjJtcGRWdkFJTF9VdUdwUC1GQ3lQS29icmNNMDBiRkVPcThpc0tZbUNxZTEzSEx2N3g3R2lpSl9zRWcxMTFQeHAyWDJaU0NjXzhFZG9sRUlvVjl5OUdHUGJBM1V1WWZXcDlmOEFtc2lDS3UtVl9uM1RDemZKdnFRVGlxdlhjRW0zeWFzbXBpSVZoS3podTZxR1pwWHZQaDRRRlloTFF5OGVFZXpjWWZRdDhmbUowU05PXzJ2aVBDbVkwNmpEQWdfY3JkVXMzb21ETTAyRmZaT0w3aHdsNjJrRzBoNVpDSmxTZ3h5RFJBeHY2aUFuLTNLRzU4YlNabm1J?oc=5",
+      "source": "Livemint",
+      "category": "stocks",
+      "region": "India",
+      "published": "2026-12-18T11:20:46+00:00"
+    },
+    {
       "title": "Solana is racing to protect crypto exchange deposits from future quantum attacks",
       "link": "https://cryptoslate.com/solana-is-racing-to-protect-crypto-exchange-deposits-from-future-quantum-attacks/",
       "source": "CryptoSlate",
       "category": "crypto",
       "region": "Global",
       "published": "2026-12-18T11:20:29+00:00"
+    },
+    {
+      "title": "What the Bitcoin symbol looks like in nearly 100 fonts - Fast Company",
+      "link": "https://news.google.com/rss/articles/CBMickFVX3lxTE9aLWlBM2JLSmF4dkp4Nndsdlk4S3NRTEpfMFpDLXFUd3dGLTAxb0R4UUFSNW1UWXJSOVU3Vks0N1hIaVk2ZVlhZWVKRmNVVHBMR2pnXzdyQjE3ZGlqcU9UZnRpdTc1OUw2VTRkdDF4UkJGUQ?oc=5",
+      "source": "Fast Company",
+      "category": "crypto",
+      "region": "Global",
+      "published": "2026-12-18T11:20:18+00:00"
     },
     {
       "title": "S&P Global Ranks Ethereum as Lowest-Risk Blockchain, Ahead of Solana, Arbitrum and Base - CCN.com",
@@ -1506,14 +1698,6 @@
       "category": "commodities",
       "region": "Global",
       "published": "2026-12-18T11:10:15+00:00"
-    },
-    {
-      "title": "Nike Shares Fall 2.7% as Second-Quarter Revenue and Earnings Miss Wall Street Estimates - Yahoo Finance",
-      "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxOLVp3b2M4Z1pOdkl1XzEyZzVYSUhFOU03eERkNnJ5VGdReHVkMEQ1OU5oWU9IaVI1eVlsZFNMcUt2eHVQOGZINVlQUzJRY29mbDhld1l3b0FSajdCQXE4OV9jSS02Uk1UTXJKNXI4a01Ma1Uza3NWTW1oX3dlcGIzdkJoWjVRdzdRQWJZUlBB?oc=5",
-      "source": "Yahoo Finance",
-      "category": "stocks",
-      "region": "US",
-      "published": "2026-12-18T11:09:13+00:00"
     },
     {
       "title": "Wheat, corn and soybean prices rose in Chicago on Thursday - УкрАгроКонсалт",
@@ -1572,6 +1756,14 @@
       "published": "2026-12-18T11:00:06+00:00"
     },
     {
+      "title": "3 Things Bitcoin Needs for a 2027 Comeback - The Motley Fool",
+      "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxPVFk5OWM3MzJwc2FUWXpYaU5LVUdWbnBHT0pUanBMS3RfbVhMNE9feVJBWm5QN0tPRXdwZzMxZERhbTItOERfSGdPLTdsVmxQTDItbWoyVzV0ZnFfX3d0aVNnN2ZCWWFzbi1mdzV1TnM5VzdFRTBpWldUQmRlMS1YczBqbzdobFZnUHR5T29B?oc=5",
+      "source": "The Motley Fool",
+      "category": "crypto",
+      "region": "Global",
+      "published": "2026-12-18T11:00:02+00:00"
+    },
+    {
       "title": "2027 Will Be a Critical (and Risky) Year for Crypto. Here's What to Expect in Q1 - The Motley Fool",
       "link": "https://news.google.com/rss/articles/CBMivAFBVV95cUxQRlYtZzZsVkNqNTlGLW1pbW9adkNEM3plc0NOcE5BMnpoaUxRMDdheTZvamFIbVJIZlNaYjB2Y213T2JSRXFtczJaeldia19FRVpXY1FXMDUza3pvU3Q4T3BMNHB1dVdGVHZOSVREcFkwZ1h5MVllS2hMMGFVMGFIWVVrXzNnUWNPMWVFTGVuSUN1WGhVR0NpZk9mY3NVTU50a0s5b2dKWmhoUWxkd2h5NnBaSGVySTh5bkw4WA?oc=5",
       "source": "The Motley Fool",
@@ -1586,6 +1778,14 @@
       "category": "commodities",
       "region": "Global",
       "published": "2026-12-18T11:00:00+00:00"
+    },
+    {
+      "title": "Bitcoin drops to $44.2k, set for weekly losses as crypto appetite remains dull - Yahoo Finance",
+      "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxPNi1XcmVyQXlhYVE0SlJ1alljdHYxSVJpZi1uN014MjlGU0RyZXdhYVZ3QS1Cb0ZaRXJLdUJuMHhlNnZRcVgyOVI2bmszcV81bWdqMlFtSDRCcndWVTRZRVlWQTFXYThoRGxjMjZfVGRiWUdKRU9kUFdsQ0RVVk1uWjNXWlhoTmd1V1ZvY1E2REdWNmpPNU5CTg?oc=5",
+      "source": "Yahoo Finance",
+      "category": "crypto",
+      "region": "Global",
+      "published": "2026-12-18T10:56:28+00:00"
     },
     {
       "title": "Japan: Steht der Aktienmarkt vor einem Favoritenwechsel? - private banking magazin",
@@ -1644,6 +1844,14 @@
       "published": "2026-12-18T10:39:27+00:00"
     },
     {
+      "title": "Most new listings fall below offer price but Singapore IPO momentum set to hold next year with 50 firms in the pipeline - 联合早报",
+      "link": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxPN1g2eFp3b09FNXk5YjJEbHFrd1p2LXpVYm9EanRfWkdiVndIYnI1RTRUX3lrQ3BLOTBjdkhST1E4Uy1PajZVRDFmbkt2ZERfaC01QmMwTWx0ZlFNamJIMHV6Ry12TWFwZFlfRDBQQzRuVVhQcWlqVlFQTDRJd01Md3lJN3FZZ282SDJ6MmpjV29VZnRLRTJEdDRCWGhNSjZ4ZVpBcDRZX2xyZE1jNXhHODVfSUFZZXNza3c5QXlGOWU3U0RLS1Z6MVk1OEp4T3g1VkJGSUtILUc5dUxGUmoteQ?oc=5",
+      "source": "联合早报",
+      "category": "stocks",
+      "region": "Asia",
+      "published": "2026-12-18T10:36:42+00:00"
+    },
+    {
       "title": "Elizabeth Holmes asks to be freed from prison in new challenge to Theranos conviction",
       "link": "https://www.cnbc.com/2026/12/18/elizabeth-holmes-theranos-fraud-conviction.html",
       "source": "CNBC",
@@ -1666,14 +1874,6 @@
       "category": "commodities",
       "region": "Global",
       "published": "2026-12-18T10:30:29+00:00"
-    },
-    {
-      "title": "Aktienmarkt: Drei Prognosen für 2027 - Finanz und Wirtschaft",
-      "link": "https://news.google.com/rss/articles/CBMid0FVX3lxTE05bTJtdHdkWWFtbjhWeDhHUTAzNXRKRkwzdF9nOF8xZVJOa1k4bUZTSHFrTk1kWnNoNFFoVkdZUDNiZVF2dTN4OEVNUUx4VTluOVBIX0FGQXY3SGJMY3ZfQ0pGc2RQLTlrZ25hT3YxS3JVUkE5WC1v?oc=5",
-      "source": "Finanz und Wirtschaft",
-      "category": "stocks",
-      "region": "Europe",
-      "published": "2026-12-18T10:28:05+00:00"
     },
     {
       "title": "Micron Earnings Beat Estimates As Revenue Jumps Over 4x. Here's Why Wall Street Didn't Care - NDTV Profit",
@@ -1700,6 +1900,14 @@
       "published": "2026-12-18T10:23:24+00:00"
     },
     {
+      "title": "After strong stock market debut, Atomberg bets on kitchen appliances and B2B growth - CNBC TV18",
+      "link": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxPU0hTS1F3Z2pJUS11Z2xpaUxjTV9VaWhBWF9EYjkzeWZwMlNEQmVtTERTUjhPQm0ycFg5bTdldmRBbGo5STltY2xJeERKdll2Z0NxMmxEV19JYVN6akVmdjZjVWFIN21wZUljUkx6bDc2cTktZ0psNWkxckhJS0hoWVc3VlpWUDI5ckFTQVgzQ25sclctZ1RtMnZsRFQxOUFwTGJaY2FJMGVIbEpZSlNGMm5oX3pfZW5CRVFYa3Azd2FDSFJkMkVEYTE3R1k1aF9fNzA5T0NFd2g2N3fSAeABQVVfeXFMT3VabDRVM1RqWnJFXzVSN2czbWZtNFF5aEhOZ0U1dWhKRTBEQjY1NWNzMmRqbHRJTG1DNmxXV2MxeXBieHpNcklySm5tNF9EN2JpRV9kLWhxS2tYU0xkUHNPMjc0NTNaMU14R0ExVFhOOXMwMUN4V0xFdFYyNVZqM2N2ay1DbExjanhubjkteTZ6c0lxQjBqcUZhWXZVY2l0TzZ0X0wtQWlLaDRrSURaVWJocUZYZklFUkFKNnZ3TmhEZGNOM0RtMWFCa0duNWcyZmxKWUpibEc3Rk5qcGpkUXc?oc=5",
+      "source": "CNBC TV18",
+      "category": "stocks",
+      "region": "India",
+      "published": "2026-12-18T10:22:14+00:00"
+    },
+    {
       "title": "Gold and Silver Price Forecast: Rebound Fades as Fed Hike Bets Persist - FXEmpire",
       "link": "https://news.google.com/rss/articles/CBMivAFBVV95cUxOOWFldzBmMnRlZ2lRVVp4WkJ4cmhqWWRCXzZ1SzAwZlpqNU1DNUlHclNrcGpKbTVrSTVwVTY3NFRSZWV2dERDcG51WXMxSGNMS0RiUER1WGQtUW90Mk9tSElqY19vTUtFcGRIOWF4MXR2UTNMQUFGUWJUMlZWVWYyTmpCWHQ4NU1VV2pvVHpvUjZmaC1USnFPTTR5VWt2aXBJcjF6ZWdTUE5hY2VWZndfMmkzQlU2NTAtSXFaMg?oc=5",
       "source": "FXEmpire",
@@ -1716,28 +1924,12 @@
       "published": "2026-12-18T10:19:08+00:00"
     },
     {
-      "title": "The ‘leading indicator of leading indicators’ is flashing warning signs about profit growth next year",
-      "link": "https://www.marketwatch.com/story/the-leading-indicator-of-leading-indicators-is-flashing-warning-signs-for-profit-growth-next-year-41e945a5?mod=mw_rss_topstories",
-      "source": "MarketWatch",
-      "category": "stocks",
-      "region": "US",
-      "published": "2026-12-18T10:16:00+00:00"
-    },
-    {
       "title": "These 4 technical signals point to a tough start to 2027 for the stock market - Business Insider",
       "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxQZlY3SUJHTUNhWmoxX2p3Wl9LSXJlS0pkNEhIb1F4Q1RqM1Y4c2JYeEo3RkRtZjdSS3Z1bFJrNjFxYnlzU2NZLVRFbzdTTmRMejdCcllRTWNwWHRVSnNkNnhNdW8xa1MxNmxIOXlNbHE4X2owOVduX0hwN05BZmNMZ3VfWjJNZktUYW05M0hvN1dmYjVkaElQR2oybGlCU2VQ?oc=5",
       "source": "Business Insider",
       "category": "stocks",
       "region": "US",
       "published": "2026-12-18T10:15:00+00:00"
-    },
-    {
-      "title": "Nike tests Wall Street’s patience with a turnaround that’s taking years to manifest",
-      "link": "https://www.marketwatch.com/story/nikes-earnings-test-wall-streets-patience-with-a-turnaround-thats-taking-years-to-manifest-3f13347a?mod=mw_rss_topstories",
-      "source": "MarketWatch",
-      "category": "stocks",
-      "region": "US",
-      "published": "2026-12-18T10:14:00+00:00"
     },
     {
       "title": "Nike tests Wall Street’s patience with a turnaround that’s taking years to manifest - MarketWatch",
@@ -1764,20 +1956,12 @@
       "published": "2026-12-18T10:02:41+00:00"
     },
     {
-      "title": "U.S. Treasury Yields Little Changed, European Bond Yields Fall - WSJ",
-      "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxOeXZyY1k5YnZLQkNYX0dsU0hkbTg4amlWQTFGbWtrSm1SeTlKbzF2T2FvNThHVFk1RVZOb045ZC16RFkxVGd4UmswaDcxQUZYdHliQUtQenRGYzU0SXQzX1dQN1phSUtwallSVHV2Y2NCQlplVlB5VVdHeTJ0ZUtwX0p0N3kteW5VRXMzS0gtZnZsanlqMV9rTllwMVBBeFNjVG1mRUY4VG9ucTA?oc=5",
-      "source": "WSJ",
-      "category": "other",
+      "title": "My Outlook for Gold in 2027 - Robin J Brooks | Substack",
+      "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE45Wm1JQWFpR3BCdHR2cU83M0lvTE1LeWNzQ3BGelJOem1PZHNPMDMybXJIVVR2cEFxbU8wTl9haWxFUWZSV3NOYml2NEdkcEZGejN4UlNjZHJkdW5QNWtjZE42NklXdjRyVEFUNENGMzA?oc=5",
+      "source": "Robin J Brooks | Substack",
+      "category": "commodities",
       "region": "Global",
-      "published": "2026-12-18T10:00:58+00:00"
-    },
-    {
-      "title": "Stock market today: Dow, S&P 500, Nasdaq futures fall after Micron earnings - Yahoo Finance",
-      "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxOalc1MzdpbTRwY2JabjVXSElaaUN0ZzZfd3FaSnMzcFM0WElaZndGUDFLNWxWcExNVXNTdHNHX1Z6dmJBUjlzQ2p5OFBOVEh1QWY5YkRrRVBOTmxGNlBlcmZBdGtBUjVqMDAyYlYzdnlXTDl6Nk9rUGRZdjJMNTVvaFZfb3dxZFlTMHcwa09VMFU2aE04bGhoN29CWS1iZGRGZ0tRdkkzbTZKVExzdWc?oc=5",
-      "source": "Yahoo Finance",
-      "category": "indices",
-      "region": "US",
-      "published": "2026-12-18T10:00:37+00:00"
+      "published": "2026-12-18T10:02:06+00:00"
     },
     {
       "title": "BYD takes Jaguar Land Rover to British court, seeks to defend right to sell Ti7 SUV",
@@ -1812,20 +1996,20 @@
       "published": "2026-12-18T10:00:00+00:00"
     },
     {
-      "title": "US Stock Futures Decline as Micron Revenue Guidance Falls Short of Some Estimates and Bank of Japan Raises Rates: Dow Jones, S&P, Nasdaq, Wall Street - Yahoo Finance",
-      "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxQWEZyMm9kaHNocXg2Ym9vT1BxeFRSUVRnRHU1VDlZUS1GVHpRSEpTWl9QMUJsUmZCNGlNOFpSMzViRlFHU1ZnUEpzX01kLXNfR2JPeEpnWmM1bFpObkRDQ1hqUkNfenhJc1RHMXVJaWtlZjlKV2t0RHlvQUpXUnYwU2ZQZTB3MmVndzJKYkZtQW5MVUpOZWo4UkFxWC0?oc=5",
-      "source": "Yahoo Finance",
-      "category": "indices",
-      "region": "US",
-      "published": "2026-12-18T09:59:39+00:00"
-    },
-    {
       "title": "Selkirk Copper Raises US$30M Without Pledging Minto as Restart Funding Builds - Crux Investor",
       "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxPU1dwRHZfWUpFQXJTcTlRbGdYMzdrYTlnOEdIQTA5Sk11RDlHRndWM205cmNmRW9BTW5jM1VXekxRaTRVNnZBWm1RNUt6c2R6WUwyM2J1aTM0U1NBclJud3R3aTRwY3JfZjBrSVFHR05FOTRTVzR3UG9BbTllc3l3cEthcG5QZzY4NG9ubGllQThxVzZNQ2k0N2N4a1lNdkdwaWMyY2tDUDdHaG5lM1FBOWh3?oc=5",
       "source": "Crux Investor",
       "category": "commodities",
       "region": "Global",
       "published": "2026-12-18T09:59:33+00:00"
+    },
+    {
+      "title": "U.S. Treasury Yields Little Changed, European Bond Yields Fall - WSJ",
+      "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxOeXZyY1k5YnZLQkNYX0dsU0hkbTg4amlWQTFGbWtrSm1SeTlKbzF2T2FvNThHVFk1RVZOb045ZC16RFkxVGd4UmswaDcxQUZYdHliQUtQenRGYzU0SXQzX1dQN1phSUtwallSVHV2Y2NCQlplVlB5VVdHeTJ0ZUtwX0p0N3kteW5VRXMzS0gtZnZsanlqMV9rTllwMVBBeFNjVG1mRUY4VG9ucTA?oc=5",
+      "source": "WSJ",
+      "category": "other",
+      "region": "Global",
+      "published": "2026-12-18T09:59:00+00:00"
     },
     {
       "title": "Kevin O'Leary Says Institutions Now Fear Bitcoin's Quantum Risk: $25,000 Next?",
@@ -1860,14 +2044,6 @@
       "published": "2026-12-18T09:46:54+00:00"
     },
     {
-      "title": "U.S. Stock Futures Slip as Micron Earnings Pull Nasdaq Lower - WSJ",
-      "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxQY3B3anRZMkhxdXlESkF1LWxvLUFGZkZfQ0d4NnZZMzJQdWpXeVdUbE1aNW5XYnc1WVBpbGFvQ1JZcERFQWNDcVZZaHpOVWQtZGNZaDVWOU5YTzR6MV94UWs3WUFKZ1A1TWxsME8yOU1fZWU4ZHMtTm5hMUluMzc0UmpIV2x0UTRGVVNTallfNkxDX0dJWFFsTGRwUjRpZnM1SGhVdWlB?oc=5",
-      "source": "WSJ",
-      "category": "stocks",
-      "region": "US",
-      "published": "2026-12-18T09:45:45+00:00"
-    },
-    {
       "title": "Japan’s Policy Rate Hits a 31-Year High of 1.50%: What Happened to BTC After Past BOJ Hikes?",
       "link": "https://cryptopotato.com/japans-policy-rate-hits-a-31-year-high-of-1-50-what-happened-to-btc-after-past-boj-hikes/",
       "source": "CryptoPotato",
@@ -1884,11 +2060,19 @@
       "published": "2026-12-18T09:41:21+00:00"
     },
     {
+      "title": "Why solar shares are crashing even though stock market is up - The Indian Express",
+      "link": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxPTnR5elhDUk1YbmJQODNBZDExRVdmVFUtMFcwRkJLYmNiQXNwbVpXbTJ2TWFVM1RsRFoyZEpFYmh0SkZHbXB3MlppMGNONHVfcDA2aHduZy16eGpIZnFZaVRxR2RqaDVtMEJfX2drTXU0Z1BCVUdyQmdYeXVfZllkNkFtaUhSQ3lTNlNPWWhQLW1mVlNvOUdJOVhOR1NqZW1EajdqTEkzcGdfOEM1UGdWWFhtV1I2YVhwdzYwMjhkc3EwYXFSZWJsUjRUVU1pRk1XdHp5ZUl4UnXSAd8BQVVfeXFMUC1MYlVsV1NPSzdJSTNHcXpZcnBaQ085eDRYQXU5QTZVN3BMUk8wMTdyQURlWFgyTGFzU0ZYa1lyVm9UcWNUUlFRQ2Y3UU8tMUlNYUVrQWl6di1JMmR6Q0pqMWZjZE5Ed1R6ejJFUW9TVmQwWElWZTA2c1d6cWl2U1M0Njg4R1FNSGhuUVhMdEoxMUg3UEstUW5Ta2lIV21pMVl2R05DTXh4VXFDYzgtV2pfZGhrM2RjYW9FTDFFcnFLenQyZVJWcE5FMHR1M3pZS0xBVmxnakNENmNGMGlWaw?oc=5",
+      "source": "The Indian Express",
+      "category": "stocks",
+      "region": "India",
+      "published": "2026-12-18T09:29:09+00:00"
+    },
+    {
       "title": "Is a stock market crash coming? I asked ChatGPT for its thoughts - Yahoo Finance UK",
       "link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxQeDhLc0dtbzFiZVNYLXUyYllaa1dWZEwzRWVCSVZxd0RjZ3J5UEpYd2oza1NqZWEtYTdCNmItRDRSWjVYX1dBeEJ1SldLR0lxcW9FT2VCQ3dTSWZDUE1JMldpV3hmSDJKVjdnYmRONlZHc3hIc0ExbFhGSWxwbjYxWEZ1MWMwdTg?oc=5",
       "source": "Yahoo Finance UK",
       "category": "stocks",
-      "region": "US",
+      "region": "UK",
       "published": "2026-12-18T09:29:00+00:00"
     },
     {
@@ -1914,14 +2098,6 @@
       "category": "stocks",
       "region": "India",
       "published": "2026-12-18T09:17:40+00:00"
-    },
-    {
-      "title": "China stocks lose their lustre as AI euphoria gives way to hard reality - The Straits Times",
-      "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxOUU93bENzN1dfMUVyREtNUG1DVFRJYTNaVDdqcFpkY1RMVXh6UktWYm1qc1o2UzFfVFgtWmFwLTdadkZjSEJIT3NwbEd3LWRuNTVQOTFvQ3hOYnBSOHlmQXpIVUdLZld5UFlOZzRBaXhEM1VDc28wd3ZESXBGejR1WUhFS0txWm9hM0JTVHlfMUg1UVNKMnhvek9YWlBjUVBXREhJdFF4dmp0UXdJREE?oc=5",
-      "source": "The Straits Times",
-      "category": "stocks",
-      "region": "Asia",
-      "published": "2026-12-18T09:15:00+00:00"
     },
     {
       "title": "Crypto ETFs could struggle for inflows in 2027 as encryption risks loom, Citi says - Reuters",
@@ -1972,6 +2148,14 @@
       "published": "2026-12-18T08:57:13+00:00"
     },
     {
+      "title": "Anglo American keeps Chile mine open as spill strains drinking-water supply",
+      "link": "https://www.mining.com/anglo-american-keeps-chile-mine-open-as-spill-strains-drinking-water-supply/",
+      "source": "Mining.com",
+      "category": "commodities",
+      "region": "Global",
+      "published": "2026-12-18T08:57:00+00:00"
+    },
+    {
       "title": "A $2.7 billion ETF attracted just $1 in tokenized assets for every $500,000 under management",
       "link": "https://cryptoslate.com/a-2-7-billion-etf-attracted-just-1-in-tokenized-assets-for-every-500000-under-management/",
       "source": "CryptoSlate",
@@ -2018,14 +2202,6 @@
       "category": "stocks",
       "region": "India",
       "published": "2026-12-18T08:36:54+00:00"
-    },
-    {
-      "title": "China stocks lose their lustre as AI euphoria gives way to hard reality - Reuters",
-      "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxPRWdocFh6VFRFYzRIUUt0QU56R0NYUEt3MGFXbG1ad1Mxb2tNSnZMbHRueFdvQ3V2RVFDN2VTa2ExdHhmYmZaMWpXb0Y3cDVfVHFEQlN2eEk2RW1RVDZ6eWE5eHMtM09XYjBWcnN6MTNHdl8wMlhISG9haldmNEg4Rk9KZXB1RzZUOVNDQ3lRUXU5eUp0OFBXRDNONGlEUWtyYmo1dDJNczhFOEQwT1U0UWtKTEoxOVlDcEE?oc=5",
-      "source": "Reuters",
-      "category": "stocks",
-      "region": "US",
-      "published": "2026-12-18T08:36:28+00:00"
     },
     {
       "title": "Silver Price Forecast: XAG/USD tumbles to near $42.60 as US bond Yields remain firm - FXStreet",
@@ -2100,14 +2276,6 @@
       "published": "2026-12-18T08:04:22+00:00"
     },
     {
-      "title": "Fibe (Social Worth Technologies Limited) debuts on Indian Stock exchanges - cfo.economictimes.indiatimes.com",
-      "link": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxOeWd6N2g3U3JUZXhsdzVDWmZybmdXOGMwV3JMM0hVRzRlTGVaYzJ1cld0RjlnaW1KMGlXNVRZcVJ6MTdfS1hVaXZFWmxielczS3FoU0JlMFdwaEV1c2RueDdSUkN6bUtYbUNYcHkzc3lscHJaeUlWaXY2Q25VLTdTQTFYSUNUd2ctUjZZeHNOOGNTU0hRTllwSGpOMmdzQUFTSnpNYnFYcnhSVklaTnBkV3dldFloUjBnam9fSmR1VWdsb2w5aXZ0by10S3hJZlhGVUY3OVF3WWZHME8zY2fSAeMBQVVfeXFMTmxjOWhJeWFURk5IOEZGTGFucWVBakwyWWtvNlFHWkk2ZlBHX2x1bGFvd0xfWkFGd28waUhQajBTNmFBZ3Nvc0NOUlZqclBWY0NCSGN4V2t3Wk1sbHJHUUtBWWwxQllyd2YtcVhPNnlyOTVjUUVBSFcyWHRVb1VIUkc3eG9JbWpFdFg5SWo0MVFHWHI0QTVidHhxWWEzMmhqc1ZlenUzRnJNaVVfemsyanJWTkJWaTFwaVB2bzBBa1MwbTh5N3JOdGRvYmt1NVdWS0VaRW4wTDJ1SHlyc0tyOVBaemc?oc=5",
-      "source": "cfo.economictimes.indiatimes.com",
-      "category": "stocks",
-      "region": "India",
-      "published": "2026-12-18T08:04:05+00:00"
-    },
-    {
       "title": "What I’ve learnt from two decades covering the stock market - Fidelity International",
       "link": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxOWm9FXzd1R2tIZ21MV25lSzRlRENhSUlPNEE4bEV0U3o5cl9zZ1hQRzFRMjJMc3poajlZalMybTRxMEEySThZYXNSWWNBSmx1OTRnU081SjBsS3JGeWdOeGFqNzVVc0Nqb2ZuVVVmaE5QYTVOamJTci1yNDRPOUNmVWNaSUJjNzk3TjBzYTRtakdXenVPbVFhYnozalV5UVJ5Q04zTlRrTDFXMmxjLWNVVTI4QTRGU201dW1V?oc=5",
       "source": "Fidelity International",
@@ -2130,14 +2298,6 @@
       "category": "stocks",
       "region": "Asia",
       "published": "2026-12-18T07:58:54+00:00"
-    },
-    {
-      "title": "PSU Bank stocks rally on proposed FDI limit hike to 49%; Bank of India, PNB, SBI gain up to 4%; buy, sell, hold? Advice",
-      "link": "https://www.livemint.com/market/stock-market-news/psu-bank-stocks-rally-on-proposed-fdi-limit-hike-to-49-percent-bank-of-india-pnb-sbi-gain-up-to-4-buy-sell-hold-advice-11797578731535.html",
-      "source": "Livemint Markets",
-      "category": "stocks",
-      "region": "India",
-      "published": "2026-12-18T07:57:52+00:00"
     },
     {
       "title": "Renes Market Minutes - Kursfeuerwerk am Aktienmarkt! Sind die Bullen endlich zurück? - wallstreetONLINE",
@@ -2260,14 +2420,6 @@
       "published": "2026-12-18T06:38:53+00:00"
     },
     {
-      "title": "Current price of silver as of Friday, Dec. 18, 2026 - Fortune",
-      "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTFA3Z3FzTF9femtzRjVjU2hQdGJONHpSMGd0SmJ4azlQUmZkTGRtdkg3WU93V2FyWG1yTE85dHFZS29XNm9kVXRRUzFjYmk4YWNmUzZERkcya21BakRpTGg0R3czZnZqeEhxS0Z5SjBmcTY?oc=5",
-      "source": "Fortune",
-      "category": "commodities",
-      "region": "Global",
-      "published": "2026-12-18T06:33:16+00:00"
-    },
-    {
       "title": "Current price of oil as of December 18, 2026 - Fortune",
       "link": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE43eGdqUDVkZmpfZmUwR1VTdlhVUEVKZmVoZzd4MFBvaDA2WFhuYU4yNHFzeGZ5MlRRNlZVdm5oNWtrcGw0MUd6RjdYakxNamllWFp2OUZmZDNsbTRjcVVFMVl3?oc=5",
       "source": "Fortune",
@@ -2348,14 +2500,6 @@
       "published": "2026-12-18T05:42:00+00:00"
     },
     {
-      "title": "Stock markets fall in early trade; Sensex declines 384 points - The Hindu",
-      "link": "https://news.google.com/rss/articles/CBMivwFBVV95cUxQZnJpZXJzbkhBMjdKZmhMczRKVlhFMDVKcThrWU5ZTmUzOUxVcFVNdWtsNXowdUEyTG5fa0RHcjAzSVdYTTgtYmFSQlVKRDdocEUwbGNhWG9STENmLVRPNTRzTmd6SGtwZlRncUtKVlN3WmRhZmlhdlRiNnhZdkJIZ1FGcXVLdWV3UFBnSDFwRndJMi1RZnNhTERuOGE1N3VtOUlGNWd2VllVRXAzeXJHZ2RnZTNpbGFvLUpVbXRhVdIBxgFBVV95cUxNMWg5ekRxNVBpVm9wTjROdGVIZkF3MFJ2YTloa0RORFJhSWlkQXBvUEVuaGFLd2d2bVcydFBjNkk1NktJVmwwbk9Ia0tJVTlRTjYxYkdXLW5hTDZ6d3Y4Z2ZZaVNubnNLUEowSWl1d243LXZpLUlvMzBqQmVOTlBFWnJtV2lBOHhEVmFHNTBQakl0NGdhcTV4NG00cnZYdHl6NDFYS1JIU0pYLTRZVnhJS2hGZEtwLVhXQ1FfV0Z5TFRjOTVlbUE?oc=5",
-      "source": "The Hindu",
-      "category": "indices",
-      "region": "India",
-      "published": "2026-12-18T05:40:01+00:00"
-    },
-    {
       "title": "JPMorgan says quantum fears turn bitcoin traders ‘extremely bearish’, Justin Drake warns of a more serious cryptographic attack, and more",
       "link": "https://www.theblock.co/newsletters/the-daily/2026-12-18-jpmorgan-quantum-bitcoin-traders-extremely-bearish-justin-drake-warns-more-serious-cryptographic-attack-crypto-news-456033",
       "source": "The Block",
@@ -2388,20 +2532,20 @@
       "published": "2026-12-18T05:00:23+00:00"
     },
     {
+      "title": "‘This economic war is worse than the military war’: life in a Hormuz port",
+      "link": "https://www.ft.com/content/f69aa407-4797-4e67-9143-47ade47a6c57?syn-25a6b1a6=1",
+      "source": "Financial Times",
+      "category": "stocks",
+      "region": "UK",
+      "published": "2026-12-18T05:00:13+00:00"
+    },
+    {
       "title": "Nomura out to capitalise on Hong Kong IPO rebound by hiring BNP Paribas’ Parekh: sources",
       "link": "https://www.scmp.com/business/banking-finance/article/3378551/nomura-out-capitalise-hong-kong-ipo-rebound-hiring-pnb-paribas-parekh-sources",
       "source": "South China Morning Post Business",
       "category": "stocks",
       "region": "Asia",
       "published": "2026-12-18T05:00:09+00:00"
-    },
-    {
-      "title": "Anthropic debates whether AI chatbot might deserve rights",
-      "link": "https://www.ft.com/content/162b3a6b-db18-4194-8e7f-29e41be50ebd?syn-25a6b1a6=1",
-      "source": "Financial Times",
-      "category": "stocks",
-      "region": "UK",
-      "published": "2026-12-18T05:00:04+00:00"
     },
     {
       "title": "Traffic on UK roads expected to peak on Friday as Christmas getaway begins",
@@ -2412,11 +2556,11 @@
       "published": "2026-12-18T05:00:01+00:00"
     },
     {
-      "title": "Fidelity's Timmer Says Bitcoin and Bonds Have Swapped Places in 3-Month Returns",
-      "link": "https://beincrypto.com/bitcoin-bonds-swap-places-timmer-ranking/",
-      "source": "BeInCrypto",
-      "category": "crypto",
-      "region": "Global",
+      "title": "The housing crash is coming for bank shareholders - AFR",
+      "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxPUUZBci1XTDFaQ3Q4S25RRVktSVhoNERuVG5Kd1JsXzJnQmdqY25LMkRMbzFCdFJHSlVSQWV6NXFQUW1mNUxjb0NlN0djZkdPS0J4b0p5RmZlX21wRFg5andsWEFGRFZDOFpiczRDYklvRzF2SzdFdlZEYi13TnVDSXUtek1BcnZZVU9LMTltZGVrZUFhc1JOQUI5VkI3QXhOTnEyZ0dKbEI3LTdu?oc=5",
+      "source": "AFR",
+      "category": "stocks",
+      "region": "Australia",
       "published": "2026-12-18T05:00:00+00:00"
     },
     {
@@ -2434,6 +2578,14 @@
       "category": "stocks",
       "region": "India",
       "published": "2026-12-18T04:53:38+00:00"
+    },
+    {
+      "title": "US tech stocks set to weaken after one-day surge - Financial Times",
+      "link": "https://news.google.com/rss/articles/CBMihAFBVV95cUxOd21NWHB2bXA2dk9XZzFESlY4QnNVMy1yTkdhTkR0aXItWkktUFVqS3Jha1VSN21Lc0JiSU1WS2FIakZ4QmxNbFROVVQ4aHN5T1pSMGVVMWtTUDE5N3l3T3hLSW9zMDltc1lVU05qU3NBdUhlYUFpU1U2U0xEV3ZsRjBlc2w?oc=5",
+      "source": "Financial Times",
+      "category": "stocks",
+      "region": "UK",
+      "published": "2026-12-18T04:51:37+00:00"
     },
     {
       "title": "Bitcoin developers publish revised ‘Waystone’ quantum upgrade proposal following community pushback",
@@ -2468,20 +2620,20 @@
       "published": "2026-12-18T04:39:07+00:00"
     },
     {
+      "title": "Oyo parent Oravel Stays lists at 3.85% premium at ₹13.50 after ₹3,350-crore IPO - BusinessLine",
+      "link": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxPWjFoNnIzUjBtSXdWMzlmR2loSG8xRlBHYlg4MnB3a0h5RlJSZTNSUTFXZ2h1VERJU3JwTEdxWnR1Z0hPV09KOUF0WlVTVUJ2SmVfc1ZqVDZpbkllY3VfcUxWOC1WWEtuVmtVcXNyZ1NGOWV2ZU40MmxBd0VWWnp6UENZdW1qVTMycFlxWjB4WnE5NkJ6RWhIeDkzcEJnZGNNQUwwbEVfOFJFa09ZSGRtc2tqM3FRVGR5b2Y4Wlg5MnhkNkdJV3NkNWNMVjVULXlHWGpzYnIyQ0RJUdIB4AFBVV95cUxNTUg3Q0N2N3Nqa0ttTURqMzJvczA5aERPOG9GNDFDdUFyTUowRUxNMWR0VDRfMXRFTWRzR2doTFFneThzaGhpdXFaOGJsVEZNcDMtZHdNVG5md1gtZmxTT0RMcXp2M1V0VnRTZGRpaDBVSldoM3c0TVFjYTViS1NrQlJTQVF4WUltSE5wSFVaVkd4c2c4QndCb0QtbTI1bmVjbEFtdm1NS0dZQ2JJSUIzSDFrYkluUWl6Z1BYMzRfNVl1MzRXcmVWRHg0RHVuM2JoTnZBRFVwZVBPaEQ4QWNlcw?oc=5",
+      "source": "BusinessLine",
+      "category": "stocks",
+      "region": "India",
+      "published": "2026-12-18T04:37:22+00:00"
+    },
+    {
       "title": "Gold (XAUUSD) & Silver Price Forecast: Heraeus Sees a Floor, Can Gold Hold $3,651.63? - FXEmpire",
       "link": "https://news.google.com/rss/articles/CBMixgFBVV95cUxOT1N2OWdwekpDTlZXNERyUHRyNkRVSXFnZHpjeV9fMWlDMU1nN1FON1NCT1liTWIyc2RjWERzU3ViOU1CXzY3TklVTkJmQy1BbnBqS045X0pzeFZlenhwaTZaTDNoTGdvVEhUWVYyT05XNTU3S2RCaVd5WUd3OHhHWEFRXzQtMUluVUJOTDREOU5LLWF0dmlMb2ZIZUZsSjRzYnE0eks3a3RidmwwNlFLZTc4NkxlcDlFeHVWMXI1T1ptNnJ5THc?oc=5",
       "source": "FXEmpire",
       "category": "commodities",
       "region": "Global",
       "published": "2026-12-18T04:30:00+00:00"
-    },
-    {
-      "title": "Sensex declines 383.74 points in early trade; Nifty down 101.25 points - Telegraph India",
-      "link": "https://news.google.com/rss/articles/CBMivgFBVV95cUxQQmY5VHo2UVY5aTIyaW9RUnRrTklkaks0eEd5M1l1SzIyMHYzenRTbjllMWpuOVFTUmhyRU5CUFY4eWtaakVNXzNzZ3VFNUp6RHZWVXAtWVpjTEpWMGlZZzZKY19YdWJqdlpTZm5kMXF5bWh3TnpBLWZHQndhVFNYMUlJZnpIOERuclJnUVZtemM2Zk9oYTNWR2ViSmJmZUpzWmVYckxxRGV2T1RZV2hLZnFQRXhkbXJnODcyVUFR0gHDAUFVX3lxTE9icEdEQ1hNajlTeDd2aEtwTC03YjY3c2RqM21rbk50OWpBaFo3ekU5SVRCbHhWcDJ3THBhelhvazlIS0tGejlNZEV4aVRWdlZjcEtlUWV2SDZCNDBUR0hMcHFrczFJQXdGcVNfTldHQm5HWmFuWnZzR1VYSTFEdXY2bzM1bGV0bURmdWVid2J4cDViNnNObGUtTENQSlE2YmdhSll1VWZFQ3dHdGJqTDJRU2wyazBJdFhybUhmVTRuY0lKVQ?oc=5",
-      "source": "Telegraph India",
-      "category": "indices",
-      "region": "India",
-      "published": "2026-12-18T04:20:51+00:00"
     },
     {
       "title": "Top 3 Price Prediction: Bitcoin, Ethereum, Ripple – BTC, ETH and XRP pause after mild rebound as risks persist - FXStreet",
@@ -2540,28 +2692,12 @@
       "published": "2026-12-18T03:30:54+00:00"
     },
     {
-      "title": "Cramer Says Jensen Huang Is Home Free After Lutnick Hearing, but Senators Want More",
-      "link": "https://beincrypto.com/cramer-nvidia-jensen-huang-lutnick-hearing/",
-      "source": "BeInCrypto",
-      "category": "crypto",
-      "region": "Global",
-      "published": "2026-12-18T03:30:00+00:00"
-    },
-    {
       "title": "Ethereum’s January upgrade could leave stETH balances temporarily out of sync with staking rewards - CryptoSlate",
       "link": "https://news.google.com/rss/articles/CBMivwFBVV95cUxPY21lQkRuRGVUWE1fcHRmaUYtU0pmN3RqRWUwTVVrVnJFRG81T1M1OEQydEF6X1hzZWVqU0ZDVkxpQnIxQ3JwakZYNm1GeGoxMGhJVDBGbFhPUURVbXZBVFRDODNoTDh3a2dpa0s4VTViSnNZYVhsekpDQlZKOUlmRTFLWHlIaElfVzY0czZybFJhR3p4cFF0eHJqNFdWSEN0ZXRDOUkzYUdHb1NhbTRrTzRRNXlyMWZGWmFsSUhxVQ?oc=5",
       "source": "CryptoSlate",
       "category": "crypto",
       "region": "Global",
       "published": "2026-12-18T03:30:00+00:00"
-    },
-    {
-      "title": "Gold set for second weekly fall as Fed rate concerns loom - CNBC",
-      "link": "https://news.google.com/rss/articles/CBMiggFBVV95cUxOcmQ4TndaVWd1YWVmdDR4M0RpNWhuUmlxQ2ZlZG1iNGc0YkgySmViWXNGbVdxT0hHRmhkWGZNaFVLMnZvd3JaU3dKT1ZFWGdxS2tEakd2Nm9kX2VrUzBlbFRBelBTdlUtdlRibF8xaURNeDFOa04xcEtiUE5tTnpVUE5R0gGHAUFVX3lxTFBzWHR0X3lJcHFQTmI5MUZrRFJHQm51MVJKcF9kN3hvbWJSSjBXNHJkYVl5U3I1aEJ0Rno3a2IxSmFoQ2xieU8zOTBKcTZENUE2RWhRLXZQSjNHUjNHMk1oMzcyVEc2eUhndkV0TllrX1hsaGQxSU53NU10Nl9KcDdxVWM0aHFiSQ?oc=5",
-      "source": "CNBC",
-      "category": "commodities",
-      "region": "Global",
-      "published": "2026-12-18T03:26:00+00:00"
     },
     {
       "title": "Chinese chipmaker Rayson soars as much as 53% in Hong Kong debut after raising US$129m",
@@ -2588,6 +2724,14 @@
       "published": "2026-12-18T03:04:26+00:00"
     },
     {
+      "title": "Asian stock markets head into weekend on AI-backed rally - Yahoo Finance Singapore",
+      "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxQYXVYeE1ESDl2ZWZoOERRRnBKMU5LMHBFZUZsTG9YMlNSVE5pejRGeFhfdlRELWlqMXBUcU5OQnh6QTF3UDg3NXhkLXNwVWNPS3hVMDhQcXdaMHpWTmpweTJMQzJ1U2RsZEs3b1B2aEZ0RzZIUlV3dnljdDhtN1ZlaW1iVnNWNmhm?oc=5",
+      "source": "Yahoo Finance Singapore",
+      "category": "stocks",
+      "region": "Asia",
+      "published": "2026-12-18T02:42:00+00:00"
+    },
+    {
       "title": "‘No longer just a crypto company’: Coinbase CEO Brian Armstrong declares agentic finance as new strategy focus",
       "link": "https://www.theblock.co/news/business/2026-12-17-coinbase-ceo-brian-armstrong-declares-agentic-finance-456043",
       "source": "The Block",
@@ -2602,6 +2746,14 @@
       "category": "commodities",
       "region": "Global",
       "published": "2026-12-18T02:30:38+00:00"
+    },
+    {
+      "title": "Crypto thefts soar past $9bn to new high, researchers say - BBC",
+      "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE9jRzdMX0oxTkg5MDNWSk85VE9DMktuVzNYM1FEOUxWNUNSXzJseXJjQVJNNEt3TFlzSUZMSjNQSFI0bGFVWW9hREtZU1JOZy1DS25FOFU5WlpjSWM?oc=5",
+      "source": "BBC",
+      "category": "crypto",
+      "region": "Global",
+      "published": "2026-12-18T02:13:28+00:00"
     },
     {
       "title": "Gold (XAUUSD), Silver, Platinum Forecasts – Gold Rebounds As BoE Leaves Interest Rate Unchanged - FXEmpire",
@@ -2628,14 +2780,6 @@
       "published": "2026-12-18T01:30:36+00:00"
     },
     {
-      "title": "Singapore shares open 0.84% higher on Friday - 联合早报",
-      "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxNTDRfT0xXUUZScDYwUFBQVWxWbnh2ZHlvaHdOTnZwSEtxbUlJeVJXV1hVTXBDWjc4N0Z1VkdsNXRFRTdPdElmd2t4RWpjNEtFQnBGOFhrd0EtRUVTS0lKcGU2cFdTLWJ6bzFOVHU3c2VOSWdiZDNPMExfRkFXczh3dUV4NEg0LVBlMHJHVzFISi0?oc=5",
-      "source": "联合早报",
-      "category": "stocks",
-      "region": "Asia",
-      "published": "2026-12-18T01:20:07+00:00"
-    },
-    {
       "title": "Stock Market Today: All You Need To Know Going Into Trade On Dec 18 - NDTV Profit",
       "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxQVmEtQlBXb1FEclZDVVlDV29ETE1MZ2RwR1hiZHhvMmFWc1piaG51M3lGa2NsYWVGV2xocXp0Ry05OXpxbnQ4aXN2aE1HQU44cTctTkNJOV9pYjRJODNNVFNWNkFuQ0toZ2NoOEdEN2s0eXJLS1ZrSThaaVJUc1M5c1o2VWk2cTF0Xzhhd25fM1UwdDV3RWJXMGhzNU1hWThQNGk4ZEk5WDJwRFFBZi02eDZwSXVNQdIBvgFBVV95cUxOanpqTURtSk9idmE3Z0xGS0Z0WjZxMjVxa1F1NmtkT2dqUEZRRWlPYlpBeHJWeG10MGt4b083SkZkakJKZmd2QVNpNjFyMDc3YUtrWHFzSDhrMElXU04zanZpNlN1N1dsTDhLbzE4T3lsQm40WW8yd2pybG83S0stSEt1RlV4LXc5a3AzR3NfS0xDbG9DQUNwbjNza2pPNVk3Y1ZKMkFianJpaHFJajVMUU51RU9DNS1ENmc1NjFn?oc=5",
       "source": "NDTV Profit",
@@ -2652,28 +2796,12 @@
       "published": "2026-12-18T01:10:45+00:00"
     },
     {
-      "title": "Stock market outlook today, 18 Dec:Sensex, Nifty prediction-DJIA, S&P, NASDAQ, GIFT Nifty, Kospi, Nikkei, Taiwan cues - Livemint",
-      "link": "https://news.google.com/rss/articles/CBMiigJBVV95cUxNTnBwZ0NHd29HajN2Z0ZiNEh2cVBpQWRvVUNaMjBzSHdWSjg5RDlWbXhzaTc0amZYYTVObEl3SHlodnJGbWdESUViWlYyWkFWQmFQVDdpaF9pN05ZTFUxMUkyOGVEOWNuRDNERGNHN0Z5X3JKb2x6NHVERFhTRF9uNzhTSWdhR05BYmp3Yzh3Wm5KVllKdF9Kek9yV1dtNFVoQU84THQzMVd4TF9JU09SWU9HNTg2ZEJnSjMzWTI0enpmMTBKb1JKUlEzLW5FZlBPR0s4MjZKNXJlYmVBbWZTVVFvb2RHMlQ1cG8wUHRTaVVVUFJqZXNQakNqVUtwNGxOSWFrWGVnckJkd9IBjwJBVV95cUxNNlFOQlBwQ2hLSVFVT05wRXFWZm9QMlRRU1IxQi1ES3piTUpydWRGYmxJSEctRlRBOVVNM2ZUT3h1SV93UW9WbngwMzM2MzhiS21Waktna1FLQmRDM25OWUhGUXlkMUNNNTBSaHRfQ0xsMjhtamFSUEdXaGFKX1R1cTFfM1VhXzRSZWpoRGIwcFBRZ1RLV0pyTUg0MjV5MGg2RlVKbng1RUphNVZDZGhHQ3F0eEJrcXJxWjFLZ0dGTkhNTHNlN2ZlZ3czczB3d215R1hQRUEwRmRBNDlDOEoyal96RVk3Qm1sM2JqS28yUk9KUzVRMDhCZ1JoS1pEcUtpZWpzN3FldEZhVTAyRkZR?oc=5",
-      "source": "Livemint",
-      "category": "indices",
-      "region": "India",
-      "published": "2026-12-18T01:06:21+00:00"
-    },
-    {
       "title": "China, Poland central banks lead gold purchases as some nations offload reserves",
       "link": "https://www.scmp.com/business/commodities/article/3378504/china-poland-central-banks-lead-purchases-gold-even-some-nations-offload-reserves",
       "source": "South China Morning Post Business",
       "category": "commodities",
       "region": "Asia",
       "published": "2026-12-18T01:00:09+00:00"
-    },
-    {
-      "title": "Samvardhana Motherson Expands Global Presence Through Acquisitions | Tata Motors Expands Manufacturing Capacity in Gujarat | Top Buzzing Stocks Today - Equitymaster",
-      "link": "https://news.google.com/rss/articles/CBMisgJBVV95cUxNSzVsQXhwSmJQUmtJa2pwa0NPNzRfdVNudnhWNnpZWEg1aE1HdGdRWnNYQTd6TlZwdTNtMzBTUWxBYlhVZ0xEWjlyLXJkOFJ1RFhFcUdaOFlyS2ZJazQ1bV9BbUlwNU5tZ3NyX0FKdm1lWU9lT25tZEdVaEppc0REUTR1UVBJMVdyLTgtOTE5UHdqMkxOMTF2X0tOT1lTR0ljMlhoYkU3Wjl6UXE0czVhLW9XTmYwU0lnNXpWRHA4cmUtOGszOEhScGE4dGRUZ0ZMNk5jQ2lqYWZDVTJrT1BTbFRXUDc3V0F0NDFNTUNzLVktR0NnbUdHVmxQU2tnM3JubXFmWGhvQ1VWcFRNSG1PRWpVYnA3Q0lrcmxCY3Q4RzRVZ2ZQY1VqeFhiSkJYYTdYdnc?oc=5",
-      "source": "Equitymaster",
-      "category": "stocks",
-      "region": "India",
-      "published": "2026-12-18T00:30:00+00:00"
     },
     {
       "title": "C919 jet supplier Zhejiang Xizi paves way for IPO amid China aviation boom",
@@ -2688,7 +2816,7 @@
       "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxOdmpBZlVyakRVdEwtMFZNU3NFRFhuVHRPbzgzN292RGt5UHRoeThBM1RzZFZQTzFGNHh3NTgtMWx1elZ4SzFQS3RKZ2ZxQ2ZWV3FRZHJxVGNqbnluUGFWeFhPYmhDN0ZZLWp1UVhScFl4SFpWS0puUnRlNkp2S2xaOVktb1NnZEpZenQwX0JnaFZNbGt6dGc5QzRHbHhLLUI4aDNRdlhuaHdITEZURmRkY3VnWG53X0VU?oc=5",
       "source": "ICIS",
       "category": "commodities",
-      "region": "UK",
+      "region": "India",
       "published": "2026-12-18T00:22:16+00:00"
     },
     {
@@ -2698,6 +2826,14 @@
       "category": "crypto",
       "region": "Global",
       "published": "2026-12-18T00:18:02+00:00"
+    },
+    {
+      "title": "Bitcoin Faces a Familiar Foe as Playing It Safe Pays Nearly 5% - Bloomberg",
+      "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxQbHNEWTVaUVY5Mk5qZERPdDhPVXVXalN4NWNTem5odGVkVFJ5MXBtVVMxdS1PQmdUb2JjZ0l0cHQwR3pCV281TkdoejhnMGlPVnNsYlNFc2hXay12QnNnQmR4Qy1BVWNaTE5SVTZFSUJ6ZFN2aEIwT2xOakZUbmlJN09YU1NtZXZUNlR4Ml80V3Y0azZ4SnQ0NHlDLXNibHFhSWk4dnJKU1pDR3A5U2VkT3BB?oc=5",
+      "source": "Bloomberg",
+      "category": "crypto",
+      "region": "Global",
+      "published": "2026-12-18T00:07:00+00:00"
     },
     {
       "title": "Uphold’s new XRP yield product could leave users waiting days to recover their tokens",
@@ -2732,20 +2868,20 @@
       "published": "2026-12-17T23:41:14+00:00"
     },
     {
+      "title": "Stock Futures Little Changed as Wall Street Digests Micron and Nike Earnings - TipRanks",
+      "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxOcDFvNlVsbjBKRVYxSXl3VVpFaEN0OGMzbm9GSFN6MUdGcTFUUVJibHVJcFRMM3NVa1lUQ0xxN3VYNVNfVmpnWTBRN3FGR2NQTUp6N0xVWHJrVlZpanBMQzV0c0U5WnFXRVYta0FjNU9ZaEhBSFROd3FEMFExX0dqLTNoUFhfaHN0aUpxUTY1ZWVoaVBzc3c3aGMycmg3cHNyNzY0dnM3Q0JTQQ?oc=5",
+      "source": "TipRanks",
+      "category": "stocks",
+      "region": "US",
+      "published": "2026-12-17T23:38:29+00:00"
+    },
+    {
       "title": "Elon Musk, SpaceXSI sued over Maryland man’s gambling addiction, suicide",
       "link": "https://www.cnbc.com/2026/12/17/musk-spacexsi-gambling-suicide-lawsuit.html",
       "source": "CNBC",
       "category": "stocks",
       "region": "US",
       "published": "2026-12-17T23:33:36+00:00"
-    },
-    {
-      "title": "Micron (MU) stock falls 8% despite record Q1 2027 earnings: Wall Street’s 2027 forecasts - Beinsure",
-      "link": "https://news.google.com/rss/articles/CBMieEFVX3lxTFAyelBhd2xQdTMwSi1QUmx0NFRQVnV2RnhZUTRndEJXQjlVT2lBel9xRkdJZGpmaGZtekVONTRVdDZlaWl4YzNzdFpMOERxMFI4V3A0UlRORGY0X2ZGV1pkV0ZZSWU5dEVKZHdqNFVaWnVjU2g3dXlpSQ?oc=5",
-      "source": "Beinsure",
-      "category": "stocks",
-      "region": "US",
-      "published": "2026-12-17T23:29:33+00:00"
     },
     {
       "title": "Copper price surges back above $12,000 as short sellers retreat - Mining.com",
@@ -2812,6 +2948,14 @@
       "published": "2026-12-17T22:59:41+00:00"
     },
     {
+      "title": "What Micron’s Earnings Mean for Sandisk Stock — and Where Wall Street Sees More Upside - TipRanks",
+      "link": "https://news.google.com/rss/articles/CBMivgFBVV95cUxPRndyTEQ3Z1hWcHZzSnR3azNoSlhtTzZ2d2xYYlBnTGZMUDZPV0JQMmlLdjhsVmxYTVFUNXVZQnVnelJDY1ZFR1FPNE1XanpMYzZlT2V3YTBSTWpEcHl3U2h3Qm5ObnN6MHB5T1FFRUVraWJzR2g1U0drR25wWmpoXzVLSDZFVXdUWHRkc2w1dUVWcFRwMjBHc1RkTWd1RnVYSTNDaDhvT0x6ekVjRjJDQ2tERFdPWTVOU1ZQQUxn?oc=5",
+      "source": "TipRanks",
+      "category": "stocks",
+      "region": "US",
+      "published": "2026-12-17T22:57:26+00:00"
+    },
+    {
       "title": "Southeast Natural Gas Premiums Unravel Despite Returning Cold - Natural Gas Intelligence",
       "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxOZEFyVHFMZGw5bHA4S3pCcWcxVWJRTG1hdUJYUWJ5WFc1T25YalBBNU1BdTN4bTk3QXR0UHdhV2lINGY5SU1wY2MxNlAzb3RyTWoyNmxNb25iSmU4NEtJUWcyRWVybnlkMUZZVDFtdkgtLTFJeUxKU3B5NWhadUxITnlJMFBRYUNpOE9fYUlpZUNMbUxJdlg5YW5hVQ?oc=5",
       "source": "Natural Gas Intelligence",
@@ -2855,7 +2999,7 @@
       "title": "Stock Market Today, Dec. 17: Stocks Surge as Nvidia Jumps Nearly 12%. Is Wall Street's AI Sell-Off Over? - The Motley Fool",
       "link": "https://news.google.com/rss/articles/CBMi8AFBVV95cUxNY0R0Ty1MT2I1V09ZenBLRmd3Q3NsR0NGN0xBVXVETmF1MUN5N2w1SU16MXM3V1E4ZHVLTVM1VG5ZU3R4enZSaFNMNGFNYklBZXYtOFpYM3NpMmZNb1R3dmJsQ1FnQUlUb3hUZlV6OW5QcEJhVTM1YkNlenN0d2d3b2JiZTlqV3U1TDVUb2h2OGFYaEdjNEQ0Q0pFOEIyaHVxbURXdk9EUk1TMWx6M0tUUUEwT0UxTnhEN0JGRE93U09LQ2xrS3FTdUlEUkVjZ0ZoVmYwTUVXSzJzcDhrRzROeENCVHRaUHctMERhV1pocHM?oc=5",
       "source": "The Motley Fool",
-      "category": "stocks",
+      "category": "indices",
       "region": "US",
       "published": "2026-12-17T22:34:15+00:00"
     },
@@ -2884,20 +3028,20 @@
       "published": "2026-12-17T22:22:46+00:00"
     },
     {
-      "title": "BlackBerry Lifts Outlook as Demand Fuels Jump in Profit, Revenue - WSJ",
-      "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxPejI3RFBKUDZjMkRTZDF3SklSV29JcXZoR2hQcTRoejFwMmpDbHVzZ3FDTnkyOXBxbnZHTWJjSlJnRXA4cC1Ma3RUR2huN2U1NWpIdEw2MFVVcXEybHR5Z1E0Y0wzcDNscHNKdmpPWndwdFRSLVByM2NXRWtXX1pTOTZXYm8wV2x6b0lKVFlFSGZnRUFQalZjOHU1TTUzNWRsWVZRRnpLNHE5dHhMQjlr?oc=5",
-      "source": "WSJ",
-      "category": "stocks",
-      "region": "US",
-      "published": "2026-12-17T22:22:00+00:00"
-    },
-    {
       "title": "Nike misses earnings and revenue estimates as sales drop in all key markets",
       "link": "https://www.cnbc.com/2026/12/17/nike-nke-q2-2027-earnings.html",
       "source": "CNBC",
       "category": "stocks",
       "region": "US",
       "published": "2026-12-17T22:15:31+00:00"
+    },
+    {
+      "title": "S&P 500, Nasdaq, Dow Forecast: Wall Street Rebound Falters—Critical Support Tests Ahead - www.stonex.com",
+      "link": "https://news.google.com/rss/articles/CBMizwFBVV95cUxPTEJhZUdHdGxXQTRmYmsyUjFpV2lQMGlETHBYSDJMVnFmWjhGTmk0XzhzaXlnYU43eDBDRzN3aTAxZ1hGWTRkUktUT09NUlE2akswQnp6ckp0c2phRUlYVFdjSFpSSDNUeTRTMDBMQWlLOFNBZXhvZm5iMWFrN0J5aXQ2bGI3ZDFJWjV1Y05fSUlyRWF6RzFqTmZOcC1LTWtsWUZTSGY0UHRzUHZMN3N0UTBTNm9QTTl4Q2kzR2lQWEx1Z1lKSUwtRjVRWUxYanc?oc=5",
+      "source": "www.stonex.com",
+      "category": "indices",
+      "region": "US",
+      "published": "2026-12-17T22:11:52+00:00"
     },
     {
       "title": "North Korean hackers’ record $8B haul, AI IPOs could hit crypto: Asia Express",
@@ -2908,12 +3052,12 @@
       "published": "2026-12-17T22:02:28+00:00"
     },
     {
-      "title": "AI Cuts Fusion Plasma Analysis From Hours to Seconds - Crude Oil Prices Today | OilPrice.com",
-      "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxONUpSOGptWjRkQkxMc1Y2ajN6NjAwYnZsSHY3WW8xaXRKSzcyWmM2UFpGVU5vV0JKVVM4azdScVJtVTVRTEZQLWlreHB2MGQ3YmlYc3lkenlZU1dVNjBZQlpXd3JYQWptZlJPLXhOWFV3am15NFRjNlRHV2FMMlA5Zi15a18xcE5wX1hZSUNrdUxfUkpMY3RvUkhIZXhBRm90WEZZTWljRFdDNjU4Z3BIQdIBtgFBVV95cUxNTElQZy1mV0dVMk1la3BxNVNuNDE5WDQ1Vjh5am5maXZ4dUZ3NmdndEFsT2ktY3psVnVMTU1Ib3ljd1lHWXFwMzlyd2FQSTJWQzBnMm5JUUxfbU5Rajgyanc5NDVsSDdwQVpCVHlERXFtM0RsMFdnSlp1S25rOFZXSlhmUzJGY05vWkJ6YzhEdjJZX1V1MnhDQXlvX240cVc3ZFpxY3I3YWlTREVCMmMybk41Z05kdw?oc=5",
-      "source": "Crude Oil Prices Today | OilPrice.com",
-      "category": "commodities",
+      "title": "2 scammed of $18K in Westmoreland bitcoin scheme - TribLIVE.com",
+      "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxQRTVsVDRYVm9LcHJvc1oxdjE0SkxjSGRuY2dDanBOc0l2cGYwQWtMZjVYU0I3OHhUblBQMzBQNlFyMFF4SEVidTFXdm9GMk9aSDZFLXE5NVRDRVBnbVNFOWRlLXR4T0pNRHRYN0VNU2xNRUxJWjlRNVhTZ213ckgxVThIMXN2akVBZGg3Uy1uMGctNFU3NWd4UlVkbFM?oc=5",
+      "source": "TribLIVE.com",
+      "category": "crypto",
       "region": "Global",
-      "published": "2026-12-17T22:00:00+00:00"
+      "published": "2026-12-17T21:58:39+00:00"
     },
     {
       "title": "Markets News, Dec. 17, 2026: Nasdaq Jumps 4%, S&P 500 Rises 3%, Dow Climbs More Than 1,000 Points as Nvidia Paces AI Rally - Investopedia",
@@ -2972,6 +3116,14 @@
       "published": "2026-12-17T21:35:52+00:00"
     },
     {
+      "title": "Micron Revenue Growth Soars, Buyback Authorization Boosted by $36 Billion - WSJ",
+      "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxORlhBV1J2bUxsOE91QlNNNXZfWGU1Yi13WV9XOU4yTmV1anpQeUNFVjlLU2NCckhwY3BRTTR2a3B6WU1JcnZCNk91bWVDZGtqSDQta2o1MXMwTnBnZXdqTlQ0QUlNVnJ1X25iSDl1UG0xcG5uZ3pPeUVlNUlvSzZLVF92QUlsNUlrVmFmWF9QNFBhYVNWaFF4R3c0b3NzcjNEbEcxYTQxS1FKNzZyQU1iSlB5andaQQ?oc=5",
+      "source": "WSJ",
+      "category": "stocks",
+      "region": "US",
+      "published": "2026-12-17T21:34:00+00:00"
+    },
+    {
       "title": "NYC Council passes delivery bill that targets Amazon’s package network",
       "link": "https://www.cnbc.com/2026/12/17/nyc-delivery-protection-act-amazon-delivery.html",
       "source": "CNBC",
@@ -3004,6 +3156,14 @@
       "published": "2026-12-17T21:17:46+00:00"
     },
     {
+      "title": "Live updates: Bitcoin reclaims $46,000 as Nasdaq rockets 4% higher - CoinDesk",
+      "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxOSzJLU1JMMW0zS2VOdktCZEdTbm11WURzdTUyTEN6YlhvS2pCazE2Y01UZXpUZ2hMdVQtdXpldEQ0eTlySFVEWVhSd2loOHlSaGZNdDFJVlhjZHY3QXJYeVNKa3dKMW9mbWI5TDJXY0FFRlZSR0hqQk52N0x1ZWh6MlZJM2Vxc1pMUGxxX0RYdUtsU3Q1YnR0UVljVDJaMUNLMDVRbEVmZFN1d05JaGZQOWhDbUhtMFh6WUE?oc=5",
+      "source": "CoinDesk",
+      "category": "crypto",
+      "region": "Global",
+      "published": "2026-12-17T21:17:07+00:00"
+    },
+    {
       "title": "'That's not nice': Six takeaways from Howard Lutnick going on defense before Senate panel",
       "link": "https://www.cnbc.com/2026/12/17/howard-lutnick-testimony-congress-nvidia.html",
       "source": "CNBC",
@@ -3012,12 +3172,28 @@
       "published": "2026-12-17T21:15:30+00:00"
     },
     {
+      "title": "Dow Gains 1,057 Points as Nvidia Stock Soars: Stock Market Today - Kiplinger",
+      "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxQbFI2aHpwS25HeTRjeWw0aE56ZmdtYVZZMUdyVzd0aXo3NWNSc21Ka0ZXWTY4WjljeTd1NXBrMnIxenViQm55QzlNdnBYckctVS1oTXlBSlVTSHBFM1ZlUG5Pdzhxb0I5RUJld1NyNTlXYVBYekRhcnFjQWJtcGhtX3FHc3RpeEFGNGh0ZkdBU0NDS19Na1lxSGs5dzlpSjJzVkY1UzBlTUtHQQ?oc=5",
+      "source": "Kiplinger",
+      "category": "indices",
+      "region": "US",
+      "published": "2026-12-17T21:13:14+00:00"
+    },
+    {
       "title": "SEC Clarifies Why Certain DeFi Lending Pools Are Not Securities",
       "link": "https://cryptopotato.com/sec-clarifies-why-certain-defi-lending-pools-are-not-securities/",
       "source": "CryptoPotato",
       "category": "crypto",
       "region": "Global",
       "published": "2026-12-17T21:04:08+00:00"
+    },
+    {
+      "title": "Dow Jones Index - Business Insider",
+      "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE13bXMzQ3B2T1d2YVMtbGdSQ1VLdGhCcHg5RjJCLWRrUjBibFlUdWJJXzc4NG41Zm9DaEpyMHVQVl9uclp5Zk15X29FNy1rX2pHODZkaWhBVzlkZktBV0ZXenFYMFR1bzFR?oc=5",
+      "source": "Business Insider",
+      "category": "indices",
+      "region": "US",
+      "published": "2026-12-17T21:02:49+00:00"
     },
     {
       "title": "Talon makes second Boulderdash nickel-copper discovery",
@@ -3140,6 +3316,22 @@
       "published": "2026-12-17T20:00:00+00:00"
     },
     {
+      "title": "Prediction: Where Could Bitcoin End 2026? - Yahoo Finance",
+      "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxQemhyTUVTMWJVMndSSVFjbmpNRXJaVVJPZ0I5bjZUcENCaGVTZU16WllOUlFVMmtBLVg1OWtUdUNlTWw1QmFaX3NmdFhZNG40bnVjRmNFcTVDcU95ZGZwRl92UTVCWFRpVVZBa2hqOWxNc2Q0MnZuZHJzWjV4dTJFc0dSaHJfSFg0TVd2TkFLUXJfSWtqNHBHYldPSDNDSGJQ?oc=5",
+      "source": "Yahoo Finance",
+      "category": "crypto",
+      "region": "Global",
+      "published": "2026-12-17T19:58:55+00:00"
+    },
+    {
+      "title": "Nasdaq, S&P 500, Dow Futures Decline Overnight After Market Rally On Tech-Led Rebound — BB, MU, NKE, MRNA In Focus - Stocktwits",
+      "link": "https://news.google.com/rss/articles/CBMihgJBVV95cUxNUVR0emMxOTdtSUZGM0pjSlhKUnVGUDNWMlk4ZHJrQzhEdHFodjlWSG9DQ2NILThSVUF2dWF5VVJNcThaRDNMVHJpZ1RPbmczOHAwOG5LNG83VUhEd2hoNnpNSVNHRHZ2aDZWN2d4NkdCU01qUzEtWXJVem40Vzl5Szc2U1ZRWHFuUS03WHJVN09Hc0ZsY2JCMlhJbG5hXzdJZnQyNllpVU5fNzJqYU5XaVl1R0NJNlhfZ0FaNzVHS0FzQXY1QWZGa09Ga093MEpvQzRTNWdrNnNKTkw5QkZzdDdUUUhZV3I2TzV0Vk90ZDNCMzBxQ3dpb3JIS0U4amEyZloxSFdn?oc=5",
+      "source": "Stocktwits",
+      "category": "indices",
+      "region": "US",
+      "published": "2026-12-17T19:53:07+00:00"
+    },
+    {
       "title": "Why Is the US Stock Market Rising Today? Dow Jumps 900 Points as Nvidia Leads AI Stock Rally - Stocks Down Under",
       "link": "https://news.google.com/rss/articles/CBMigAFBVV95cUxQaXByUEl2SEhfejRGaVhKNXQ1NlRlWVlLbE0tVDc2V0I3VFpZWDgzQU1IdVNoX0FOU1otd2QxRnVmOWpSU3VkSkY1Tzl4SlduakJqWkc3QTNrSTRGTlZtRkNRanhtN2NOMWppXzFRRDJXeGVQaXRxT1pvUWJsWnA2Tg?oc=5",
       "source": "Stocks Down Under",
@@ -3174,6 +3366,14 @@
     {
       "title": "Bitcoin Price Soars Above $46,000 as Strategy (MSTR) and Strive (ASST) Jump 10%",
       "link": "https://bitcoinmagazine.com/markets/bitcoin-price-soars-above-46000",
+      "source": "Bitcoin Magazine",
+      "category": "crypto",
+      "region": "Global",
+      "published": "2026-12-17T19:19:08+00:00"
+    },
+    {
+      "title": "Bitcoin Price Soars Above $46,000 as Strategy (MSTR) and Strive (ASST) Jump 10% - Bitcoin Magazine",
+      "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTE8wLW9ZUkQwYlRJZHU2cjFFbjhuQkZKbGpfTTRfSkNveGZiMVQ4U3FvN01GX0pyV05MUDRGTzN1a25LUTlxX3A5SS1EOUprQ1FGUnlhcmNzY25CcGM4RmstVnVlellycDUtQ3hpeXVoZG5DQURVQkE?oc=5",
       "source": "Bitcoin Magazine",
       "category": "crypto",
       "region": "Global",
@@ -3292,20 +3492,20 @@
       "published": "2026-12-17T18:25:25+00:00"
     },
     {
+      "title": "3 Worrying Signs For Stock Market Bulls - Seeking Alpha",
+      "link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxQUS05NGZaQzVocEpPUS1rak05UG1TM0NfajhmdzYzMHFfakZRaEZQaVc3d2Zjb0dWTVpTWmF5cU9DcFBoSFRHSnpCTTltbFJJdGpCWnlhX2ZQT0ZncHhBZHFXTzV2Si11eW5CVTNYWS1xdzBKcU5sTm5ORGdhVnM0UGNsYjFJUHM?oc=5",
+      "source": "Seeking Alpha",
+      "category": "stocks",
+      "region": "US",
+      "published": "2026-12-17T18:23:34+00:00"
+    },
+    {
       "title": "Changpeng Zhao Sold $2B of Trump’s USD1 for Bitcoin and Other Assets Before $3B Slide",
       "link": "https://cryptopotato.com/changpeng-zhao-sold-2b-of-trumps-usd1-for-bitcoin-and-other-assets-before-3b-slide/",
       "source": "CryptoPotato",
       "category": "crypto",
       "region": "Global",
       "published": "2026-12-17T18:18:01+00:00"
-    },
-    {
-      "title": "LPL Looks at 2027 Bond Market: Cooling AI Capex Could Push Medium-Term U.S. Treasury Yields Lower - BigGo Finance",
-      "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTE9zUm41SGVYZm04d05HMFlCb2VJbDI4N2c5UDROaGw0SFNrbGJiS3I1QWZhODZxbE5RQkY2MFRzR1hVMlRtc1hsMzhmV2FNZVZHRGJmU2JFU3hkWWVFSFRIbEpfdHVuM05ZSTVvaXFnMzJ4YldLZ3c?oc=5",
-      "source": "BigGo Finance",
-      "category": "other",
-      "region": "Global",
-      "published": "2026-12-17T18:15:00+00:00"
     },
     {
       "title": "Stock market forecast 2027: Why the S&P 500 could rise about 25% by year-end - Chase Bank",
@@ -3348,12 +3548,12 @@
       "published": "2026-12-17T18:01:58+00:00"
     },
     {
-      "title": "Anthropic announces new voice features, days after OpenAI's buzzy Skydive launch",
-      "link": "https://www.cnbc.com/2026/12/17/anthropic-claude-quick-write-voice-mode.html",
-      "source": "CNBC",
-      "category": "stocks",
-      "region": "US",
-      "published": "2026-12-17T18:01:52+00:00"
+      "title": "Justin Drake and Antonio Sanso Flag New AI-Assisted Elliptic Curve Attack - unchainedcrypto.com",
+      "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxQZ01XaWtVb3EydjBFbERtTDBIQlhVZVhKMHNvWmRJSW9tYTBMNVdaSDdHRW1ibjkzMWpYcUpFVWR3ak5LdDRTdWVQblV3VV9GTmhiUFZUMHhWU2RaeUNrNGxnV2lLb2x6ZzhkcC1PbWpkQkxwdEhyWFZaQUZLYmp4UkwzZ3dCVGV6WjJmaXNHTlFmXzFlTEVMT2tuQnZ6QzJsRHgxNTVKVW5EU1NjZjYxdA?oc=5",
+      "source": "unchainedcrypto.com",
+      "category": "crypto",
+      "region": "Global",
+      "published": "2026-12-17T18:00:00+00:00"
     },
     {
       "title": "Coinbase’s Base forms 33-member group to ready wallets for quantum threats - CoinDesk",
@@ -3394,6 +3594,14 @@
       "category": "crypto",
       "region": "Global",
       "published": "2026-12-17T17:35:38+00:00"
+    },
+    {
+      "title": "Why Bitcoin Is Up Today - Yahoo Finance",
+      "link": "https://news.google.com/rss/articles/CBMiigFBVV95cUxPNUd3a3RUaEd2VGx6aXhSblVsYTlEcUphT1Y0clFEaXZTVG42R05pYlVIYVE0SzEzVDBGS1BWNDJNdFR2Rk1GVS1UWWhldGtCMjRuM3VjdGsyR1JDaXJUeEtDbXZxbS1QUnVtcWV6ZU5EQmRUY3hTUUtOSXpRUndyR2I2SlhnMTBUV1E?oc=5",
+      "source": "Yahoo Finance",
+      "category": "crypto",
+      "region": "Global",
+      "published": "2026-12-17T17:35:02+00:00"
     },
     {
       "title": "Current price of oil as of December 17, 2026 - Fortune",
@@ -3548,6 +3756,14 @@
       "published": "2026-12-17T16:19:44+00:00"
     },
     {
+      "title": "Stock Market Outlook: Micron Earnings Could Spark an Early Santa Claus Rally - Barron's",
+      "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxNd2VOVzhjNlh2Tkpoamc2WWF5VlZHQ2k5dXc5VUFpWWFzZEVMbnluNzYtUVRLaVIyelRzaXoxdXV5OW16RDNzMTBYa1dLQnc0UGR4Q3pQUDViOUlHb29IcTdITXpfeWhrLXY3RFJGSDVxdTUxZ1hqNkF0WUFqcy1IR3k4RmVaQTZJ?oc=5",
+      "source": "Barron's",
+      "category": "stocks",
+      "region": "Asia",
+      "published": "2026-12-17T16:10:00+00:00"
+    },
+    {
       "title": "Oil prices surge 4% as Iran escalates attacks on Middle East tankers - CNBC",
       "link": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxOeENrOWtUcmdocEpHRkdJVEU1SXh2NGFfbnpIVzBwdjg4NGo3Y2Fxczk4MWF6ZGNvWlVYOVZlaWhBZGljRndmamNRVTNHRll6cTJOWnR6YkE4WmpZeThPSTdqSnBoOEtQMWZxUXRZNFB4OXE5NGR4VHZKZG5vTTB1Mk9ZdWVUXzNSNk1j0gGQAUFVX3lxTFBWa05WcDgySlpqUkRPa09nTlZXR2ZWeGJ1clctYWtJd21SdDhMUVhHSFFiVnViTXZQSkFIcERONWhJNFAzRnN6Vm9GOVJQb1NfbjVlRlU4aEtEWGEwZUhPMVNUd2xfV3RPajV3R2ZfbGRMd3ZHMDBjVEVNc0lmcWxNbUZuY0t3RldNSklWUk9KZg?oc=5",
       "source": "CNBC",
@@ -3572,6 +3788,14 @@
       "published": "2026-12-17T16:00:00+00:00"
     },
     {
+      "title": "Bitcoin Reclaims $45,000 With Reasons for Optimism Heading Into 2027 - Barron's",
+      "link": "https://news.google.com/rss/articles/CBMiigFBVV95cUxNNklHbWI4U0daS29uQXN2UUIzWW5obVFORHp5N2FHWHVFX2EtQnVCeGN2ekF3NGJMUkNiTGp3VGRFODd1cTE3RzRhTkJDaUF0MXg2dWlJNmUybTA2R1IwcS00Ml9OQ3V1TjdHT3hhcDk4NGhZMm9kSW81NmYwQ1NBRVVtd2ExdG42WVE?oc=5",
+      "source": "Barron's",
+      "category": "crypto",
+      "region": "Global",
+      "published": "2026-12-17T16:00:00+00:00"
+    },
+    {
       "title": "Ethereum Price Analysis: Where to Next for ETH After Massive 11% Daily Surge?",
       "link": "https://cryptopotato.com/ethereum-price-analysis-where-to-next-for-eth-after-massive-11-daily-surge/",
       "source": "CryptoPotato",
@@ -3586,14 +3810,6 @@
       "category": "indices",
       "region": "Europe",
       "published": "2026-12-17T15:53:37+00:00"
-    },
-    {
-      "title": "Nasdaq soars as traders pivot back into AI stocks in late-year rally - Financial Times",
-      "link": "https://news.google.com/rss/articles/CBMihAFBVV95cUxNamhNbmVfVEtkcmhBNEhZRkdSLTc1YndDOVhDSW40RTZnUlV0THQxSWdCZlQwYTlVa0VsNXNJSjk1S2w5V2MwVFg1SEdKVElYbVZhQWVNNThia19QM0VJd2YwTXE0N01lX0I3Um9UU2daOFAtZTl3aENwZEJ4Qkt2aW42M2Q?oc=5",
-      "source": "Financial Times",
-      "category": "stocks",
-      "region": "Asia",
-      "published": "2026-12-17T15:51:34+00:00"
     },
     {
       "title": "US Mint Sets Price, Mintage for 2027 Footprints Silver Eagle - CoinNews",
@@ -3618,6 +3834,14 @@
       "category": "crypto",
       "region": "Global",
       "published": "2026-12-17T15:42:59+00:00"
+    },
+    {
+      "title": "S&P 500, Nasdaq jump 2% as chips extend rally; Lutnick testimony in focus - Kitco",
+      "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxQSFZTbU9seFVqaVZCYzhhSW83RnZhdzJlcE5iRERRRk5NUWM5dzQ1TEYtUlp2c3dReEVIbWZrUVNMSi15Y3MwSklmanRiSzQtSlJpTXE1ME9FY1pSVEEtWmxreUpRbUVVbjF3bllEN0FQSG1CbTBIakducmxjdmZxaVh4ZnBGX3hIamZXTkl4TnQ1YzR0M3lXZlh2UmtFUUJFa19LWHk4RXpOUTRfcU1rbmFBVi0?oc=5",
+      "source": "Kitco",
+      "category": "indices",
+      "region": "US",
+      "published": "2026-12-17T15:41:26+00:00"
     },
     {
       "title": "We’re Watching the Wrong Stock Market Target - WSJ",
@@ -3648,7 +3872,7 @@
       "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxQWnRwc2NwUkF6X1ZBTGZHVlI4a0djb05fcFF3am5MSkhhVDZzbXZpdk5CTzlnU3ctUXlMX2FPUHJoN2x6Y2wyRFRuYjZWS0F6STFiUk5NdExLQUFZVzY1Unc2RENnQVFxMFIyeS1QZ09oeDE5Y3BYWlA1TUctUVBxcEpXSi1hMTdMazRKQXFNOHJDcXhjbjNlSkktcDdTNWxXaTVMTGZFM280SjVXeVVyTlA5MHVQRE5N?oc=5",
       "source": "Forbes",
       "category": "stocks",
-      "region": "US",
+      "region": "Australia",
       "published": "2026-12-17T15:28:00+00:00"
     },
     {
@@ -3748,6 +3972,14 @@
       "published": "2026-12-17T14:24:00+00:00"
     },
     {
+      "title": "Stock Market Today: Dow, S&P 500, and Nasdaq in Focus at the Opening Bell - 24/7 Wall St.",
+      "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxOTUFZZ0NOX05sbW94NzYzSFRKeXkycml4bjFCcVVhMEc4TkdfZ2JrSXd4czNKdXNIWVBwOVZZVTQ5YlZMRVJVSXRIQTBsdVIwbi1sWGdHUEQxTHJ6RGIySERvM3BkOERJbnlpOFZBbzlnUFpqamt1OTYzYzB4UGRHZkk0YzFQaVZRLThaTS1JSmh1Z244blg4OEQyYnB3UDF1elBrcXh2TjlDZktPWkhSY25BUlBQN3c?oc=5",
+      "source": "24/7 Wall St.",
+      "category": "indices",
+      "region": "US",
+      "published": "2026-12-17T14:23:00+00:00"
+    },
+    {
       "title": "Robinhood files for OCC national trust bank charter in crypto custody move - Finextra Research",
       "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxQWVExTHdBSEhVUGhOc2NCSV9MbDF2MHdCRlJPZFk3WDFkWE4weEotSS05d2hncElFMnpleG9pajhJNXk5LXg1UXpCR1ZDQXJZWnB2dU0xMDRCdEdGeXo1MURLclZpZVRodHlZYmxYRm5tVFJKM3o0Qk9mcEZyQTBpYm1mbnNNWlhsVjMyUzhOeERmZmlMdXQ4SHNoVEhGak8zVWJaZ21GQVgwTl8wWl9qNUExd1JaV0hr?oc=5",
       "source": "Finextra Research",
@@ -3828,6 +4060,14 @@
       "published": "2026-12-17T13:47:14+00:00"
     },
     {
+      "title": "Stock Market Today: Dow Jones, S&P 500, Nasdaq 100 Futures Rise as Trump Expands White House AI Accord — MU, LEN, NKE, XOM in Focus (UPDATED) - TradingView",
+      "link": "https://news.google.com/rss/articles/CBMimgJBVV95cUxQVlNLbUNsNUFGa2JMUW1BWExaOFd5c2ctWmZJWnJSbzBqN2JYa0ZYd2I4Yzg5UzNUY0h1X0p5cFltbjEwYld0cEFrbXBiM1dTU2RCM3BBbU5Ub01UNHUtS2JtRUFJRW5IUnF3YThKcGxzOUN4d0ZYRmJqbC1MdUtBVWE4OFJzRUdGaWVnTWFITVVZTlotNk9OR3U1UVJ2MkNLbnlxdVh5bnFsVmVyTFhKTmZTdEtEMTlKdnhnTTN1eFNkVFJxeUl3eXVyck4tWHFlTEJLbS1WdGVsZURpNWY5VFdTMndVQ3I2SGMyUk4zOEE0T2ozc3ozbWNwenVhNnR0N2RBSnBVQ0E1NkZNclBmYVptOFRmWUxjZUE?oc=5",
+      "source": "TradingView",
+      "category": "indices",
+      "region": "US",
+      "published": "2026-12-17T13:37:42+00:00"
+    },
+    {
       "title": "20 Silver Eagles Or 20 Silver Rounds: A $106 Difference - Gainesville Coins, LLC",
       "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE9uMlVmeGw3cV9Cc2FsODBBNFJsb2xCZlV2U3pQYXJfcURfU1A0QUZQWlVhLWhwWmhlZnhkd0VPLVpwYV9hZndoUnljNmJucFRwd0dEU0NaVFI4eXN5MnZZa3h0MHFWU3dRMkk4N0ZaWjlhaFNCVFZZMldqbi1GeVE?oc=5",
       "source": "Gainesville Coins, LLC",
@@ -3900,6 +4140,14 @@
       "published": "2026-12-17T13:13:17+00:00"
     },
     {
+      "title": "Crypto crash punishes Trump-backed firms over aggressive bitcoin bets - Reuters",
+      "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxQQXZGM0doT3hEc1JNSWIzTGxmNFlxUkV4Ty0tSjB1WVZtbXE1U0JrTlV3X1hDNXY4bGlYYVFXSzVKWWRMN1VyaEJGVEhSTWFEWmM0TmE2NkZGRHdlaWVrVU9idmlfeURwYzBxQmpFQm1BVDlTNmJGODQxYUlDVGRPeTdSVlpzM0g0Z2gwRWFyNEphX0tCaHhEcE1md3UxcUhaZ1NhakNPLWZabGI3MmFQTFlXRVc?oc=5",
+      "source": "Reuters",
+      "category": "crypto",
+      "region": "Global",
+      "published": "2026-12-17T13:08:06+00:00"
+    },
+    {
       "title": "Tokenized stocks find an unlikely growth engine in memecoins",
       "link": "https://cointelegraph.com/news/tokenized-stocks-find-unlikely-growth-engine-memecoins?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
       "source": "Cointelegraph",
@@ -3962,14 +4210,6 @@
       "category": "stocks",
       "region": "UK",
       "published": "2026-12-17T12:00:39+00:00"
-    },
-    {
-      "title": "New Crypto Payment Products Launch, Reports Publish Crypto Market Data - Legal 500",
-      "link": "https://news.google.com/rss/articles/CBMizAFBVV95cUxPRFg0SXRhWkFlLXdMZWJZTlVnMk1WQ0lTN2J6VVItMHRBeXJoQmRmZUVZS1kyeGRWTElmTlZBSlJ3SkF2Q2VwclZoYmR3UGhMVDgwZEw0YWVOZlhnVU4tcXg2SzY0a1N4anBaQjlKdjZQNkh0bW15aUFEak4wUzdrd0dPb243RE5nRFJQMVNHS1dTMzBVQ29GVXFvREstMUdCVGNrQnh2b3cwaDdNV3JBNElSUXdTZGhIX0x0eHNWb1dxNHc0OFhpYjN6Y3A?oc=5",
-      "source": "Legal 500",
-      "category": "crypto",
-      "region": "Asia",
-      "published": "2026-12-17T11:51:01+00:00"
     },
     {
       "title": "Thames Water deliberately underinvested for years causing serious pollution, court rules",
@@ -4082,6 +4322,14 @@
       "category": "fx",
       "region": "UK",
       "published": "2026-12-17T10:19:47+00:00"
+    },
+    {
+      "title": "Stocks surge, Nasdaq leaps more than 4% as tech powers rally - Reuters",
+      "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxQRTg2ZmNGOVJIOHk1N1VlZ19kc0FnX2N4d0ozU0JQMUY1eHA3TDgwa2hTRjhLeDA1NE1lcXVaZmp4MGV5Tm5Ya0NoU0dsd3ZOSHZxNFZ6S1Vpc25oeEx3Qm05Z3FWWi0xYUR3Q0F3UU56OFY2azY0WFg1dlBaMHhnZExFSHZYVENMc204YnNLYnBaVHJUdTNSUWdBaW1hd3pibHFwTVYyWVNyTWs?oc=5",
+      "source": "Reuters",
+      "category": "indices",
+      "region": "US",
+      "published": "2026-12-17T10:19:00+00:00"
     },
     {
       "title": "ZEC and LINK Rebound 8%, BTC Eyes $45K: Market Watch",
@@ -4292,14 +4540,6 @@
       "published": "2026-12-17T02:30:00+00:00"
     },
     {
-      "title": "Wall Street has its best day in weeks as AI chip stocks lead the way - CommBank",
-      "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxPZDNIeHJFWnZJMlB5Z2ZpV3FJZ29HdGk1UnJYa01Jd2tvazJFUUd6RnM4VXgtVG9OVnAyY0ZkamhBN1ZhQnpTQlVKaEE0Z2FFTXpBOHNpTjJvX1J2RDVXRklUaElzMUR6NVZsa3pKUzVfb2x5VzA1UDg4QnU5UTF6VjY1UHlZU3JGbXBsSzA2OU9pZ1RXWEdoS2ZhWVJkQ0x4aUkzQnBn?oc=5",
-      "source": "CommBank",
-      "category": "stocks",
-      "region": "Australia",
-      "published": "2026-12-17T02:02:16+00:00"
-    },
-    {
       "title": "Ist der Aktienmarkt ein guter Schiedsrichter? - Börsen-Zeitung",
       "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxNSjJoVVVpVXdtUnZmS3JPNHR4Ulk3TV9BQlIxbTVWMkFULS1yQXY0S2RQWmh4Vi14OWx0NVNuMFg2U2dJQ1lOaE5KMk0zaVNnTlVhOGFCWG1NSUNjVmxlVnpoN3RsSWE4RVJBdG1TTVBpV3dFa3pDT1JMckRQblo5TGFrREVSZ0NHcEtUMHRhZTlfS2s3RGxhT1JB?oc=5",
       "source": "Börsen-Zeitung",
@@ -4332,12 +4572,12 @@
       "published": "2026-12-17T00:30:00+00:00"
     },
     {
-      "title": "Does Ethereum Have a Future? Claude Weighs the Case After ETH’s 73% Fall - 24/7 Wall St.",
-      "link": "https://news.google.com/rss/articles/CBMixwFBVV95cUxOdU94RDlxZV9CeEU1ZUxUQ2VLTUFZQzlUcS1NSTdXS2dKLWxITVRaQ3R2eHJlUi1nZjBaeGF1aFNYVlF2Z3BpZWd0WUdveGZQb0VCWnI5MzI5aDR1ZjBkMHB0TGdfMkdiQXNwUTBwWW1Cd3ZIZWJuU0xJUmVsM0tpM0s2ODR0SThoTGMxOFZ6UUZxckt2aDBqbi1MOHhQdnNiRzNjVEJGQ0Z1MHROMlNWM0VwSk9fWE9kY3dlbGF0TUJHMDY2RzA4?oc=5",
-      "source": "24/7 Wall St.",
-      "category": "crypto",
-      "region": "Global",
-      "published": "2026-12-17T00:07:00+00:00"
+      "title": "S&P 500 soars over 3%, Nasdaq jumps more than 4% on resurgent AI trade - Investing.com",
+      "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxPWHA1T0w0el9aMms0WDVPOHFTSWNzVlZmajdfLVVXUmVjZnlkS19tUUpZeU1hNDNCUmJwcC1SVHozb0VkUHNpUlM4UVJwZWh4c1ZVQVBmTnItTVJjazhhR3loSzdQbDR5U2xZcGJHTVBXR1pxbWNkZFdwTmdTQ3RhR0RWVDZkZXFCZ2kyS3VYa0gyUENVM3BjYkFGWGhUUlhuSHVLS3NhUTQyTGstV3pNTnYyYlg?oc=5",
+      "source": "Investing.com",
+      "category": "indices",
+      "region": "US",
+      "published": "2026-12-17T00:17:13+00:00"
     },
     {
       "title": "As copper prices rise, scrap yards work to help identify stolen metal - WGAL",
@@ -4468,14 +4708,6 @@
       "published": "2026-12-16T22:11:21+00:00"
     },
     {
-      "title": "Gold Futures - CME Group",
-      "link": "https://news.google.com/rss/articles/CBMiY0FVX3lxTFBQZE1xS1lpN29RNGg5aTVpZDg3aUNRY2JneWhWb092Ympzbk11X1hKX25XcmFzY0tKb3M5RlJPc05GbWpjSkMtMUM0TDBxWmdHMnJGOTNGOXVqc2M3b0pPZUVuOA?oc=5",
-      "source": "CME Group",
-      "category": "commodities",
-      "region": "Global",
-      "published": "2026-12-16T21:59:59+00:00"
-    },
-    {
       "title": "Micron’s earnings report is expected to show major growth — but Wall Street is jittery - MarketWatch",
       "link": "https://news.google.com/rss/articles/CBMixAFBVV95cUxPdjJGRmVKWWpIV0t0Q2VrSlczaS1QR2w1cHdYdkhSSDFKc1hfRzZsTHJsU0pjS3dSelZFUGJSdTVQeUJZVUJrVEZEeVdEM0lZa09aVEhvVTVYOHZPNzM2YUFsLW1oSkkwLUQwck9XSHZZcDV6cjctN3V1a01UQ0ZTVmI0YTVHX3VSVFlPMmpPeVRqUVE2S2t1bVE0bGREWnhQVC1qY1IyUGpSM1ZXaWh5Z21KYllnVllIc20yUXppSmR6MHJt?oc=5",
       "source": "MarketWatch",
@@ -4500,12 +4732,28 @@
       "published": "2026-12-16T21:23:26+00:00"
     },
     {
+      "title": "Kalshi traders give nearly 50% odds that bitcoin hits $25,000 before $100,000 - CNBC",
+      "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxNS3VDdlZxcFF5MnJKVXVxb2JIOVJBUnZuRW11MGIxRERwbjJvdzdnSU5haUlqRHZ0VzB6OEQ5UVRiWk1QM1FYNXVwcmRXOU9UaEtlX1FadVpTOG1valBhTkJVM1FHSk12aktiYWNuQmJfNnY4SmdOT0VLN2pnZnJFa1VoUjlXdWRJZXpac3JGcmhkRE92aTlEZURJeVhLTXhTOVNVUDQ3QXc1U1NR0gGyAUFVX3lxTE1kcEd0MkpDWVRHUUhRbDJwdTU5WVh5UUUzSnEtZjJnR2pHdHhnc1JHS2pIV3FlNi1iUGFIUUlSWGg5TWpLSG9mX3dRWlJtNTZidVY5YW5SWEdJUmozd0VDeDdZZllwVnBESERwdjBGaUhBZWdvdVhtclZGclk2NEVLMVBLR1M3Nm0tV0p4ZGd5U0VLWW81NUU0azg3ZkJjc0FydTZ0NVhOMDBLcUJjOXMzSlE?oc=5",
+      "source": "CNBC",
+      "category": "crypto",
+      "region": "Global",
+      "published": "2026-12-16T21:18:51+00:00"
+    },
+    {
       "title": "Copper price rises from one-year low as supply worries offset demand concerns - Kitco",
       "link": "https://news.google.com/rss/articles/CBMivAFBVV95cUxNcWNSaUlVWGpFNHIwbXRBdGxxUE9wTjRBYmZYNHZyUTdBSXdJVjNPSXROYl9pQWJiVUVfcURjUVVFR3lzQmcyWE5tMGwyejQteXpNcWNFV2RsdWJMbTcteWNWTDg5ZV9zbS0weWlGemVwQ2lfS0NveEFaNmxjSmxGUHo3V2pWV0FVd2JKanNxNHlnRjUwNDN1RmlnejNtbzNTNkVGRzhQQklmMkk1SEg4Q0FKYWZzWFczVHJHVQ?oc=5",
       "source": "Kitco",
       "category": "commodities",
       "region": "Global",
       "published": "2026-12-16T20:49:19+00:00"
+    },
+    {
+      "title": "Current price of Bitcoin for December 16, 2026 - Fortune",
+      "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTFBzLTFiMnBOY2VIRll2cnh4NHlTUVY2RXRRZDJsSWVYbEJ3emg0LXEyRWdPTzhnb21DVXRvSjlIclVLLXkwaTZmcHBnZGJQdFNlclVEZHhFYWF0NDRaZVJMUXc0RGVsT1U?oc=5",
+      "source": "Fortune",
+      "category": "crypto",
+      "region": "Global",
+      "published": "2026-12-16T20:47:03+00:00"
     },
     {
       "title": "Chinese Researcher Uses OpenAI to Attack Bitcoin's Cryptography—Should Holders Be Worried?",
@@ -4554,254 +4802,6 @@
       "category": "commodities",
       "region": "Global",
       "published": "2026-12-16T19:32:06+00:00"
-    },
-    {
-      "title": "Cathie Wood Buys the Dip Again: ARK Adds $16M of Coinbase and Circle at One-Year Lows",
-      "link": "https://decrypt.co/385253/cathie-wood-buys-dip-again-ark-16m-coinbase-circle",
-      "source": "Decrypt",
-      "category": "crypto",
-      "region": "Global",
-      "published": "2026-12-16T19:17:12+00:00"
-    },
-    {
-      "title": "The Guardian view on Trump’s G20: a pseudo-event instead of the solutions we need | Editorial",
-      "link": "https://www.theguardian.com/commentisfree/2026/dec/16/the-guardian-view-on-trumps-g20-a-pseudo-event-instead-of-the-solutions-we-need",
-      "source": "The Guardian Business",
-      "category": "stocks",
-      "region": "UK",
-      "published": "2026-12-16T18:35:03+00:00"
-    },
-    {
-      "title": "Japan's JX Advanced Metals wants to escape copper price trap with chip investment - Nikkei Asia",
-      "link": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxQMmZKTkpTVGI5MU5FLXdkNzlUZmlJMlpTRTFKU0ktd1FhUWJYaHBHYmNfYjdTMEowM1d6eVFGRl9uLWZCdC0zRU10RXFIeVBlQS1GcENWTDNCLWFmQ1VZWnNBcWU1RzZmZTZyQ2Z4cEwxSFdUT05MV2Zjc1lNZk9zOW5sa0ZER2hPaEt2cWNBc29tRldlVnM1YVItYWFlMHl6eGlGNFBSRUpybkhPMGI3ODR1d2ZVOUZXY3JjbWllalF3dw?oc=5",
-      "source": "Nikkei Asia",
-      "category": "commodities",
-      "region": "Global",
-      "published": "2026-12-16T18:33:00+00:00"
-    },
-    {
-      "title": "US Justice Department Hit by AI-Powered Hackers Exploiting Microsoft Flaw",
-      "link": "https://decrypt.co/385250/justice-department-ai-powered-hack-microsoft-flaw",
-      "source": "Decrypt",
-      "category": "crypto",
-      "region": "Global",
-      "published": "2026-12-16T18:19:29+00:00"
-    },
-    {
-      "title": "Op-Ed: Copper miners risk overpaying in the race for growth",
-      "link": "https://www.mining.com/op-ed-copper-miners-risk-overpaying-in-the-race-for-growth/",
-      "source": "Mining.com",
-      "category": "commodities",
-      "region": "Global",
-      "published": "2026-12-16T18:10:02+00:00"
-    },
-    {
-      "title": "US advances Metals Company’s seabed mining bid",
-      "link": "https://www.mining.com/us-advances-metals-companys-seabed-mining-bid/",
-      "source": "Mining.com",
-      "category": "commodities",
-      "region": "Global",
-      "published": "2026-12-16T18:00:00+00:00"
-    },
-    {
-      "title": "CHARTS: What is left of the 2026 mining rally in 2027",
-      "link": "https://www.mining.com/charts-what-is-left-of-the-2026-mining-rally-in-2027/",
-      "source": "Mining.com",
-      "category": "commodities",
-      "region": "Global",
-      "published": "2026-12-16T17:50:06+00:00"
-    },
-    {
-      "title": "Under our plan to secure Thames Water’s future, it would pay all of its fines | Letter",
-      "link": "https://www.theguardian.com/business/2026/dec/16/under-our-plan-to-secure-thames-water-future-it-would-pay-all-of-its-fines",
-      "source": "The Guardian Business",
-      "category": "stocks",
-      "region": "UK",
-      "published": "2026-12-16T17:49:10+00:00"
-    },
-    {
-      "title": "A Tundra Owner Called $56,000 \"a Huge Rip Off.\" The Dallas Buyer Paid Under $55,000 - MotorBiscuit",
-      "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxNWWlicUhyc0dzcHNPUG0yUl9sRXc4OHBVcEhkMC1Bc05Ycmx4UXZFSVZPWGFPVzVvX0dPbGVsclZhalpLdDd2SGVUTjI5MnNtZGdxTDBCNDJFRzZvN2pvLWxJd2hoY1dNMlJpNXhCUzdfTDBUQWVrYVJWWXFwWVRiTFRFdUM5NkU4WGVQWFV6Uzd5TTBGaGlieWF0MUNXUWt0QnhqR25yS1VCQQ?oc=5",
-      "source": "MotorBiscuit",
-      "category": "commodities",
-      "region": "Global",
-      "published": "2026-12-16T17:46:43+00:00"
-    },
-    {
-      "title": "Is Ethereum Overstaked? 1.5M ETH Now Waits to Exit",
-      "link": "https://www.crypto-news-flash.com/ethereum-overstaked-eth-exit/?utm_source=rss&utm_medium=rss&utm_campaign=ethereum-overstaked-eth-exit",
-      "source": "Crypto News Flash",
-      "category": "crypto",
-      "region": "Global",
-      "published": "2026-12-16T17:39:58+00:00"
-    },
-    {
-      "title": "Nvidia’s Jensen Huang Admits to More Affairs as Legal Troubles Mount",
-      "link": "https://decrypt.co/385247/nvidias-jensen-huang-admits-more-affairs-legal-troubles-mount",
-      "source": "Decrypt",
-      "category": "crypto",
-      "region": "Global",
-      "published": "2026-12-16T17:15:02+00:00"
-    },
-    {
-      "title": "Chainlink NYSE Deal Shows Who Will Price Tokenized Stocks",
-      "link": "https://www.crypto-news-flash.com/chainlink-nyse-tokenized-stocks/?utm_source=rss&utm_medium=rss&utm_campaign=chainlink-nyse-tokenized-stocks",
-      "source": "Crypto News Flash",
-      "category": "crypto",
-      "region": "Global",
-      "published": "2026-12-16T16:43:12+00:00"
-    },
-    {
-      "title": "North Korean Hackers Steal Record $7.4 Billion Worth of Crypto in 2026, 86% From Binance",
-      "link": "https://www.newsbtc.com/crypto-news/north-korean-hackers-crypto-theft-2026/",
-      "source": "NewsBTC",
-      "category": "crypto",
-      "region": "Global",
-      "published": "2026-12-16T16:32:33+00:00"
-    },
-    {
-      "title": "Velocity Shuts Down After Turning a $150M Rescue Into $1,240",
-      "link": "https://www.crypto-news-flash.com/velocity-shuts-down-150-rescue/?utm_source=rss&utm_medium=rss&utm_campaign=velocity-shuts-down-150-rescue",
-      "source": "Crypto News Flash",
-      "category": "crypto",
-      "region": "Global",
-      "published": "2026-12-16T16:02:18+00:00"
-    },
-    {
-      "title": "How the Grinch stole China’s consumer spending",
-      "link": "https://www.economist.com/finance-and-economics/2026/12/16/how-the-grinch-stole-chinas-consumer-spending",
-      "source": "The Economist",
-      "category": "stocks",
-      "region": "Global",
-      "published": "2026-12-16T15:57:25+00:00"
-    },
-    {
-      "title": "BörsenTag: Warum die schwache Konjunktur zum Problem für den Aktienmarkt wird - WirtschaftsWoche",
-      "link": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxQRjk5bnJUZ3h3ZlFpbjR4STczV3FkSHRhUGczaERRLWNqUFJmcXh4YVpRRnRaQWVOdk5CNWNtaVVjMUd2VldCbmwzcmpnbzVOc0I2NFZ6V3JmSnJqeEU0U0pxVzFnTjNYNG5FY19qRmZxQy10RkVIQWJWZjJBbFNxenlBanM4dEdQcVp4SURoMDJPc1F0VjlzMTA2dFJzdE1Ia25PMGtWQmFGN3dseEtscjdVZ2RraWJ3VmEyYjhVV19iUkQ1cUhibA?oc=5",
-      "source": "WirtschaftsWoche",
-      "category": "stocks",
-      "region": "Europe",
-      "published": "2026-12-16T15:37:28+00:00"
-    },
-    {
-      "title": "Gold and Silver Fall as US Fed Risks 2027 'Policy Mistake' Raising Rates - BullionVault",
-      "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxNeElabGhvUldaaHR0TDhLOVlPel92dnhRX1JkSFowQ0JwdzJDRVNXbWN2ZnJURWNfTVM1aHlnbk1Fb3hqZWNwXzNnWW1nYmZ2Nm5QeTNWMF9JZGNPQ3ZnYXZhaE1udnZDUUZDN0haRTNKNEF6WDVyTEVFcWV0N0hxbUY1VXlpeFh0Wkg0clZDejNuVzBRbTNmMHNvdm4?oc=5",
-      "source": "BullionVault",
-      "category": "commodities",
-      "region": "Global",
-      "published": "2026-12-16T15:23:04+00:00"
-    },
-    {
-      "title": "Zimbabwe weighs delay to lithium export ban",
-      "link": "https://www.mining.com/zimbabwe-weighs-delay-to-lithium-export-ban/",
-      "source": "Mining.com",
-      "category": "commodities",
-      "region": "Global",
-      "published": "2026-12-16T15:02:08+00:00"
-    },
-    {
-      "title": "New Zealand seeks extradition over 2010 coal mine blast that killed 29",
-      "link": "https://www.mining.com/new-zealand-seeks-extradition-over-2010-coal-mine-blast-that-killed-29/",
-      "source": "Mining.com",
-      "category": "commodities",
-      "region": "Global",
-      "published": "2026-12-16T15:01:23+00:00"
-    },
-    {
-      "title": "COMMENTARY: Fed rate cuts in 2027 may be extremely under-priced - Reuters",
-      "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxQaGwwa2h2c29pNjVaQlM0ZzJQZGZDR1dIUVpsZ0JCMS1BTktaalEtekxqdG01TUdfWjVJOFg5bHpKamxQSVpFZGJzWGFnTGRVX0tQVDFQN3NXbGxQUkZYS0ZNQU5sTnQ5bGVUVFI4empxQjNacl9pX2g0SEc1S25Bd3p3RVR5UUFzVjhLMHdiOHVxLUVYTW9QeHY4ZFU4d2xXWjZTZlZKOGMtaE1wZDRQMEx3dV83bkcx?oc=5",
-      "source": "Reuters",
-      "category": "stocks",
-      "region": "Global",
-      "published": "2026-12-16T14:49:12+00:00"
-    },
-    {
-      "title": "Gold and silver prices slide as as markets digest mixed U.S. retail sales – Kitco AM Report - Kitco",
-      "link": "https://news.google.com/rss/articles/CBMivAFBVV95cUxOYm9FZEpFMjl0NnJmdFFfME5RTkZjeWJnWUVjaUtVcUtwbi1zTm9RaXhwb0N2V1o0QVl3dHlMYkRtZFl1RFNldm1UTjBZUjl2cEFoNVE4clk5alJ6Xzc0cFpJcG11N0hWa3ZqY29JS0hjRURfaFNCS2RhYmZWTGUyUGNTakdmdVlfN1djY0s2ZS1Gc3pwNjVUX1ZGMHlNTi1jSTJhb0NpVm8tODZlNUUwNDBRaEN0ZWJJeWp4SA?oc=5",
-      "source": "Kitco",
-      "category": "commodities",
-      "region": "Global",
-      "published": "2026-12-16T14:14:20+00:00"
-    },
-    {
-      "title": "US Natural Gas Prices Fall 4% to 11-Week Low on Record Output - EnergyNow.com",
-      "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxPcHg4UEwxeHVCc3JFZjU2YWVRZHNDTHZjdDQwaHUwckJEcUNWdlFHeElCb1BNVjFfYlhyZ1pCMEFaaGxmSTJ2UHZkQzdLSlA1Q2pKbkFxVlA2T0NSdVM0aTEtUzJiRFdXRzI5bGNhMHJkZk5nUmxDeWI1ZlVlY1NjSDd4Y3ZKdU5HbDBwenVkdGJmTFVBWFE?oc=5",
-      "source": "EnergyNow.com",
-      "category": "commodities",
-      "region": "Global",
-      "published": "2026-12-16T13:35:11+00:00"
-    },
-    {
-      "title": "Gold price sees solid selling pressure follow flat retail sales numbers - Kitco",
-      "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxOd3lJcTR5c19ObGZXOEY5eTltSklXa0o5ZWh5OEYwMUhQbmx5dDhsN0RRMUNqNU5HZ0FIZTNZd090UnJTS2lPSVY1ckpFWllCZkdQR2lXdWFuT09DYVE4RXdMSnlQMXJwM3hrRmgwY1NzZ3VsTzJtUXZmUzROa25aYTBpbnRuYUViSFVLQXZmV0VPNVp2MWRkNm1LeThTbTdydUNaaHFFaF9RaHRhYmJtTTV5QXF6d0tw?oc=5",
-      "source": "Kitco",
-      "category": "commodities",
-      "region": "Global",
-      "published": "2026-12-16T13:33:37+00:00"
-    },
-    {
-      "title": "XRP Whale Deposits Nearly Vanish on Upbit: 6.46 Billion XRP Still on the Exchange",
-      "link": "https://www.newsbtc.com/altcoin-news/xrp-whale-deposits-upbit/",
-      "source": "NewsBTC",
-      "category": "crypto",
-      "region": "Global",
-      "published": "2026-12-16T13:26:12+00:00"
-    },
-    {
-      "title": "A record $714 billion has flowed into U.S. bond funds! As the \"anchor of global asset pricing\" retreats, is Wall Street betting on a dual bull market for stocks and bonds by 2027? - Moomoo",
-      "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxQWVpiZC1SWVVXR1ZDZkk1LWdPd1pSVVdLT1lmVGRibmxfWXg1alowMDFGc21nd0p5cE1iT3M4NEtFYnVBbDVfN3JWbTJTdG00UXFJZDAzVmRpdEdiZDJBdGQ2NDI1SjY2bG1lUTJpb2ZwQnlsbWlqcEthTGhTeGNqbHNacnZfcm80Yzd1ak9VS3l2TTVoQl9CZUpR?oc=5",
-      "source": "Moomoo",
-      "category": "other",
-      "region": "Global",
-      "published": "2026-12-16T13:23:29+00:00"
-    },
-    {
-      "title": "Soybeans shine amid challenging environment for Ontario farmers - Farmtario",
-      "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxNX2JjbGdEd3l2SEhsbncxME9NWHJRdF9iNGtab2RNZEpmX1pyLUFPRmdZRnl1c0dTTGVLWTVYcVJfQTZBaHZaRWNvRHk5OEsta09ZMTRRb0lTcGl2dHA5cXBodEo3S2xBSTU4ZTY4aWNxYXRTT1hjSnJfRTNwelZYVHV2VXZaLWdnU0xzaWNSeWtDZFBHN3c?oc=5",
-      "source": "Farmtario",
-      "category": "commodities",
-      "region": "Global",
-      "published": "2026-12-16T13:11:25+00:00"
-    },
-    {
-      "title": "Silver price today, Wednesday, December 16, 2026: Silver prices gain little ground as precious metals continue their 2026 struggles - Yahoo Finance",
-      "link": "https://news.google.com/rss/articles/CBMiqwJBVV95cUxORUtGTGZyRk1BYnIwZDA3aG5TdnFQZUNWZTRyVWE2ZXlIU2hsM1R6aDNsNWZVV1plUW9NVENKa09kQzctWEdWSVVKeldvblNQUjJUdGRQZm9ycVZ1RVVpZkNxUWVsWFh6SV9wTXE0cDlYZjk1TGdTYlFUVi1VTXE1UGpoMDNtVEE2c1JfYk5ZeVlVRGxMd29leE1rdldoRG5KRzdJT085b2xubzVBbnRzTWtianNKMURnaVU5enA2bjQ2ZTdCcG8yTWplZ0hETjBDMWNIRjZ5X2t3Vzh3dFdNRkpJeEExRzFUNm5pa203WVFWczluVUx5ckNoSzRveFR6RFN1UjRRa25SMjBKSGU3V1h3bU5mU0F0YmxVVFY0V3lzcU5ObG11SHpSOA?oc=5",
-      "source": "Yahoo Finance",
-      "category": "commodities",
-      "region": "Global",
-      "published": "2026-12-16T12:36:20+00:00"
-    },
-    {
-      "title": "Inflation stalls unexpectedly as fuel prices fall",
-      "link": "https://www.telegraph.co.uk/business/2026/12/16/uk-inflation-cpi-interest-rates-bank-of-england-ftse-100/",
-      "source": "The Telegraph Business",
-      "category": "stocks",
-      "region": "UK",
-      "published": "2026-12-16T12:02:43+00:00"
-    },
-    {
-      "title": "Current price of silver as of Wednesday, December 16, 2026 - Fortune",
-      "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE0yb2JpaHhFZVRndXlTV1ZJb3RDQzhsc3hvLWNsTkRyQU15eVpFSGd6R1dCeGE3cjNhcmtsSHBoeURmRDh5b19ZYjg4TEdyVDd2alFQcTh6bkxvMXZSQlAtSTZMbUlXMWhlZVgwc2l4Nlg?oc=5",
-      "source": "Fortune",
-      "category": "commodities",
-      "region": "Global",
-      "published": "2026-12-16T12:00:00+00:00"
-    },
-    {
-      "title": "Current price of oil as of December 16, 2026 - Fortune",
-      "link": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE9xVFRGbEZiZEs5akdsMng0UzVSVDJvaWgtZ3ByNkRDNWgwczZrOThkOFZTeERIRE80WG1jbXl1ME4xNF80MFlXMC1fVXUwQURUeHBTNndRMWkzWW1BMWpiVG93?oc=5",
-      "source": "Fortune",
-      "category": "commodities",
-      "region": "Global",
-      "published": "2026-12-16T12:00:00+00:00"
-    },
-    {
-      "title": "Daily Debrief: What Happened Today (Dec 16, 2026)",
-      "link": "https://www.businesstimes.com.sg/singapore/daily-debrief-what-happened-today-dec-16-2026",
-      "source": "The Business Times SG",
-      "category": "stocks",
-      "region": "Asia",
-      "published": "2026-12-16T10:45:00+00:00"
     }
   ]
 }
